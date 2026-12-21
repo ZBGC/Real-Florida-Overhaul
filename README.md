@@ -1,0 +1,67 @@
+# Real Florida Overhaul (Complete Real Miami Suite — All-in-One)
+
+![Real Florida Overhaul Banner](docs/banner.jpg)
+
+**The complete, 100% crash-free, non-destructive real-world Miami & South Florida overhaul for GTA VI (1.0.2.1) — bundling all 4 mods of the Real Miami Suite into a single one-click VISE 0.9.5+ pack.**
+
+- **Zero `.rpf` or `.ttpf` game files modified** — uninstalling restores 100% stock GTA VI immediately.
+- **Zero `0xC0000005` crashes** — replaces legacy memory-scanning ASIs with VISE 0.9.5+'s native `vise.gameui.text_override`, `picture_bind`, and `vise-textures.asi`.
+- **Fits safely under VISE's 512 global text-override slot limit** (`476 / 512` used, leaving 36 free slots for other scripts).
+- **Modular by design** — toggle or delete any individual module, category, or signage subfolder anytime.
+
+---
+
+## What's Inside This All-in-One Pack
+
+### 1. Real South Florida (`v1.0.2`) — 106 Real Places & Airport Names *(226 Hashes)*
+- **State & Waters:** Florida, Florida Keys, Everglades, Biscayne Bay, Lake Okeechobee, Gulf of Mexico, Florida Bay, Straits of Florida, Ocala National Forest
+- **Counties:** Miami-Dade County, Broward County, Monroe County, Collier County, Marion County *(+ sub-regions)*
+- **Miami & Neighborhoods:** Miami, Brickell, Brickell Key, Edgewater, Bayfront, Wynwood, Design District, Overtown, Allapattah, Hialeah, Little Havana, Little Haiti, Coconut Grove, Coral Gables, Doral, Liberty City, PortMiami
+- **Beaches, Islands & Keys:** Miami Beach, South Beach, Mid-Beach, Hollywood Beach, Fort Lauderdale, Star Island, Venetian Islands, Key Biscayne, Fisher Island, Virginia Key, Indian Creek, Palm Island, Sunset Islands, Watson Island, Key Largo, Islamorada, Marathon, Big Pine Key, Key West, Marco Island, Homestead, Naples, Clewiston, Everglades City, Turkey Point
+- **Venues & Airport:** Kaseya Center, Hard Rock Stadium, E11EVEN, Club Space, Hard Rock Cafe, **Sawgrass Mills**, **Aventura Mall**, Magic City Casino, Miami Seaquarium, The Bass, **MIA** *(overview map + MIA Terminals, Concourses, Dolphin Garage & Flamingo Garage)*
+
+### 2. Real Miami Signs (`v1.1.1`) — 36 Original 3D World `.dgtex` Texture Overrides
+![Real Miami Signs Preview](docs/preview_v110.png)
+- **`chains\` (13):** **Pollo Tropical** (rest sign & turnpike signboard), **Publix** & **Publix / Pub Subs & Deli**, **7-Eleven** (rest sign, giant sign, Coffee/Cold Beer/Big Bite/fascia posters, Big Gulp & Slurpee pylon), **Starbucks Coffee**, **Chevron with Techron**, **Shell** (fascia, A-frame & spinner)
+- **`airport\` (5):** **MIA** 16-airline directory boards (Board 1 & 2) + matching overhead road-sign airline text atlas, **Florida SunPass** + MIA Dolphin & Flamingo garage emblem, **Signature Aviation Miami (MIA)** private jet FBO
+- **`landmarks\` (10):** **Kaseya Center / Miami Heat** jumbotron & flag, **Hard Rock Stadium / Miami Dolphins / NFL** columns & directory, **PortMiami** entrance sign, **Sawgrass Mills (Sunrise, FL)**, **Everglades Welcome Center**, **FPL** Downtown Substation & Turkey Point notices, **Miami Parking Authority**
+- **`police\` (1):** **City of Miami Police Department — State of Florida** official HQ station seal
+- **`nightlife\` (1):** **E11EVEN Miami — 24/7 Ultraclub** aerial plane banner
+- **`banks\` (6):** **Chase**, **Citibank**, **Wells Fargo**, **Bank of America**, **TD Bank** ATMs + **Chase Miami** branch posters
+
+### 3. Real Apps VI (`v1.1.1`) — Real Phone Apps & Full-Size Home Screen Icons *(60 Labels + 10 Icons)*
+- **RydeMe → Uber** · **BuckMe → Cash App** · **WhatUp → WhatsApp** · **Snapmatic → Instagram** · **WAiNK → ChatGPT**
+- Includes both verified UI text overrides AND crisp, full-size `128×128` home-screen + `64×64` notification/header circular icons bound live via `vise.gameui.picture_bind`.
+
+### 4. Real Brands VI (`v1.0.0`) — Crash-Free Vehicle & Firearm Brands *(190 Hashes)*
+- **45 Vehicle Manufacturers (119 hashes):** Toyota, Ferrari, Lamborghini, Mercedes-Benz, Porsche, BMW, Audi, Cadillac, Chevrolet, Dodge, Ford, Honda, Nissan, Tesla, McLaren, Bugatti, Rolls-Royce, Bentley, Aston Martin, Jaguar, Jeep, Land Rover, Lexus, Infiniti, Maserati, Pagani, Pontiac, Chrysler, Buick, Lincoln, Hummer, Mitsubishi, Hyundai, Volvo, Holden, Volkswagen, MINI, Fisker, Koenigsegg, Harley-Davidson, Kawasaki, Suzuki, Ducati
+- **10 Firearm Manufacturers + 45 Real Firearm Models (71 hashes):** Glock 17, Beretta 92FS/M9A3/1301, Colt 1911/Python/M4A1, HK MP5/G36, FN P90/SCAR-L/M249, AK-47/AK-74M/Saiga-12, Smith & Wesson, Mossberg 500/590, Remington 870/700/MSR, Taurus, Axon Taser
+- Includes opt-in `car_models_iconic` toggle in `scripts\lib\real_brands_vi_config.luau` if you want real model names too.
+
+---
+
+## Requirements
+- GTA VI build **1.0.2.1** (offline / story mode only)
+- **VISE 0.9.5 or newer** (`vise_core.dll`, `plugins\vise-luau.asi`, `plugins\vise-textures.asi`) on **VODKA**, **larp**, or **VIctory** *(does NOT use ViceHook)*
+
+---
+
+## One-Click Installation
+1. Close GTA VI.
+2. *(Important)* If you previously installed legacy memory-patching ASIs (`mods\RealPlaces_BySFXenzo.asi` or `mods\RealBrands_BySFXenzo.asi`), remove them or rename them to `.asi.disabled` so they cannot conflict or crash.
+3. Extract `Real-Florida-Overhaul-v1.0.0.zip` anywhere and double-click **`Install.bat`**.
+   - Auto-detects VODKA / VISE, installs all 4 modules, and creates the zero-byte `data\ttdb` junction automatically on VODKA so `vise-textures.asi` activates on first launch.
+4. Launch GTA VI!
+
+## Standalone Individual Repos
+Prefer to install only one piece? Each module is also available standalone:
+- [Real-South-Florida](https://github.com/ZBGC/Real-South-Florida)
+- [Real-Miami-Signage](https://github.com/ZBGC/Real-Miami-Signage) *(Real Miami Signs)*
+- [Real-Apps-VI](https://github.com/ZBGC/Real-Apps-VI)
+- [Real-Brands-VI](https://github.com/ZBGC/Real-Brands-VI)
+
+## Uninstall
+Double-click **`Uninstall.bat`** to cleanly remove all 4 modules.
+
+## License
+MIT License — see [LICENSE](LICENSE). All code and artwork in this pack are 100% original (zero copyrighted Rockstar assets redistributed). Real-world brand names belong to their respective owners; for non-commercial offline single-player immersion only.
