@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.0.0] - 2026-12-21
+- **Real Florida Overhaul v2.0.0 — Massive Zero-Text-Slot Immersion Mega-Update (187 Total `.dgtex` Overrides + 10 Custom Map Blips + 100% Phone Home Screen & Miami Wallpapers + Wearable Miami Sports Jerseys!):**
+  - **Real South Florida `v1.3.0`:** Adds **10 custom real-world map & radar blips** via `picture_bind` — **E11EVEN** *(neon `11`)*, **Club Space** *(replacing The Vault's `V`)*, **MIA Airport**, **Kaseya Center / Miami Heat**, **Hard Rock Stadium**, **Jackson Memorial Hospital**, **Homestead-Miami / Sebring Speedway**, plus **Naples Police** & **Miami Firearms** avatars!
+  - **Real Miami Signs `v1.3.0` (`88` `.dgtex`):** Adds **Miami Police Cruiser Dashboard MDT**, **Jackson Memorial Hospital** ambulance decal, **Miami-Dade Police** uniform/patch, **Miami Beach Police**, **Florida LE Accreditation**, **Monroe County Sheriff**, **Collier & Monroe County Fire Rescue**, **complete Miami-Dade Metrorail** EASY Card posters & Heat/Dolphins/Flanigan's/Publix transit ad strip, **Miami Beach Marina**, **Bayside Marketplace** flags, **E11EVEN Valet**, and **Georgia / loose FL / FHP** plates!
+  - **Real Apps VI `v1.3.0` (`18` apps / `36` icons + `4` in-app + `8` wallpapers):** Finishes the last 2 stock home icons (**Phone** & **Settings** = 100% unified home screen), adds **Cash App**, **Coinbase**, and **AAA Roadside** in-app branding, plus **Miami Vice Sunset & Brickell Neon Skyline** phone wallpapers!
+  - **Real Brands VI `v1.3.0` (`99` `.dgtex`):** Adds the **Chevrolet Tachometer Gauge Cluster**, **8 real firearm ammo boxes** (**Remington, Federal, Winchester, Hornady, CCI, Miami FL Case**), AND **8 wearable Miami Heat / Miami Dolphins jerseys, Florida tees & Rolex Daytona watch dial** worn by both Jason/Lucia and Miami NPCs!
+  - **Still uses just `505 / 512` global VISE text slots (`0` extra text slots consumed!).**
+
 ## [1.6.0] - 2026-12-21
 - **NEW Real 3D Car Grill, Hood & Trunk Badges Add-On (`+82` original `.dgtex` emblem overrides — `151` total `.dgtex` textures in the Overhaul!):**
   - Updated bundled **Real Brands VI** to **`v1.2.0`** adding **82 physical 3D vehicle manufacturer badges** across **18 real-world brands** (**Ford, Dodge/Ram, Chevrolet, Corvette, Cadillac, Lamborghini, Porsche, Mitsubishi, Buick, Ferrari, Honda, BMW & BMW M, Toyota, Land Rover, Audi R8, Jaguar, Kawasaki, Ducati, Hummer**) — zero VISE text slots used, cleanly modular by brand inside `mods\textures\real-brands\badges\`.

@@ -5,8 +5,9 @@
 
 local Config = {}
 
-Config.icons_enabled = true   -- Set false to keep stock GTA VI home-screen icons (text-only mode)
-Config.compact_labels = true  -- true = 54 core app labels (fits full Overhaul + real car models!) | false = all 79 labels
+Config.icons_enabled = true      -- Set false to keep stock GTA VI home-screen icons (text-only mode)
+Config.wallpapers_enabled = true -- Set false to keep stock GTA VI phone wallpapers
+Config.compact_labels = true     -- true = 54 core app labels (fits full Overhaul + real car models!) | false = all 79 labels
 
 Config.enabled = {
     -- Core Social, Rideshare, Messaging, Payments & AI (v1.0 - v1.1)
@@ -27,6 +28,8 @@ Config.enabled = {
     zillow = true,     -- Vice City Real Estate -> Zillow
     aaa = true,        -- Scooter Bros -> AAA Roadside
     reminders = true,  -- Reminders -> iOS Reminders icon
+    phone = true,      -- Contacts/Phone -> Glossy iOS Phone icon
+    settings = true,   -- Settings -> Metallic iOS Precision Gear icon
 }
 
 -- Core App Titles & Primary Prompts (54 verified hashes — always active)
@@ -226,6 +229,40 @@ Config.icons = {
         { asset_key = "0x246AC175D94E4D38", file = "real_apps_vi_icons/reminders.png",       name = "real_apps_vi_reminders" },
         { asset_key = "0xA40F6B14BBB6E725", file = "real_apps_vi_icons/reminders_small.png", name = "real_apps_vi_reminders_small" },
     },
+    phone = {
+        { asset_key = "0x904F71E17BE02FFC", file = "real_apps_vi_icons/phone.png",           name = "real_apps_vi_phone" },
+        { asset_key = "0x2653EA1B8EC17E33", file = "real_apps_vi_icons/phone_small.png",     name = "real_apps_vi_phone_small" },
+    },
+    settings = {
+        { asset_key = "0x6FC7906F07CE87BA", file = "real_apps_vi_icons/settings.png",        name = "real_apps_vi_settings" },
+        { asset_key = "0xC6405EC1DB475269", file = "real_apps_vi_icons/settings_small.png",  name = "real_apps_vi_settings_small" },
+    },
+}
+
+-- Custom In-App Splash Screens, Tiled Backgrounds & Mini HUD Icons (0 text slots used!)
+Config.inapp_assets = {
+    cashapp = {
+        { asset_key = "0x402CF0E3091E8C12", file = "real_apps_vi_icons/cashapp_bg.png",      name = "real_apps_vi_cashapp_bg" },      -- payment_bg (1024x1024 emerald $ background)
+        { asset_key = "0x2EF3AC1CFEFF1484", file = "real_apps_vi_icons/cashapp_mini.png",    name = "real_apps_vi_cashapp_mini" },    -- cash_type_payment_app (64x64 HUD $)
+    },
+    coinbase = {
+        { asset_key = "0x326332501E829C22", file = "real_apps_vi_icons/coinbase_splash.png", name = "real_apps_vi_coinbase_splash" }, -- crypto_splash (512x1024 Coinbase splash)
+    },
+    aaa = {
+        { asset_key = "0xB4D73C63634DC0F8", file = "real_apps_vi_icons/aaa_badge.png",       name = "real_apps_vi_aaa_badge" },       -- scooter bros in-app avatar (128x128)
+    },
+}
+
+-- Custom Miami Vice Sunset & Brickell Skyline Phone Wallpapers (replaces stock abstract/bokeh wallpapers; toggle via Config.wallpapers_enabled)
+Config.wallpapers = {
+    { asset_key = "0xE165444BE32F36AD", file = "real_apps_vi_icons/wp_miami_sunset.png", name = "real_apps_vi_wp_sunset_1" },
+    { asset_key = "0x051AB219C911B857", file = "real_apps_vi_icons/wp_miami_sunset.png", name = "real_apps_vi_wp_sunset_2" },
+    { asset_key = "0x2754C78C4A0D308D", file = "real_apps_vi_icons/wp_vice_neon.png",    name = "real_apps_vi_wp_neon_1" },
+    { asset_key = "0xB119B9E37B706912", file = "real_apps_vi_icons/wp_vice_neon.png",    name = "real_apps_vi_wp_neon_2" },
+    { asset_key = "0x68C27CEE5AD6DE04", file = "real_apps_vi_icons/wp_miami_sunset.png", name = "real_apps_vi_wp_sunset_3" },
+    { asset_key = "0xB7DD21803A78E96A", file = "real_apps_vi_icons/wp_vice_neon.png",    name = "real_apps_vi_wp_neon_3" },
+    { asset_key = "0x7B06721C79854198", file = "real_apps_vi_icons/wp_miami_sunset.png", name = "real_apps_vi_wp_sunset_4" },
+    { asset_key = "0x87E7EB0953988ECD", file = "real_apps_vi_icons/wp_vice_neon.png",    name = "real_apps_vi_wp_neon_4" },
 }
 
 return Config

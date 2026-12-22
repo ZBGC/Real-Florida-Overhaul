@@ -5,7 +5,7 @@
 -- Tinder, Coinbase, Zillow, AAA Roadside, Reminders) — both labels AND 128x128 / 64x64 icons cleanly via VISE 0.9.5+.
 -- License: MIT
 
-local VERSION = "1.2.1"
+local VERSION = "1.3.0"
 local TAG = "[RealAppsVI] "
 
 local ok_cfg, Config = pcall(require, "real_apps_vi_config")
@@ -96,44 +96,60 @@ local function apply_icons()
     icon_attempts += 1
     local enabled = (Config :: any).enabled or {}
     local icons_tbl = (Config :: any).icons or {}
+    local inapp_tbl = (Config :: any).inapp_assets or {}
+    local wp_tbl = (Config :: any).wallpapers or {}
+    local wp_enabled = ((Config :: any).wallpapers_enabled ~= false)
     local bound_count = 0
     local failed_count = 0
     local transient_fail = false
 
-    for app_key, entries in pairs(icons_tbl) do
-        if enabled[app_key] ~= false and type(entries) == "table" then
-            for _, item in ipairs(entries) do
-                local asset_key = item.asset_key
-                local file_path = item.file
-                local pic_name = item.name
-                if type(asset_key) == "string" and type(file_path) == "string" and type(pic_name) == "string" then
-                    local ok_l, pic_key, why_l = pcall(g.picture_load, file_path, pic_name)
-                    if ok_l and (type(pic_key) == "string" or type(pic_key) == "number") then
-                        local ok_b, res_b, why_b = pcall(g.picture_bind, asset_key, pic_key)
-                        if ok_b and res_b == true then
-                            bound_count += 1
-                            table.insert(bound_assets, asset_key)
-                        else
-                            local reason = tostring(ok_b and why_b or res_b)
-                            if reason == "unavailable" then
-                                transient_fail = true
-                            else
-                                failed_count += 1
-                                vise.log(string.format("%sWARN: picture_bind failed %s (%s): %s", TAG, asset_key, pic_name, reason))
-                            end
-                        end
+    local function bind_list(entries: any)
+        if type(entries) ~= "table" then return end
+        for _, item in ipairs(entries) do
+            local asset_key = item.asset_key
+            local file_path = item.file
+            local pic_name = item.name
+            if type(asset_key) == "string" and type(file_path) == "string" and type(pic_name) == "string" then
+                local ok_l, pic_key, why_l = pcall(g.picture_load, file_path, pic_name)
+                if ok_l and (type(pic_key) == "string" or type(pic_key) == "number") then
+                    local ok_b, res_b, why_b = pcall(g.picture_bind, asset_key, pic_key)
+                    if ok_b and res_b == true then
+                        bound_count += 1
+                        table.insert(bound_assets, asset_key)
                     else
-                        local reason = tostring(ok_l and why_l or pic_key)
+                        local reason = tostring(ok_b and why_b or res_b)
                         if reason == "unavailable" then
                             transient_fail = true
                         else
                             failed_count += 1
-                            vise.log(string.format("%sWARN: picture_load failed %s: %s", TAG, file_path, reason))
+                            vise.log(string.format("%sWARN: picture_bind failed %s (%s): %s", TAG, asset_key, pic_name, reason))
                         end
+                    end
+                else
+                    local reason = tostring(ok_l and why_l or pic_key)
+                    if reason == "unavailable" then
+                        transient_fail = true
+                    else
+                        failed_count += 1
+                        vise.log(string.format("%sWARN: picture_load failed %s: %s", TAG, file_path, reason))
                     end
                 end
             end
         end
+    end
+
+    for app_key, entries in pairs(icons_tbl) do
+        if enabled[app_key] ~= false then
+            bind_list(entries)
+        end
+    end
+    for app_key, entries in pairs(inapp_tbl) do
+        if enabled[app_key] ~= false then
+            bind_list(entries)
+        end
+    end
+    if wp_enabled then
+        bind_list(wp_tbl)
     end
 
     if transient_fail and bound_count == 0 and icon_attempts < MAX_ICON_ATTEMPTS then

@@ -1,11 +1,11 @@
 --!strict
--- Real Brands VI v1.1.0
+-- Real Brands VI v1.3.0
 -- Crash-free real-world vehicle makes, iconic car models & firearm brands for GTA VI (1.0.2.1) via VISE 0.9.5+.
 -- Supports Config.compact_hud_only = true (default) to unlock 45 car makes + 46 iconic car models +
 -- 10 firearm makes + 31 core firearms simultaneously (149 slots) safely alongside Real Florida Overhaul!
 -- License: MIT
 
-local VERSION = "1.2.0"
+local VERSION = "1.3.0"
 local TAG = "[RealBrandsVI] "
 
 local ok_cfg, Config = pcall(require, "real_brands_vi_config")
