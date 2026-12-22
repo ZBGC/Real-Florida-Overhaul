@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.5.0] - 2026-12-22
+- **Real South Florida v1.8.0:** 176 real stores on the map, and The Wharf v1.2.0 with color, height and map pin fixes, the entrance arch, Jaden, Big Ben and a Bluey you can hold, drink and throw.
+- **Real Miami Signs v1.7.0:** 18 Florida plates, 42 highway billboards and signs, 60 more police and civic car decals, Florida's Turnpike emblem, 7-Eleven sign fix.
+- **Real Brands VI v1.6.0:** 15 clothing textures.
+- Real Apps VI stays at v1.5.0.
+
+## [2.4.0] - 2026-12-22
+- The Big W v1.1.1 and Real Miami Signs v1.6.0 with 1,879 road signs.
+
 ## [2.3.0] - 2026-12-22
 - **Fix: crash while loading.** Real Miami Radio, added in v2.2.0, is now off by default. Installing this version turns off the old copy and keeps your music files. `Install.bat -IncludeRadio` installs it anyway.
 - **Real Miami Signs v1.5.0:** 859 highway and street sign models with real names and route numbers, 61 real police car decals, SunPass on toll signs.
