@@ -9,34 +9,40 @@
 - **Fits with massive headroom (`673 / 1,024` dedicated `VISE::_SET_TEXT_LABEL` slots + `0 / 512` `vise.gameui.text_override` + `0 / 16` `picture_bind` slots!):** `Install.ps1` automatically configures `vise.ini` (`text_label_max_overrides = 1024`, `text_label_store_kib = 1024`) — unlocking **every single place, extra street, car make, mod-shop duplicate, 46 iconic car models, 55 firearms & 79 phone labels simultaneously** while leaving 100% of `vise.gameui.text_override` & `picture_bind` free for `Homestead`, `ExtendedShops`, `VICEHUSTLING`, `bhm`, and `Leonida Exchange`!
 - **Modular by design** — toggle or delete any individual module, category, or signage subfolder anytime.
 
-## New in v2.3.0
-- **Fix: crash while loading.** The radio stations added in v2.2.0 could crash the game about a second after they were added. They are now off by default, and installing v2.3.0 turns off the old copy.
-- **Real highway signs:** 859 sign models, 1,134 signs around the map
-- **Real police cars:** Miami, Miami-Dade, Miami Beach, Fort Lauderdale and FHP
-- **Real logos on the map** for E11EVEN, Club Space, Kaseya Center and Hard Rock Stadium
-- **The Big W**, a beach bar in Fort Lauderdale
+## New in v2.4.0
+- **The Big W v1.1.0 (Major Wharf Fort Lauderdale Overhaul):**
+  - **~70% Lush Green Astroturf Courtyard** bordered by whitewashed coastal boardwalk planks and a **wooden boat-dock edge** with timber pilings, mooring cleats & draped rope
+  - **4 Colorful Food Trucks & Airstreams** framing the west boardwalk (**Birria Tacos**, **Wood-Fired Pizza** w/ stovepipe chimney, **Silver/Navy Lobster Airstream**, and **Mojo Donuts** — plus Mojo Donuts on the order menu!)
+  - **New River Waterfront Dock Preset:** Switch 1-click in the VISE menu between **Fort Lauderdale Beach** and **New River dock**
+  - **Full Solid Collision** on umbrella poles, string-light posts, dock pilings, planters, Giant Jenga and all 4 food trucks
+  - **Living Venue Touches:** **4 seated guests** (VIP rattan lounge, picnic bench & barstool) + 6 standing, **glowing backlit THE BIG W marquee** & food truck windows at night, and **Wharf lawn games** (**Cornhole boards** with beanbags + **Giant Jenga** next to Ping-Pong)
+- **Real Miami Signs v1.6.0 (Highway Sign Clipping Fix + 1,879 Signs):**
+  - Fixed **`Miami Airport`** clipping into the `[✈]` airplane icon (all highway signs now detect non-text icon meshes and keep clean margins)
+  - Fixed all 47 **`I-397`** shields → **`I-395`** (`NORTH PortMiami / I-95 TO I-395 / Downtown`)
+  - Expanded from 859 to **1,879 real highway & street sign models** (3,874 swaps, 0 errors), adding all supplemental & arterial signs including **Coconut Grove Playhouse**
 
 ![Real highway signs, before and after](docs/preview_v150_highways.png)
 ![Real police car lettering, before and after](docs/preview_v150_police.png)
 
-## The Big W: a beach bar in Fort Lauderdale
+## The Big W (v1.1.0): a Fort Lauderdale waterfront bar
 
 ![The Big W](docs/big_w_banner.jpg)
 
-New in this version, and inspired by The Wharf in Fort Lauderdale: a timber deck with a blue tile bar, striped awning, umbrellas, a lawn with picnic tables, a food truck, a bartender and guests, patio music, and warm lights after dark. It has its own W pin on the map, on the Fort Lauderdale beachfront (Waning Sands).
+Inspired by **The Wharf Fort Lauderdale**: a ~70% green Astroturf courtyard with whitewashed boardwalk border, wooden boat-dock pilings, a blue-tiled bar with glowing backlit marquee, 4 colorful food trucks/airstreams, cornhole, giant Jenga, ping-pong, 10 living guests (standing & seated), patio music, warm night lights, and two 1-click Fort Lauderdale spots (**Beach** & **New River Waterfront**).
 
+![From the waterfront dock](docs/big_w_day.png)
 ![The bar](docs/big_w_bar.png)
 ![After dark](docs/big_w_night.png)
 
 *These pictures are layout renders made from the mod's own positions and models, not in-game screenshots.*
 
-Order at the bar or the food truck: **Bluey** (a bright blue Long Island Iced Tea), Las Olas Mojito, Wharf Rum Punch, Miami Vice Frozen, Green Cup Special, Birria Tacos, Lobster Roll, Wood-Fired Pizza and Ice Water. Full details are in the [Real South Florida README](https://github.com/ZBGC/Real-South-Florida#readme).
+Order at the bar or the food trucks: **Bluey** (a bright blue Long Island Iced Tea), Las Olas Mojito, Wharf Rum Punch, Miami Vice Frozen, Green Cup Special, Birria Tacos, Lobster Roll, Wood-Fired Pizza, **Mojo Donuts**, and Ice Water. Full details are in the [Real South Florida README](https://github.com/ZBGC/Real-South-Florida#readme).
 
 ---
 
 ## What's Inside This All-in-One Pack
 
-### 1. Real South Florida (`v1.6.0`): 164 places in 10+ languages, real map pins and The Big W
+### 1. Real South Florida (`v1.7.0`): 164 places in 10+ languages, real map pins and The Big W v1.1.0
 ![Real map pins](docs/preview_v160_pins.png)
 - **Real logos on the game's own blue pin** for E11EVEN, Club Space, Kaseya Center and Hard Rock Stadium, plus icons for MIA, Jackson Memorial Hospital, the raceways, Naples Police and Miami Firearms
 - **Iconic Parks, Stadiums, Museums & Teams (20 new):** **Bayfront Park, FPL Solar Amphitheater, Bayside Marketplace, South Pointe Park, Wynwood Walls, loanDepot park, Hard Rock Stadium, Homestead-Miami Speedway, Sebring International Raceway, Perez Art Museum Miami (PAMM), Adrienne Arsht Center, Government Center, Zoo Miami, Jackson Memorial Hospital, Bahia Honda State Park, Miami Beach Marina, Miami Heat, Miami Dolphins, Miami Marlins**
@@ -47,10 +53,10 @@ Order at the bar or the food truck: **Bluey** (a bright blue Long Island Iced Te
 - **Beaches, Islands & Keys:** Miami Beach, South Beach, Mid-Beach, Hollywood Beach, Fort Lauderdale, Star Island, Venetian Islands, Key Biscayne, Fisher Island, Virginia Key, Indian Creek, Palm Island, Sunset Islands, Watson Island, Key Largo, Islamorada, Marathon, Big Pine Key, Key West, Marco Island, Homestead, Naples, Clewiston, Everglades City, Turkey Point
 - **Venues & Airport:** Kaseya Center, Hard Rock Stadium, E11EVEN, Club Space, Hard Rock Cafe, **Sawgrass Mills**, **Aventura Mall**, Magic City Casino, Miami Seaquarium, The Bass, **MIA** *(overview map + MIA Terminals, Concourses, Dolphin Garage & Flamingo Garage)*
 
-### 2. Real Miami Signs (`v1.5.0`): 859 road signs and 161 textures
+### 2. Real Miami Signs (`v1.6.0`): 1,879 road signs and 161 textures
 ![Real Miami Signs v1.4.0 Preview](docs/preview_v140.png)
 ![Real Miami Signs v1.3.0 Preview](docs/preview_v130.png)
-- **Road signs (859 models):** Miami, Fort Lauderdale, Homestead, Naples, Ocala, PortMiami, Kaseya Center, routes 95, 395, 195, 826, 27, 41 and more
+- **Road signs (1,879 models):** Miami, Fort Lauderdale, Homestead, Naples, Ocala, PortMiami, Kaseya Center, Coconut Grove Playhouse, routes 95, 395, 195, 826, 27, 41 and more (icon-clipping fixed for Miami Airport `[✈]`!)
 - **`police-cars\` (61):** Miami, Miami-Dade, Miami Beach, Fort Lauderdale and state cars. **`highways\` (2):** SunPass
 - **`plates\` (20):** Live **Florida** (`MYFLORIDA.COM / SUNSHINE STATE`, Vintage 1975, Everglades, Miami Beach, Classic Green, **Miami Heat**, **Miami Dolphins**, **Miami Marlins**, **University of Miami**, **Inter Miami CF**, **Miami Law Enforcement**, **FHP**, City/County/State) + **Georgia Peach State** & loose FL/FHP plates
 - **`transit\` (4):** Complete **Miami-Dade Metrorail / Metromover / MIA Mover** interior signage, full route map, **EASY Card / GO Miami-Dade** posters & overhead **Miami Heat / Dolphins / Flanigan's / Publix** transit ad strip
@@ -91,7 +97,7 @@ The five Miami stations are still in the pack, but they can crash the game while
 ## One-Click Installation
 1. Close GTA VI.
 2. *(Important)* If you previously installed legacy memory-patching ASIs (`mods\RealPlaces_BySFXenzo.asi` or `mods\RealBrands_BySFXenzo.asi`), remove them or rename them to `.asi.disabled` so they cannot conflict or crash.
-3. Extract `Real-Florida-Overhaul-v2.3.0.zip` anywhere and double-click **`Install.bat`**.
+3. Extract `Real-Florida-Overhaul-v2.4.0.zip` anywhere and double-click **`Install.bat`**.
    - Auto-detects VODKA / VISE, installs all 4 modules, and creates the zero-byte `data\ttdb` junction automatically on VODKA so `vise-textures.asi` activates on first launch.
 4. Launch GTA VI!
 

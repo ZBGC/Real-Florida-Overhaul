@@ -1,4 +1,4 @@
-﻿# Install.ps1 - Installs Real Florida Overhaul v2.3.0. Add -IncludeRadio for the experimental radio stations.
+﻿# Install.ps1 - Installs Real Florida Overhaul v2.4.0. Add -IncludeRadio for the experimental radio stations.
 [CmdletBinding()]
 param([string]$RunnerDir, [switch]$IncludeRadio)
 $ErrorActionPreference = 'Stop'
@@ -65,7 +65,7 @@ if (-not $target) {
     if (-not $target) { throw 'Could not find vise_core.dll in that folder. Install VISE 0.9.5+ first.' }
 }
 
-Write-Host "Installing Real Florida Overhaul v2.3.0 into: $target" -ForegroundColor Cyan
+Write-Host "Installing Real Florida Overhaul v2.4.0 into: $target" -ForegroundColor Cyan
 
 # 1. Install Luau scripts, configs, 10-language modules
 $scriptsSrc = Join-Path $PSScriptRoot 'bin\scripts'
@@ -92,7 +92,7 @@ Copy-Item -Path (Join-Path $PSScriptRoot 'bin\mods\stream\addon\bigw_*') -Destin
 Copy-Item -Path (Join-Path $PSScriptRoot 'bin\scripts\big_w\*') -Destination (Join-Path $scriptsDst 'big_w') -Recurse -Force
 Copy-Item -Path (Join-Path $PSScriptRoot 'bin\scripts\lib\big_w_*.luau') -Destination $libDst -Force
 Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'bin\scripts\the_big_w.luau') -Destination $scriptsDst -Force
-Write-Host '  [OK] Installed The Big W, the Fort Lauderdale beach bar' -ForegroundColor Green
+Write-Host '  [OK] Installed The Big W v1.1.0, the Fort Lauderdale waterfront bar' -ForegroundColor Green
 if (-not (Test-Path -LiteralPath (Join-Path $target 'plugins\vise-vfs.asi'))) {
     Write-Host '  NOTE: plugins\vise-vfs.asi is missing, so custom models and road signs cannot load.' -ForegroundColor Yellow
 }
@@ -132,7 +132,7 @@ foreach ($oldDir in @('real_apps_vi_icons', 'real_south_florida_blips')) {
     $od = Join-Path $scriptsDst $oldDir
     if (Test-Path -LiteralPath $od) { Remove-Item -LiteralPath $od -Recurse -Force }
 }
-Write-Host "  [OK] Installed Real South Florida v1.6.0 (312 places and roads in 10 languages, real logo map pins)" -ForegroundColor Green
+Write-Host "  [OK] Installed Real South Florida v1.7.0 (312 places and roads in 10 languages, real logo pins & The Big W v1.1.0)" -ForegroundColor Green
 Write-Host "  [OK] Installed Real Apps VI v1.5.0 (79 phone labels in 10 languages + 48 native .dgtex icons, in-app & wallpapers)" -ForegroundColor Green
 Write-Host "  [OK] Installed Real Brands VI v1.5.2 (282 car/model/firearm labels + 109 native .dgtex badges, ammo & Wave 1+2 Miami jerseys)" -ForegroundColor Green
 
@@ -185,4 +185,4 @@ foreach ($legacy in @('mods\RealPlaces_BySFXenzo.asi', 'mods\RealBrands_BySFXenz
 }
 
 Write-Host ""
-Write-Host "Real Florida Overhaul v2.3.0 installed: 673 real names, $totalDgtex textures, 859 road signs and The Big W. Restart GTA VI to see everything." -ForegroundColor Green
+Write-Host "Real Florida Overhaul v2.4.0 installed: 673 real names, $totalDgtex textures, 1,879 road signs and The Big W v1.1.0. Restart GTA VI to see everything." -ForegroundColor Green
