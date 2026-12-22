@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.6.0] - 2026-12-22
+- **Real Miami Signs v1.8.0:** Pollo Tropical restaurants, real gas stations, banks and stores, road signs that fit, 76 more police decals, and billboards that keep their real ads from far away.
+- **Real Brands VI v1.7.0:** full vehicle names on the map, Desert Eagle .50 AE and 22 more real gun names, 37 corrected names.
+- **Real South Florida v1.9.0:** gas station names on the map match their signs.
+- Real Apps VI stays at v1.5.0.
+
 ## [2.5.0] - 2026-12-22
 - **Real South Florida v1.8.0:** 176 real stores on the map, and The Wharf v1.2.0 with color, height and map pin fixes, the entrance arch, Jaden, Big Ben and a Bluey you can hold, drink and throw.
 - **Real Miami Signs v1.7.0:** 18 Florida plates, 42 highway billboards and signs, 60 more police and civic car decals, Florida's Turnpike emblem, 7-Eleven sign fix.

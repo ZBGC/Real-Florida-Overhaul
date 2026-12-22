@@ -1,13 +1,11 @@
 --!strict
--- Real Brands VI v1.6.0
--- Crash-free real-world vehicle makes (all 119 HUD+shop hashes), 86 iconic + expanded car models
--- & 55 firearm brands/models (282 total labels) via VISE's 1,024-slot VISE::_SET_TEXT_LABEL store
--- (with automatic overflow to vise.gameui.text_override) + 124 native .dgtex car badges, Chevy gauge,
--- ammo boxes, Wave 1 + Wave 2 Miami sports jerseys, AND real-asset streetwear & luxury clothing
--- (Supreme, Nike, Adidas, Louis Vuitton, Gucci, Salvatore Ferragamo, Versace)!
+-- Real Brands VI v1.7.0
+-- Real vehicle makes and models, full vehicle names on the map, and real firearm names, shown through
+-- VISE's text functions, plus native .dgtex car badges, a Chevrolet gauge cluster, ammo boxes, Miami
+-- sports jerseys and real streetwear and luxury clothing textures.
 -- License: MIT
 
-local VERSION = "1.6.0"
+local VERSION = "1.7.0"
 local TAG = "[RealBrandsVI] "
 
 local ok_cfg, Config = pcall(require, "real_brands_vi_config")
@@ -29,6 +27,17 @@ local CATEGORY_ORDER = {
     "weapon_models",
     "car_makes_extra",
     "weapon_models_long",
+    "car_makes_more",
+    "weapon_desert_eagle",
+    "weapon_models_more",
+    "vehicle_names",
+    "vehicle_info_names",
+}
+
+-- These go to the gameui store first, so the native store keeps room for other mods.
+local GAMEUI_FIRST: { [string]: boolean } = {
+    vehicle_names = true,
+    vehicle_info_names = true,
 }
 
 local function should_load_category(cat_name: string, enabled: any, compact_hud_only: boolean): boolean
@@ -40,26 +49,40 @@ local function should_load_category(cat_name: string, enabled: any, compact_hud_
         if compact_hud_only then return false end
         return enabled.weapon_models == true and enabled.weapon_models_long ~= false
     end
+    if cat_name == "car_makes_more" then return enabled.car_makes == true end
+    if cat_name == "weapon_desert_eagle" or cat_name == "weapon_models_more" then return enabled.weapon_models == true end
+    if cat_name == "vehicle_names" or cat_name == "vehicle_info_names" then
+        return not compact_hud_only and enabled[cat_name] == true
+    end
     return enabled[cat_name] == true
 end
 
-local function set_text_dual(hash: number, text: string): (boolean, string)
+local function set_native(hash: number, text: string): boolean
     local nat = (vise :: any).native
-    if type(nat) == "table" and type(nat.call) == "function" then
-        local ok_n, res_n = pcall(nat.call, "VISE::_SET_TEXT_LABEL", "u32,str->b", hash, text)
-        if ok_n and res_n == true then
-            return true, "native"
-        end
-    end
+    if type(nat) ~= "table" or type(nat.call) ~= "function" then return false end
+    local ok, res = pcall(nat.call, "VISE::_SET_TEXT_LABEL", "u32,str->b", hash, text)
+    return ok and res == true
+end
+
+local function set_gameui(hash: number, text: string): (boolean, string)
     local g = (vise :: any).gameui
-    if type(g) == "table" and type(g.text_override) == "function" then
-        local ok_g, res_g, err_g = pcall(g.text_override, hash, text)
-        if ok_g and res_g == true then
-            return true, "gameui"
-        end
-        return false, tostring(ok_g and err_g or res_g)
+    if type(g) ~= "table" or type(g.text_override) ~= "function" then return false, "no_text_api" end
+    local ok, res, err = pcall(g.text_override, hash, text)
+    if ok and res == true then return true, "" end
+    return false, tostring(ok and err or res)
+end
+
+local function set_text_dual(hash: number, text: string, gameui_first: boolean): (boolean, string)
+    if gameui_first then
+        local ok, why = set_gameui(hash, text)
+        if ok then return true, "gameui" end
+        if set_native(hash, text) then return true, "native" end
+        return false, why
     end
-    return false, "no_text_api"
+    if set_native(hash, text) then return true, "native" end
+    local ok, why = set_gameui(hash, text)
+    if ok then return true, "gameui" end
+    return false, why
 end
 
 local function apply_all()
@@ -83,7 +106,7 @@ local function apply_all()
                     for _, h in ipairs(hashes) do
                         if type(h) == "number" and h ~= 0 and not seen[h] then
                             seen[h] = true
-                            local ok, where = set_text_dual(h, new_name)
+                            local ok, where = set_text_dual(h, new_name, GAMEUI_FIRST[cat_name] == true)
                             if ok then
                                 if where == "native" then
                                     native_count += 1

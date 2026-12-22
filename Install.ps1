@@ -1,4 +1,4 @@
-﻿# Install.ps1 - Installs Real Florida Overhaul v2.5.0. Add -IncludeRadio for the experimental radio stations.
+﻿# Install.ps1 - Installs Real Florida Overhaul v2.6.0. Add -IncludeRadio for the experimental radio stations.
 [CmdletBinding()]
 param([string]$RunnerDir, [switch]$IncludeRadio)
 $ErrorActionPreference = 'Stop'
@@ -65,7 +65,7 @@ if (-not $target) {
     if (-not $target) { throw 'Could not find vise_core.dll in that folder. Install VISE 0.9.5+ first.' }
 }
 
-Write-Host "Installing Real Florida Overhaul v2.5.0 into: $target" -ForegroundColor Cyan
+Write-Host "Installing Real Florida Overhaul v2.6.0 into: $target" -ForegroundColor Cyan
 
 # 1. Install Luau scripts, configs, 10-language modules
 $scriptsSrc = Join-Path $PSScriptRoot 'bin\scripts'
@@ -104,6 +104,20 @@ New-Item -ItemType Directory -Force -Path $roadDst | Out-Null
 Copy-Item -Path (Join-Path $PSScriptRoot 'bin\mods\stream\real-miami-roads\*') -Destination $roadDst -Force
 Write-Host "  [OK] Installed $(@(Get-ChildItem -LiteralPath $roadDst -Filter '*.zdr').Count) road sign models with real names" -ForegroundColor Green
 
+# Restaurant buildings with the real Pollo Tropical letters (same loader)
+$storeDst = Join-Path $target 'mods\stream\real-miami-storefronts'
+if (Test-Path -LiteralPath $storeDst) { Remove-Item -LiteralPath $storeDst -Recurse -Force }
+New-Item -ItemType Directory -Force -Path $storeDst | Out-Null
+Copy-Item -Path (Join-Path $PSScriptRoot 'bin\mods\stream\real-miami-storefronts\*') -Destination $storeDst -Force
+Write-Host "  [OK] Installed $(@(Get-ChildItem -LiteralPath $storeDst -Filter '*.zdr').Count) storefront models" -ForegroundColor Green
+$viseInfo = Join-Path $target 'vise-bundle.json'
+if (Test-Path -LiteralPath $viseInfo) {
+    try {
+        $viseVersion = [version]((Get-Content -LiteralPath $viseInfo -Raw | ConvertFrom-Json).version)
+        if ($viseVersion -lt [version]'0.9.7') { Write-Host "  NOTE: your VISE is $viseVersion. Update it to 0.9.7 so the restaurant walls keep their paint colors." -ForegroundColor Yellow }
+    } catch {}
+}
+
 # Real Miami Radio is off unless asked for: on game build 1.0.2.1 it can crash the game while loading.
 $radioLive = Join-Path $scriptsDst 'real_miami_radio.luau'
 if ($IncludeRadio) {
@@ -132,9 +146,9 @@ foreach ($oldDir in @('real_apps_vi_icons', 'real_south_florida_blips')) {
     $od = Join-Path $scriptsDst $oldDir
     if (Test-Path -LiteralPath $od) { Remove-Item -LiteralPath $od -Recurse -Force }
 }
-Write-Host "  [OK] Installed Real South Florida v1.8.0 (517 places, roads and stores, real logo map pins)" -ForegroundColor Green
+Write-Host "  [OK] Installed Real South Florida v1.9.0 (517 places, roads and stores, real logo map pins)" -ForegroundColor Green
 Write-Host "  [OK] Installed Real Apps VI v1.5.0 (79 phone labels in 10 languages + 48 native .dgtex icons, in-app & wallpapers)" -ForegroundColor Green
-Write-Host "  [OK] Installed Real Brands VI v1.6.0 (282 car and firearm names, badges, ammo, jerseys and streetwear)" -ForegroundColor Green
+Write-Host "  [OK] Installed Real Brands VI v1.7.0 (740 car and firearm names, badges, ammo, jerseys and streetwear)" -ForegroundColor Green
 
 # 2. Install all 4 modular .dgtex packs 
 $totalDgtex = 0
@@ -185,4 +199,4 @@ foreach ($legacy in @('mods\RealPlaces_BySFXenzo.asi', 'mods\RealBrands_BySFXenz
 }
 
 Write-Host ""
-Write-Host "Real Florida Overhaul v2.5.0 installed: 878 real names, $totalDgtex textures, 1,879 road signs and The Wharf v1.2.0 (The Big W on the map). Restart GTA VI to see everything." -ForegroundColor Green
+Write-Host "Real Florida Overhaul v2.6.0 installed: 1,336 real names, $totalDgtex textures, 1,879 road signs and The Wharf v1.2.0 (The Big W on the map). Restart GTA VI to see everything." -ForegroundColor Green
