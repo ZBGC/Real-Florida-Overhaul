@@ -6,7 +6,7 @@
 
 - **Zero `.rpf` or `.ttpf` game files modified** — uninstalling restores 100% stock GTA VI immediately.
 - **Zero `0xC0000005` crashes** — replaces legacy memory-scanning ASIs with VISE 0.9.5+'s native `vise.gameui.text_override`, `picture_bind`, and `vise-textures.asi`.
-- **Fits safely under VISE's 512 global text-override slot limit** (`478 / 512` used, leaving 34 free slots for other scripts).
+- **Fits safely under VISE's 512 global text-override slot limit** (`497 / 512` used, leaving 15 free slots for other scripts).
 - **Modular by design** — toggle or delete any individual module, category, or signage subfolder anytime.
 
 ---
@@ -32,12 +32,13 @@
 - **`landmarks\` (12):** **Kaseya Center**, **Hard Rock Stadium**, **PortMiami**, **Sawgrass Mills**, **Everglades Welcome Center**, **Homestead-Miami Speedway**, **Sebring Raceway**, **FPL**, **Miami Parking Authority**
 - **`police\` (1) · `nightlife\` (1) · `banks\` (6):** **City of Miami Police Dept**, **E11EVEN Miami**, and 5 real bank ATMs + Chase posters
 
-### 3. Real Apps VI (`v1.1.1`) — Real Phone Apps & Full-Size Home Screen Icons *(60 Labels + 10 Icons)*
-- **RydeMe → Uber** · **BuckMe → Cash App** · **WhatUp → WhatsApp** · **Snapmatic → Instagram** · **WAiNK → ChatGPT**
+### 3. Real Apps VI (`v1.2.0`) — Complete Smartphone Home Screen *(16 Apps: 79 Labels + 32 Icons)*
+![Real Apps VI Icons Preview](docs/icons_preview.png)
+- **All 16 Stock GTA VI Phone Apps Rebranded:** **Uber** *(RydeMe)* · **Cash App** *(BuckMe)* · **WhatsApp** *(WhatUp)* · **Instagram** *(Snapmatic)* · **ChatGPT** *(WAiNK)* · **The Weather Channel** *(Weather)* · **Miami Herald** *(News / Weazel News)* · **Google Maps** *(Map)* · **Photos** *(Gallery)* · **Pro Camera** *(Camera)* · **Apple Fitness** *(Fitness)* · **Tinder** *(Dating)* · **Coinbase** *(DacityCoin)* · **Zillow** *(Vice City Real Estate)* · **AAA Roadside** *(Scooter Bros)* · **iOS Reminders** *(Reminders)*
 - Includes both verified UI text overrides AND crisp, full-size `128×128` home-screen + `64×64` notification/header circular icons bound live via `vise.gameui.picture_bind`.
 
-### 4. Real Brands VI (`v1.0.0`) — Crash-Free Vehicle & Firearm Brands *(190 Hashes)*
-- **45 Vehicle Manufacturers (119 hashes):** Toyota, Ferrari, Lamborghini, Mercedes-Benz, Porsche, BMW, Audi, Cadillac, Chevrolet, Dodge, Ford, Honda, Nissan, Tesla, McLaren, Bugatti, Rolls-Royce, Bentley, Aston Martin, Jaguar, Jeep, Land Rover, Lexus, Infiniti, Maserati, Pagani, Pontiac, Chrysler, Buick, Lincoln, Hummer, Mitsubishi, Hyundai, Volvo, Holden, Volkswagen, MINI, Fisker, Koenigsegg, Harley-Davidson, Kawasaki, Suzuki, Ducati
+### 4. Real Brands VI (`v1.0.1`) — Crash-Free Vehicle & Firearm Brands *(116 Optimized Slots)*
+- **45 Vehicle Manufacturers (45 primary HUD hashes + 74 opt-in secondary):** Toyota, Ferrari, Lamborghini, Mercedes-Benz, Porsche, BMW, Audi, Cadillac, Chevrolet, Dodge, Ford, Honda, Nissan, Tesla, McLaren, Bugatti, Rolls-Royce, Bentley, Aston Martin, Jaguar, Jeep, Land Rover, Lexus, Infiniti, Maserati, Pagani, Pontiac, Chrysler, Buick, Lincoln, Hummer, Mitsubishi, Hyundai, Volvo, Holden, Volkswagen, MINI, Fisker, Koenigsegg, Harley-Davidson, Kawasaki, Suzuki, Ducati
 - **10 Firearm Manufacturers + 45 Real Firearm Models (71 hashes):** Glock 17, Beretta 92FS/M9A3/1301, Colt 1911/Python/M4A1, HK MP5/G36, FN P90/SCAR-L/M249, AK-47/AK-74M/Saiga-12, Smith & Wesson, Mossberg 500/590, Remington 870/700/MSR, Taurus, Axon Taser
 - Includes opt-in `car_models_iconic` toggle in `scripts\lib\real_brands_vi_config.luau` if you want real model names too.
 

@@ -1,11 +1,11 @@
 --!strict
--- Real Apps VI v1.1.0
--- Rebrands GTA VI in-game phone apps (RydeMe -> Uber, BuckMe -> Cash App, WhatUp -> WhatsApp,
--- Snapmatic -> Instagram, WAiNK -> ChatGPT) — both labels (text_override) AND home-screen / small
--- icons (picture_load + picture_bind) cleanly via VISE 0.9.5+.
+-- Real Apps VI v1.2.0
+-- Rebrands GTA VI's complete in-game smartphone home screen (16 apps: Uber, Cash App, WhatsApp,
+-- Instagram, ChatGPT, Weather Channel, Miami Herald, Google Maps, Photos, Pro Camera, Apple Fitness,
+-- Tinder, Coinbase, Zillow, AAA Roadside, Reminders) — both labels AND 128x128 / 64x64 icons cleanly via VISE 0.9.5+.
 -- License: MIT
 
-local VERSION = "1.1.1"
+local VERSION = "1.2.0"
 local TAG = "[RealAppsVI] "
 
 local ok_cfg, Config = pcall(require, "real_apps_vi_config")

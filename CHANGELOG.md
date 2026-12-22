@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.4.0] - 2026-12-21
+- Updated bundled **Real Apps VI** from `v1.1.1` → **`v1.2.0`** (**Complete Phone Home Screen Expansion — now 16 apps, 32 crisp `128x128` & `64x64` icons, and 79 verified text labels!**):
+  - Adds **The Weather Channel** *(Weather)*, **Miami Herald** *(News / Weazel News)*, **Google Maps** *(Map)*, **Photos** *(Gallery)*, **Pro Camera** *(Camera)*, **Apple Fitness** *(Fitness)*, **Tinder** *(Dating)*, **Coinbase** *(DacityCoin)*, **Zillow** *(Vice City Real Estate)*, **AAA Roadside** *(Scooter Bros)*, and **iOS Reminders** *(Reminders)*.
+  - Entire 4-mod suite uses **`497 / 512`** global VISE text slots (`501 / 512` with `drug_phone`), leaving safe headroom with zero overflows.
+
 ## [1.3.0] - 2026-12-21
 - Updated bundled **Real South Florida** to **`v1.2.0`** (+20 iconic Miami Parks, Museums, Hospitals, Raceways & Pro Teams — **Bayfront Park, Bayside Marketplace, South Pointe Park, Wynwood Walls, loanDepot park, Homestead-Miami Speedway, Sebring International Raceway, Perez Art Museum Miami, Adrienne Arsht Center, Government Center, Zoo Miami, Jackson Memorial Hospital, Bahia Honda State Park, Miami Heat / Dolphins / Marlins** — 154 places & roads / 302 hashes).
 - Updated bundled **Real Brands VI** to **`v1.0.1`** (Compact HUD Slot Optimization saving 74 VISE slots — entire 4-mod Overhaul uses just **`478 / 512`** global slots with 34 slots free!).
