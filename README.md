@@ -2,7 +2,7 @@
 
 ![Real Florida Overhaul Banner](docs/banner.jpg)
 
-**The complete, 100% crash-free, non-destructive real-world Miami & South Florida overhaul for GTA VI (1.0.2.1) — bundling all 5 mods of the Real Miami Suite into a single one-click VISE 0.9.5+ pack.**
+**The complete, 100% crash-free, non-destructive real-world Miami & South Florida overhaul for GTA VI (1.0.2.1) — bundling all 4 mods of the Real Miami Suite into a single one-click VISE 0.9.5+ pack.**
 
 - **Zero `.rpf` or `.ttpf` game files modified** — uninstalling restores 100% stock GTA VI immediately.
 - **Zero `0xC0000005` crashes** — replaces legacy memory-scanning ASIs with VISE 0.9.5+'s native `vise.gameui.text_override`, `picture_bind`, and `vise-textures.asi`.
@@ -40,7 +40,7 @@
 - **All 18 Stock GTA VI Phone Apps Rebranded:** **Uber** *(RydeMe)* · **Cash App** *(BuckMe)* · **WhatsApp** *(WhatUp)* · **Instagram** *(Snapmatic)* · **ChatGPT** *(WAiNK)* · **The Weather Channel** *(Weather)* · **Miami Herald** *(News)* · **Google Maps** *(Map)* · **Photos** *(Gallery)* · **Pro Camera** *(Camera)* · **Apple Fitness** *(Fitness)* · **Tinder** *(Dating)* · **Coinbase** *(DacityCoin)* · **Zillow** *(Real Estate)* · **AAA Roadside** *(Scooter Bros)* · **iOS Reminders** · **Phone** *(Contacts)* · **Settings**
 - **NEW In-App Branding & Miami Wallpapers:** Replaces **Cash App** tiled background & HUD `$`, **Coinbase** blue splash screen, **AAA Roadside** avatar, and all **8** stock phone wallpapers with **Miami Vice Sunset** & **Brickell Neon Skyline** wallpapers!
 
-### 4. Real Brands VI (`v1.5.0`) — **Full 282-Label Mode** + **86 Real Car Models** + **109 `.dgtex` Badges, Ammo & Miami Sports Jerseys**
+### 4. Real Brands VI (`v1.5.1`) — **Full 282-Label Mode** + **86 Real Car Models** + **109 `.dgtex` Badges, Ammo & Miami Sports Jerseys** + **5 Native Miami Radio Stations**
 ![Real 3D Car Badges Preview](docs/badges_preview.png)
 ![Miami Sports Jerseys & Real Ammo Boxes Preview](docs/jerseys_ammo_preview.png)
 - **82 Real 3D Car Badges + Chevrolet Tachometer Gauge Cluster (`mods\textures\real-brands\badges\` — 83 `.dgtex`):** Physical emblem overrides across **18 brands** (**Ford, Dodge/Ram, Chevrolet/Corvette, Cadillac, Lamborghini, Porsche, Mitsubishi, Buick, Ferrari, Honda, BMW/M, Toyota, Land Rover, Audi R8, Jaguar, Kawasaki, Ducati, Hummer**) PLUS the **Chevrolet** gauge cluster replacing `DECLASSE`.
@@ -51,7 +51,7 @@
 - **10 Firearm Manufacturers + 31 Core Weapon-Wheel Models (57 hashes):** Glock 17/MOS, Beretta 92FS/M9A3/1301/A300/686, Colt 1911/Python/M4A1, HK MP5/MP5K/G36, AK-47/AK-74M/Saiga-12, Smith & Wesson .38/Model 29/M&P15, Mossberg 500/590/Patriot, Remington 870/700/MSR, Taurus 856/Raging Bull, Zastava M92, Norinco Type 79, Axon Taser
 - Toggle `Config.compact_hud_only = false` in `scripts\lib\real_brands_vi_config.luau` if running standalone to also include 74 secondary mod-shop make duplicates + 14 long-form firearm strings.
 
-### 5. Real Miami Radio (`v1.0.0`) — **5 Native Miami Radio Wheel Stations** + Drop-In `.wav` Music Player
+#### Included in Real Brands VI: Real Miami Radio — **5 Native Miami Radio Wheel Stations** + Drop-In `.wav` Music Player
 ![Real Miami Radio Wheel Preview](docs/radio_preview.png)
 - Registers **Power 96 (96.5 FM)**, **Y100 Miami (100.7 FM)**, **99 JAMZ (99.1 FM)**, **El Zol 106.7 FM**, and **Miami Vice 80s FM (88.4 FM)** right onto GTA VI's native radio wheel using official station logos via `vise.gameui.radio.station_add` + `tile_set` (`0` text slots, `0` `picture_bind` slots!).
 - Drop your own `.wav` tracks (or `.mp3`/`.ogg`/`.flac` with `ffmpeg`) into `scripts\real_miami_radio\stations\<station>\` and double-click **`Sync-Radio-Tracks.bat`**!
