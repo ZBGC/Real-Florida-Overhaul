@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.3.0] - 2026-12-21
+- Updated bundled **Real South Florida** to **`v1.2.0`** (+20 iconic Miami Parks, Museums, Hospitals, Raceways & Pro Teams — **Bayfront Park, Bayside Marketplace, South Pointe Park, Wynwood Walls, loanDepot park, Homestead-Miami Speedway, Sebring International Raceway, Perez Art Museum Miami, Adrienne Arsht Center, Government Center, Zoo Miami, Jackson Memorial Hospital, Bahia Honda State Park, Miami Heat / Dolphins / Marlins** — 154 places & roads / 302 hashes).
+- Updated bundled **Real Brands VI** to **`v1.0.1`** (Compact HUD Slot Optimization saving 74 VISE slots — entire 4-mod Overhaul uses just **`478 / 512`** global slots with 34 slots free!).
+
 ## [1.2.0] - 2026-12-21
 - Updated bundled **Real South Florida** from `v1.0.2` → **`v1.1.0`** (**+28 iconic Miami Streets, Causeways & Highways**, 134 places & roads / 254 verified hashes — `Ocean Drive`, `Collins Ave`, `Biscayne Blvd`, `Brickell Ave`, `Calle Ocho`, `MacArthur / Julia Tuttle / Rickenbacker / Venetian Causeways`, `Seven Mile Bridge`, `I-95`, `I-395`, `I-195`, `Florida's Turnpike`, `Overseas Hwy (US-1)`, `Palmetto Expy`, `Dolphin Expy`, plus 10 opt-in extra streets).
 

@@ -1,68 +1,67 @@
--- Real Brands VI v1.0.0 - Vehicle & Weapon Brand Configuration
+-- Real Brands VI v1.0.1 - Vehicle & Weapon Brand Configuration
 -- Crash-free replacement for memory-patching brand ASIs using VISE 0.9.5+ native text_override.
--- Edit any replacement name below or toggle any category on/off.
 --
--- VISE Global Slot Note:
--- VISE shares 512 text_override slots across all loaded Luau scripts.
--- Default categories enabled below use 190 slots, leaving room to run alongside
--- Real-South-Florida (226) + Real-Apps-VI (60) safely under 512!
--- Set `car_models_iconic = true` if you run Real-Brands-VI standalone or disable weapon_models.
+-- VISE Global Slot Optimization (v1.0.1):
+-- Default categories use just 116 slots (all 45 vehicle HUD makes + 55 firearms),
+-- freeing 70+ slots so you can run the full Real Florida Overhaul (302 places/parks/streets +
+-- 60 phone apps + 116 brands = 478/512 slots) with plenty of headroom!
 
 local Config = {}
 
 Config.enabled = {
-    car_makes = true,          -- 45 car/bike makes (119 slots) - rebrands ALL vehicles on HUD & shops
-    weapon_makes = true,       -- 10 firearm manufacturers (20 slots)
-    weapon_models = true,      -- 45 firearm names (51 slots)
-    car_models_iconic = false, -- Opt-in: 46 iconic car model names (47 slots)
+    car_makes = true,           -- 45 car/bike HUD makes (45 primary slots)
+    weapon_makes = true,        -- 10 firearm manufacturers (20 slots)
+    weapon_models = true,       -- 45 firearm names (51 slots)
+    car_makes_extra = false,    -- Opt-in: secondary mod-shop/livery menu duplicates (74 slots)
+    car_models_iconic = false,  -- Opt-in: 46 iconic car model names (47 slots)
 }
 
 Config.categories = {
     car_makes = {
-        { orig = "Albany", name = "Cadillac", hashes = { 0x43F665B1, 0x82F99CAA, 0x8AC48570 } },
-        { orig = "Annis", name = "Nissan", hashes = { 0x49573615, 0x9257F5D5, 0xE4D5398C } },
-        { orig = "Ascot", name = "Bentley", hashes = { 0x59489036, 0xA220B308, 0xD2A4E8F7 } },
-        { orig = "Benefactor", name = "Mercedes-Benz", hashes = { 0x82983F90, 0xB49C57FF, 0xCA6F01EF, 0xCFBB35AA } },
-        { orig = "BF", name = "Volkswagen", hashes = { 0x09A5A319, 0x555CBC21 } },
-        { orig = "Bollokan", name = "Hyundai", hashes = { 0x45CAA814, 0x937C8B06 } },
-        { orig = "Bravado", name = "Dodge", hashes = { 0x39822F0B, 0x6CBEC845, 0xC33EC64C } },
-        { orig = "Buckingham", name = "Rolls-Royce", hashes = { 0x16FA3508, 0x5E278718, 0xE751BD65 } },
-        { orig = "Canis", name = "Jeep", hashes = { 0x3D11DF12, 0xE2640AF2, 0xEBDFC681 } },
-        { orig = "Cheval", name = "Holden", hashes = { 0x0CD88EC0, 0x91B12AE6, 0xD59D19FC } },
-        { orig = "Coil", name = "Tesla", hashes = { 0x021D2FA6, 0x257AB9BA, 0x705B85BD } },
-        { orig = "Declasse", name = "Chevrolet", hashes = { 0x15BE1D9D, 0x3A68E9DC, 0x8E3131D9 } },
+        { orig = "Albany", name = "Cadillac", hashes = { 0x43F665B1 } },
+        { orig = "Annis", name = "Nissan", hashes = { 0x9257F5D5 } },
+        { orig = "Ascot", name = "Bentley", hashes = { 0x59489036 } },
+        { orig = "Benefactor", name = "Mercedes-Benz", hashes = { 0xCA6F01EF } },
+        { orig = "BF", name = "Volkswagen", hashes = { 0x555CBC21 } },
+        { orig = "Bollokan", name = "Hyundai", hashes = { 0x937C8B06 } },
+        { orig = "Bravado", name = "Dodge", hashes = { 0xC33EC64C } },
+        { orig = "Buckingham", name = "Rolls-Royce", hashes = { 0x5E278718 } },
+        { orig = "Canis", name = "Jeep", hashes = { 0xE2640AF2 } },
+        { orig = "Cheval", name = "Holden", hashes = { 0x91B12AE6 } },
+        { orig = "Coil", name = "Tesla", hashes = { 0x705B85BD } },
+        { orig = "Declasse", name = "Chevrolet", hashes = { 0x8E3131D9 } },
         { orig = "Dewbauchee", name = "Aston Martin", hashes = { 0x84D6245F } },
-        { orig = "Dinka", name = "Honda", hashes = { 0x2377B910, 0x80954F5B, 0xF6CC87D3 } },
-        { orig = "Dundreary", name = "Lincoln", hashes = { 0x2C051A39, 0x5A2A2678, 0xB49CC0DB } },
-        { orig = "Emperor", name = "Lexus", hashes = { 0x28D643CD, 0xA5EA3D46 } },
-        { orig = "Enus", name = "Bentley", hashes = { 0xE96244EA, 0xFDACADB4 } },
-        { orig = "Fathom", name = "Infiniti", hashes = { 0x377360E3, 0xFAA8E777 } },
-        { orig = "Gallivanter", name = "Land Rover", hashes = { 0x0D7E0D21, 0x77689A22, 0x928D8F43 } },
-        { orig = "Granforma", name = "Pagani", hashes = { 0x1B1BA85C, 0x60D20B39 } },
-        { orig = "Grotti", name = "Ferrari", hashes = { 0x3D60C83D, 0xC46B7AF9, 0xEE28C092 } },
+        { orig = "Dinka", name = "Honda", hashes = { 0xF6CC87D3 } },
+        { orig = "Dundreary", name = "Lincoln", hashes = { 0x2C051A39 } },
+        { orig = "Emperor", name = "Lexus", hashes = { 0xA5EA3D46 } },
+        { orig = "Enus", name = "Bentley", hashes = { 0xFDACADB4 } },
+        { orig = "Fathom", name = "Infiniti", hashes = { 0x377360E3 } },
+        { orig = "Gallivanter", name = "Land Rover", hashes = { 0x77689A22 } },
+        { orig = "Granforma", name = "Pagani", hashes = { 0x60D20B39 } },
+        { orig = "Grotti", name = "Ferrari", hashes = { 0x3D60C83D } },
         { orig = "Hijak", name = "Fisker", hashes = { 0x8AB896ED } },
-        { orig = "Imponte", name = "Pontiac", hashes = { 0x67670AF9, 0x91A5156D, 0xA449DAD3 } },
-        { orig = "Invetero", name = "Chevrolet", hashes = { 0x1C21A948, 0x4FB08E27, 0x7C740677 } },
-        { orig = "Karin", name = "Toyota", hashes = { 0x2283966D, 0x458F1336, 0xC0A77251 } },
-        { orig = "Lampadati", name = "Maserati", hashes = { 0x459BE5D6, 0x8958F380, 0x9F792FF5 } },
-        { orig = "Maibatsu", name = "Mitsubishi", hashes = { 0x64A6746F, 0xCB04EF25, 0xE53C3B7E } },
-        { orig = "Mammoth", name = "Hummer", hashes = { 0xA0BE9A09, 0xC7F27336, 0xD1E514D0 } },
-        { orig = "Nagasaki", name = "Kawasaki", hashes = { 0x9BE9AD17, 0xACD7918C, 0xE7C4385A } },
-        { orig = "Obey", name = "Audi", hashes = { 0x82D576B2, 0x9ECA3616, 0xC1F2E09D } },
-        { orig = "Ocelot", name = "Jaguar", hashes = { 0x33A652A9, 0xE70FDAE9, 0xFEE672BE } },
-        { orig = "Pegassi", name = "Lamborghini", hashes = { 0x2045ABE8, 0xBC06A36A, 0xF977EE21 } },
-        { orig = "Pfister", name = "Porsche", hashes = { 0x55176180, 0xCFF5584E, 0xEE04C767 } },
-        { orig = "Principe", name = "Ducati", hashes = { 0xF4CD7393, 0xFBCEA1B7 } },
-        { orig = "Progen", name = "McLaren", hashes = { 0x5A793A57, 0xAD7B0D61, 0xD65E181A } },
-        { orig = "Schyster", name = "Chrysler", hashes = { 0x53E61310, 0x83377064, 0x844F38F7 } },
-        { orig = "Shitzu", name = "Suzuki", hashes = { 0xA543BD1C, 0xC86D7F1C, 0xFD20647A } },
-        { orig = "Truffade", name = "Bugatti", hashes = { 0x388872FF, 0xCB5880EB, 0xD8FB9F35 } },
-        { orig = "Übermacht", name = "BMW", hashes = { 0x9F5DEAEA, 0xC616F66C, 0xCF7F6C89 } },
-        { orig = "Vapid", name = "Ford", hashes = { 0xB8D1DBE2, 0xD425FE2C, 0xEA309838, 0xFC18D3D1 } },
+        { orig = "Imponte", name = "Pontiac", hashes = { 0xA449DAD3 } },
+        { orig = "Invetero", name = "Chevrolet", hashes = { 0x4FB08E27 } },
+        { orig = "Karin", name = "Toyota", hashes = { 0x2283966D } },
+        { orig = "Lampadati", name = "Maserati", hashes = { 0x459BE5D6 } },
+        { orig = "Maibatsu", name = "Mitsubishi", hashes = { 0x64A6746F } },
+        { orig = "Mammoth", name = "Hummer", hashes = { 0xA0BE9A09 } },
+        { orig = "Nagasaki", name = "Kawasaki", hashes = { 0xACD7918C } },
+        { orig = "Obey", name = "Audi", hashes = { 0xC1F2E09D } },
+        { orig = "Ocelot", name = "Jaguar", hashes = { 0xE70FDAE9 } },
+        { orig = "Pegassi", name = "Lamborghini", hashes = { 0xBC06A36A } },
+        { orig = "Pfister", name = "Porsche", hashes = { 0x55176180 } },
+        { orig = "Principe", name = "Ducati", hashes = { 0xFBCEA1B7 } },
+        { orig = "Progen", name = "McLaren", hashes = { 0xAD7B0D61 } },
+        { orig = "Schyster", name = "Chrysler", hashes = { 0x844F38F7 } },
+        { orig = "Shitzu", name = "Suzuki", hashes = { 0xA543BD1C } },
+        { orig = "Truffade", name = "Bugatti", hashes = { 0x388872FF } },
+        { orig = "Übermacht", name = "BMW", hashes = { 0x9F5DEAEA } },
+        { orig = "Vapid", name = "Ford", hashes = { 0xD425FE2C } },
         { orig = "Vulcar", name = "Volvo", hashes = { 0x7516B19F } },
         { orig = "Weeny", name = "MINI", hashes = { 0x7BF56000 } },
-        { orig = "Western", name = "Harley-Davidson", hashes = { 0x40A2A789, 0x705F9089 } },
-        { orig = "Willard", name = "Buick", hashes = { 0x737DAEC2, 0x9FBB29B5, 0xA0FB0333 } },
+        { orig = "Western", name = "Harley-Davidson", hashes = { 0x705F9089 } },
+        { orig = "Willard", name = "Buick", hashes = { 0x737DAEC2 } },
         { orig = "Zirconium", name = "Honda", hashes = { 0xB8DCD9EA } },
     },
     weapon_makes = {
@@ -123,6 +122,48 @@ Config.categories = {
         { orig = "Fortune & Son Laird 350", name = "Mossberg Patriot", hashes = { 0x13A8DC79 } },
         { orig = "Shrewsbury SM-69", name = "Remington 700", hashes = { 0x39FBF17D, 0x3C9DFB73, 0x3DB03763 } },
         { orig = "Shrewsbury SMS-01", name = "Remington MSR", hashes = { 0x4D6B185B, 0xC4E9D4ED } },
+    },
+    car_makes_extra = {
+        { orig = "Albany", name = "Cadillac", hashes = { 0x82F99CAA, 0x8AC48570 } },
+        { orig = "Annis", name = "Nissan", hashes = { 0x49573615, 0xE4D5398C } },
+        { orig = "Ascot", name = "Bentley", hashes = { 0xA220B308, 0xD2A4E8F7 } },
+        { orig = "Benefactor", name = "Mercedes-Benz", hashes = { 0x82983F90, 0xB49C57FF, 0xCFBB35AA } },
+        { orig = "BF", name = "Volkswagen", hashes = { 0x09A5A319 } },
+        { orig = "Bollokan", name = "Hyundai", hashes = { 0x45CAA814 } },
+        { orig = "Bravado", name = "Dodge", hashes = { 0x39822F0B, 0x6CBEC845 } },
+        { orig = "Buckingham", name = "Rolls-Royce", hashes = { 0x16FA3508, 0xE751BD65 } },
+        { orig = "Canis", name = "Jeep", hashes = { 0x3D11DF12, 0xEBDFC681 } },
+        { orig = "Cheval", name = "Holden", hashes = { 0x0CD88EC0, 0xD59D19FC } },
+        { orig = "Coil", name = "Tesla", hashes = { 0x021D2FA6, 0x257AB9BA } },
+        { orig = "Declasse", name = "Chevrolet", hashes = { 0x15BE1D9D, 0x3A68E9DC } },
+        { orig = "Dinka", name = "Honda", hashes = { 0x2377B910, 0x80954F5B } },
+        { orig = "Dundreary", name = "Lincoln", hashes = { 0x5A2A2678, 0xB49CC0DB } },
+        { orig = "Emperor", name = "Lexus", hashes = { 0x28D643CD } },
+        { orig = "Enus", name = "Bentley", hashes = { 0xE96244EA } },
+        { orig = "Fathom", name = "Infiniti", hashes = { 0xFAA8E777 } },
+        { orig = "Gallivanter", name = "Land Rover", hashes = { 0x0D7E0D21, 0x928D8F43 } },
+        { orig = "Granforma", name = "Pagani", hashes = { 0x1B1BA85C } },
+        { orig = "Grotti", name = "Ferrari", hashes = { 0xC46B7AF9, 0xEE28C092 } },
+        { orig = "Imponte", name = "Pontiac", hashes = { 0x67670AF9, 0x91A5156D } },
+        { orig = "Invetero", name = "Chevrolet", hashes = { 0x1C21A948, 0x7C740677 } },
+        { orig = "Karin", name = "Toyota", hashes = { 0x458F1336, 0xC0A77251 } },
+        { orig = "Lampadati", name = "Maserati", hashes = { 0x8958F380, 0x9F792FF5 } },
+        { orig = "Maibatsu", name = "Mitsubishi", hashes = { 0xCB04EF25, 0xE53C3B7E } },
+        { orig = "Mammoth", name = "Hummer", hashes = { 0xC7F27336, 0xD1E514D0 } },
+        { orig = "Nagasaki", name = "Kawasaki", hashes = { 0x9BE9AD17, 0xE7C4385A } },
+        { orig = "Obey", name = "Audi", hashes = { 0x82D576B2, 0x9ECA3616 } },
+        { orig = "Ocelot", name = "Jaguar", hashes = { 0x33A652A9, 0xFEE672BE } },
+        { orig = "Pegassi", name = "Lamborghini", hashes = { 0x2045ABE8, 0xF977EE21 } },
+        { orig = "Pfister", name = "Porsche", hashes = { 0xCFF5584E, 0xEE04C767 } },
+        { orig = "Principe", name = "Ducati", hashes = { 0xF4CD7393 } },
+        { orig = "Progen", name = "McLaren", hashes = { 0x5A793A57, 0xD65E181A } },
+        { orig = "Schyster", name = "Chrysler", hashes = { 0x53E61310, 0x83377064 } },
+        { orig = "Shitzu", name = "Suzuki", hashes = { 0xC86D7F1C, 0xFD20647A } },
+        { orig = "Truffade", name = "Bugatti", hashes = { 0xCB5880EB, 0xD8FB9F35 } },
+        { orig = "Übermacht", name = "BMW", hashes = { 0xC616F66C, 0xCF7F6C89 } },
+        { orig = "Vapid", name = "Ford", hashes = { 0xB8D1DBE2, 0xEA309838, 0xFC18D3D1 } },
+        { orig = "Western", name = "Harley-Davidson", hashes = { 0x40A2A789 } },
+        { orig = "Willard", name = "Buick", hashes = { 0x9FBB29B5, 0xA0FB0333 } },
     },
     car_models_iconic = {
         { orig = "Asterope GZ", name = "Camry", hashes = { 0xD3D366B1 } },

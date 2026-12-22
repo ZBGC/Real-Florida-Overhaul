@@ -4,7 +4,7 @@
 -- Uses native vise.gameui.text_override (up to 255 bytes UTF-8 per label, zero 0xC0000005 crashes).
 -- License: MIT
 
-local VERSION = "1.0.0"
+local VERSION = "1.0.1"
 local TAG = "[RealBrandsVI] "
 
 local ok_cfg, Config = pcall(require, "real_brands_vi_config")
@@ -23,6 +23,7 @@ local CATEGORY_ORDER = {
     "car_makes",
     "weapon_makes",
     "weapon_models",
+    "car_makes_extra",
     "car_models_iconic",
 }
 

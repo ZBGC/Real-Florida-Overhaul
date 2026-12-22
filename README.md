@@ -6,14 +6,15 @@
 
 - **Zero `.rpf` or `.ttpf` game files modified** — uninstalling restores 100% stock GTA VI immediately.
 - **Zero `0xC0000005` crashes** — replaces legacy memory-scanning ASIs with VISE 0.9.5+'s native `vise.gameui.text_override`, `picture_bind`, and `vise-textures.asi`.
-- **Fits safely under VISE's 512 global text-override slot limit** (`504 / 512` used, leaving 8 free slots for other scripts).
+- **Fits safely under VISE's 512 global text-override slot limit** (`478 / 512` used, leaving 34 free slots for other scripts).
 - **Modular by design** — toggle or delete any individual module, category, or signage subfolder anytime.
 
 ---
 
 ## What's Inside This All-in-One Pack
 
-### 1. Real South Florida (`v1.1.0`) — 134 Real Places, Streets & Highways *(254 Hashes)*
+### 1. Real South Florida (`v1.2.0`) — 154 Real Places, Parks, Landmarks, Streets & Highways *(302 Hashes)*
+- **Iconic Parks, Stadiums, Museums & Teams (20 new):** **Bayfront Park, FPL Solar Amphitheater, Bayside Marketplace, South Pointe Park, Wynwood Walls, loanDepot park, Hard Rock Stadium, Homestead-Miami Speedway, Sebring International Raceway, Perez Art Museum Miami (PAMM), Adrienne Arsht Center, Government Center, Zoo Miami, Jackson Memorial Hospital, Bahia Honda State Park, Miami Beach Marina, Miami Heat, Miami Dolphins, Miami Marlins**
 - **Streets, Causeways & Highways (28 active + 10 opt-in):** **Ocean Drive, Collins Ave, Washington Ave, Biscayne Blvd, Brickell Ave, Calle Ocho (SW 8th St), North & South Miami Ave, Coral Way (Miracle Mile), Las Olas Blvd, MacArthur Causeway, Julia Tuttle Causeway, Rickenbacker Causeway, Venetian Causeway, Seven Mile Bridge, PortMiami Bridge, Brickell Avenue Bridge, Sawgrass Mills Bridge, I-95, I-395, I-195, Florida's Turnpike, Overseas Hwy (US-1), Palmetto Expy (SR 826), Dolphin Expy (SR 836), South Dixie Hwy (US-1), Airport Expy (SR 112)**
 - **State & Waters:** Florida, Florida Keys, Everglades, Biscayne Bay, Lake Okeechobee, Gulf of Mexico, Florida Bay, Straits of Florida, Ocala National Forest
 - **Counties:** Miami-Dade County, Broward County, Monroe County, Collier County, Marion County *(+ sub-regions)*
