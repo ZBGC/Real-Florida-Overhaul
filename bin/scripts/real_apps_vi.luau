@@ -5,7 +5,7 @@
 -- Tinder, Coinbase, Zillow, AAA Roadside, Reminders) — both labels AND 128x128 / 64x64 icons cleanly via VISE 0.9.5+.
 -- License: MIT
 
-local VERSION = "1.2.0"
+local VERSION = "1.2.1"
 local TAG = "[RealAppsVI] "
 
 local ok_cfg, Config = pcall(require, "real_apps_vi_config")
@@ -33,30 +33,39 @@ local function apply_text()
 
     local enabled = (Config :: any).enabled or {}
     local apps_tbl = (Config :: any).apps or {}
+    local ext_tbl = (Config :: any).extended_apps or {}
+    local compact_labels = ((Config :: any).compact_labels ~= false)
     local seen: { [number]: boolean } = {}
     local applied_count = 0
     local failed_count = 0
 
-    for app_key, entries in pairs(apps_tbl) do
-        if enabled[app_key] ~= false and type(entries) == "table" then
-            for _, item in ipairs(entries) do
-                local h = item.hash
-                local txt = item.text
-                if type(h) == "number" and h ~= 0 and type(txt) == "string" and #txt > 0 and #txt <= 255 and not seen[h] then
-                    seen[h] = true
-                    local ok, res, err = pcall(g.text_override, h, txt)
-                    if ok and res == true then
-                        applied_count += 1
-                        table.insert(applied_hashes, h)
-                    else
-                        failed_count += 1
-                        if failed_count <= 5 then
-                            vise.log(string.format("%sWARN: text failed 0x%08X (%s): %s", TAG, h, tostring(app_key), tostring(err or res)))
+    local function apply_table(tbl: any)
+        for app_key, entries in pairs(tbl) do
+            if enabled[app_key] ~= false and type(entries) == "table" then
+                for _, item in ipairs(entries) do
+                    local h = item.hash
+                    local txt = item.text
+                    if type(h) == "number" and h ~= 0 and type(txt) == "string" and #txt > 0 and #txt <= 255 and not seen[h] then
+                        seen[h] = true
+                        local ok, res, err = pcall(g.text_override, h, txt)
+                        if ok and res == true then
+                            applied_count += 1
+                            table.insert(applied_hashes, h)
+                        else
+                            failed_count += 1
+                            if failed_count <= 5 then
+                                vise.log(string.format("%sWARN: text failed 0x%08X (%s): %s", TAG, h, tostring(app_key), tostring(err or res)))
+                            end
                         end
                     end
                 end
             end
         end
+    end
+
+    apply_table(apps_tbl)
+    if not compact_labels then
+        apply_table(ext_tbl)
     end
 
     text_done = true

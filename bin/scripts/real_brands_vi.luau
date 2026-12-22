@@ -1,10 +1,11 @@
 --!strict
--- Real Brands VI v1.0.0
--- Crash-free real-world vehicle & firearm brands for GTA VI (1.0.2.1) via VISE 0.9.5+.
--- Uses native vise.gameui.text_override (up to 255 bytes UTF-8 per label, zero 0xC0000005 crashes).
+-- Real Brands VI v1.1.0
+-- Crash-free real-world vehicle makes, iconic car models & firearm brands for GTA VI (1.0.2.1) via VISE 0.9.5+.
+-- Supports Config.compact_hud_only = true (default) to unlock 45 car makes + 46 iconic car models +
+-- 10 firearm makes + 31 core firearms simultaneously (149 slots) safely alongside Real Florida Overhaul!
 -- License: MIT
 
-local VERSION = "1.0.1"
+local VERSION = "1.1.0"
 local TAG = "[RealBrandsVI] "
 
 local ok_cfg, Config = pcall(require, "real_brands_vi_config")
@@ -18,14 +19,27 @@ local applied_count = 0
 local failed_count = 0
 local initialized = false
 
--- Deterministic order so car_makes & weapon_makes always claim slots first.
+-- Deterministic order so primary HUD makes, iconic car models, and core firearms always claim slots first.
 local CATEGORY_ORDER = {
     "car_makes",
+    "car_models_iconic",
     "weapon_makes",
     "weapon_models",
     "car_makes_extra",
-    "car_models_iconic",
+    "weapon_models_long",
 }
+
+local function should_load_category(cat_name: string, enabled: any, compact_hud_only: boolean): boolean
+    if cat_name == "car_makes_extra" then
+        if compact_hud_only then return false end
+        return enabled.car_makes == true and enabled.car_makes_extra ~= false
+    end
+    if cat_name == "weapon_models_long" then
+        if compact_hud_only then return false end
+        return enabled.weapon_models == true and enabled.weapon_models_long ~= false
+    end
+    return enabled[cat_name] == true
+end
 
 local function apply_all()
     if initialized then return end
@@ -36,13 +50,14 @@ local function apply_all()
         return
     end
 
+    local compact_hud_only = ((Config :: any).compact_hud_only ~= false)
     local enabled = (Config :: any).enabled or {}
     local categories = (Config :: any).categories or {}
     local seen: { [number]: boolean } = {}
 
     for _, cat_name in ipairs(CATEGORY_ORDER) do
         local entries = categories[cat_name]
-        if enabled[cat_name] == true and type(entries) == "table" then
+        if should_load_category(cat_name, enabled, compact_hud_only) and type(entries) == "table" then
             for _, item in ipairs(entries) do
                 local new_name = item.name
                 local hashes = item.hashes
@@ -69,8 +84,9 @@ local function apply_all()
     end
 
     initialized = true
-    vise.log(string.format("%sv%s loaded: %d brand label(s) overridden (%d failed)",
-        TAG, VERSION, applied_count, failed_count))
+    local mode_str = compact_hud_only and "compact HUD" or "full"
+    vise.log(string.format("%sv%s (%s mode) loaded: %d brand/model label(s) overridden (%d failed)",
+        TAG, VERSION, mode_str, applied_count, failed_count))
 end
 
 vise.on_tick(function(_dt: number)

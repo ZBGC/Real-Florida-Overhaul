@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.5.0] - 2026-12-21
+- **Unlocked 46 Iconic Real Car Models Simultaneously!**
+  - Updated bundled **Real Brands VI** to **`v1.1.0`** with **`Config.compact_hud_only = true`** + **`car_models_iconic = true`** ON by default (**149** slots: all 45 car makes + **46 real car models** like *Camry, Charger, Mustang GT, Corvette C8, Urus, Escalade ESV, 911, G-Class, AMG E63, Model S, Huracan, SF90 Stradale, Civic, Ram 1500, Wrangler/Explorer* + 10 firearm brands + 31 core firearms!).
+  - Updated bundled **Real Apps VI** to **`v1.2.1`** with **`Config.compact_labels = true`** (**54** core app title slots + all **32** crisp icons), keeping the entire 4-mod suite cleanly under VISE's 512 global text cap (**`505 / 512`**, or **`509 / 512`** with `drug_phone`)!
+
 ## [1.4.0] - 2026-12-21
 - Updated bundled **Real Apps VI** from `v1.1.1` → **`v1.2.0`** (**Complete Phone Home Screen Expansion — now 16 apps, 32 crisp `128x128` & `64x64` icons, and 79 verified text labels!**):
   - Adds **The Weather Channel** *(Weather)*, **Miami Herald** *(News / Weazel News)*, **Google Maps** *(Map)*, **Photos** *(Gallery)*, **Pro Camera** *(Camera)*, **Apple Fitness** *(Fitness)*, **Tinder** *(Dating)*, **Coinbase** *(DacityCoin)*, **Zillow** *(Vice City Real Estate)*, **AAA Roadside** *(Scooter Bros)*, and **iOS Reminders** *(Reminders)*.

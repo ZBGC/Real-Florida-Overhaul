@@ -1,4 +1,4 @@
-# Install.ps1 - Installs Real Florida Overhaul v1.4.0 (Complete Real Miami Suite) into a VISE 0.9.5+ runner folder.
+# Install.ps1 - Installs Real Florida Overhaul v1.5.0 (Complete Real Miami Suite) into a VISE 0.9.5+ runner folder.
 [CmdletBinding()]
 param([string]$RunnerDir)
 $ErrorActionPreference = 'Stop'
@@ -34,7 +34,7 @@ if (-not $target) {
     }
 }
 
-Write-Host "Installing Real Florida Overhaul v1.4.0 (All 4 Real Miami Suite Mods) into: $target" -ForegroundColor Cyan
+Write-Host "Installing Real Florida Overhaul v1.5.0 (All 4 Real Miami Suite Mods + Real Car Models!) into: $target" -ForegroundColor Cyan
 
 # 1. Install Luau scripts, configs & phone app icons
 $scriptsSrc = Join-Path $PSScriptRoot 'bin\scripts'
@@ -53,8 +53,8 @@ Get-ChildItem -Path (Join-Path $scriptsSrc 'real_apps_vi_icons') -Filter '*.png'
     Copy-Item -LiteralPath $_.FullName -Destination (Join-Path $iconsDst $_.Name) -Force
 }
 Write-Host "  [OK] Installed Real South Florida v1.2.0 (154 places, parks & roads / 302 hashes)" -ForegroundColor Green
-Write-Host "  [OK] Installed Real Apps VI v1.2.0 (16 phone apps: 79 labels + 32 crisp icons)" -ForegroundColor Green
-Write-Host "  [OK] Installed Real Brands VI v1.0.1 (45 car makes + 55 firearms / 116 optimized slots)" -ForegroundColor Green
+Write-Host "  [OK] Installed Real Apps VI v1.2.1 (16 phone apps: 54 compact labels + 32 crisp icons)" -ForegroundColor Green
+Write-Host "  [OK] Installed Real Brands VI v1.1.0 (Compact HUD: 45 car makes + 46 iconic car models + 41 firearms / 149 slots)" -ForegroundColor Green
 
 # 2. Install all 36 Real Miami Signs .dgtex overrides
 $texSrc = Join-Path $PSScriptRoot 'bin\mods\textures\real-miami'

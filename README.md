@@ -6,7 +6,7 @@
 
 - **Zero `.rpf` or `.ttpf` game files modified** — uninstalling restores 100% stock GTA VI immediately.
 - **Zero `0xC0000005` crashes** — replaces legacy memory-scanning ASIs with VISE 0.9.5+'s native `vise.gameui.text_override`, `picture_bind`, and `vise-textures.asi`.
-- **Fits safely under VISE's 512 global text-override slot limit** (`497 / 512` used, leaving 15 free slots for other scripts).
+- **Fits safely under VISE's 512 global text-override slot limit** (`505 / 512` suite slots used — even with **46 real iconic car models** enabled simultaneously alongside all 154 places/parks/roads, 16 phone apps & 41 firearms!).
 - **Modular by design** — toggle or delete any individual module, category, or signage subfolder anytime.
 
 ---
@@ -32,15 +32,16 @@
 - **`landmarks\` (12):** **Kaseya Center**, **Hard Rock Stadium**, **PortMiami**, **Sawgrass Mills**, **Everglades Welcome Center**, **Homestead-Miami Speedway**, **Sebring Raceway**, **FPL**, **Miami Parking Authority**
 - **`police\` (1) · `nightlife\` (1) · `banks\` (6):** **City of Miami Police Dept**, **E11EVEN Miami**, and 5 real bank ATMs + Chase posters
 
-### 3. Real Apps VI (`v1.2.0`) — Complete Smartphone Home Screen *(16 Apps: 79 Labels + 32 Icons)*
+### 3. Real Apps VI (`v1.2.1`) — Complete Smartphone Home Screen *(16 Apps: 54 Compact Labels + 32 Icons)*
 ![Real Apps VI Icons Preview](docs/icons_preview.png)
 - **All 16 Stock GTA VI Phone Apps Rebranded:** **Uber** *(RydeMe)* · **Cash App** *(BuckMe)* · **WhatsApp** *(WhatUp)* · **Instagram** *(Snapmatic)* · **ChatGPT** *(WAiNK)* · **The Weather Channel** *(Weather)* · **Miami Herald** *(News / Weazel News)* · **Google Maps** *(Map)* · **Photos** *(Gallery)* · **Pro Camera** *(Camera)* · **Apple Fitness** *(Fitness)* · **Tinder** *(Dating)* · **Coinbase** *(DacityCoin)* · **Zillow** *(Vice City Real Estate)* · **AAA Roadside** *(Scooter Bros)* · **iOS Reminders** *(Reminders)*
 - Includes both verified UI text overrides AND crisp, full-size `128×128` home-screen + `64×64` notification/header circular icons bound live via `vise.gameui.picture_bind`.
 
-### 4. Real Brands VI (`v1.0.1`) — Crash-Free Vehicle & Firearm Brands *(116 Optimized Slots)*
+### 4. Real Brands VI (`v1.1.0`) — Compact HUD Mode: Real Car Makes, **46 Iconic Car Models** & Firearms *(149 Slots)*
 - **45 Vehicle Manufacturers (45 primary HUD hashes + 74 opt-in secondary):** Toyota, Ferrari, Lamborghini, Mercedes-Benz, Porsche, BMW, Audi, Cadillac, Chevrolet, Dodge, Ford, Honda, Nissan, Tesla, McLaren, Bugatti, Rolls-Royce, Bentley, Aston Martin, Jaguar, Jeep, Land Rover, Lexus, Infiniti, Maserati, Pagani, Pontiac, Chrysler, Buick, Lincoln, Hummer, Mitsubishi, Hyundai, Volvo, Holden, Volkswagen, MINI, Fisker, Koenigsegg, Harley-Davidson, Kawasaki, Suzuki, Ducati
-- **10 Firearm Manufacturers + 45 Real Firearm Models (71 hashes):** Glock 17, Beretta 92FS/M9A3/1301, Colt 1911/Python/M4A1, HK MP5/G36, FN P90/SCAR-L/M249, AK-47/AK-74M/Saiga-12, Smith & Wesson, Mossberg 500/590, Remington 870/700/MSR, Taurus, Axon Taser
-- Includes opt-in `car_models_iconic` toggle in `scripts\lib\real_brands_vi_config.luau` if you want real model names too.
+- **46 Iconic Real Car Models (47 hashes — NOW ON BY DEFAULT!):** **Camry, '19 Charger, '07 Charger, Police Charger, Mustang, Mustang GT, Mustang Mach 1, '65 Mustang, '95 F50, '96 Diablo, Crown Victoria, 911 (992), '88 911, Escalade ESV, Suburban LTZ, Police Suburban, Camaro ZL1 Convertible, Corvette, Corvette C8, Viper, Challenger SRT Demon, Urus, Huracan, SF90 Stradale, G-Class, AMG E63, Range Rover Sport, Cullinan, F-450 Super Duty, Explorer, Model S, Civic, M2, X5 M, RS5, A4, Taycan, Senna, Divo, Navigator L, Ram 1500, Ram 3500, Durango, 300C, H2**
+- **10 Firearm Manufacturers + 31 Core Weapon-Wheel Models (57 hashes):** Glock 17/MOS, Beretta 92FS/M9A3/1301/A300/686, Colt 1911/Python/M4A1, HK MP5/MP5K/G36, AK-47/AK-74M/Saiga-12, Smith & Wesson .38/Model 29/M&P15, Mossberg 500/590/Patriot, Remington 870/700/MSR, Taurus 856/Raging Bull, Zastava M92, Norinco Type 79, Axon Taser
+- Toggle `Config.compact_hud_only = false` in `scripts\lib\real_brands_vi_config.luau` if running standalone to also include 74 secondary mod-shop make duplicates + 14 long-form firearm strings.
 
 ---
 
