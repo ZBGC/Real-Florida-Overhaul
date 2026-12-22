@@ -6,14 +6,14 @@
 
 - **Zero `.rpf` or `.ttpf` game files modified** — uninstalling restores 100% stock GTA VI immediately.
 - **Zero `0xC0000005` crashes** — replaces legacy memory-scanning ASIs with VISE 0.9.5+'s native `vise.gameui.text_override`, `picture_bind`, and `vise-textures.asi`.
-- **Fits safely under VISE's 512 global text-override slot limit** (`505 / 512` suite slots used — even with **46 real iconic car models** enabled simultaneously alongside all 154 places/parks/roads, 18 phone apps, 10 custom map blips & **187** `.dgtex` textures!).
+- **Fits with massive headroom (`628 / 1,024` dedicated `VISE::_SET_TEXT_LABEL` slots + `0 / 512` `vise.gameui.text_override` + `0 / 16` `picture_bind` slots!):** `Install.ps1` automatically configures `vise.ini` (`text_label_max_overrides = 1024`, `text_label_store_kib = 1024`) — unlocking **every single place, extra street, car make, mod-shop duplicate, 46 iconic car models, 55 firearms & 79 phone labels simultaneously** while leaving 100% of `vise.gameui.text_override` & `picture_bind` free for `Homestead`, `ExtendedShops`, `VICEHUSTLING`, `bhm`, and `Leonida Exchange`!
 - **Modular by design** — toggle or delete any individual module, category, or signage subfolder anytime.
 
 ---
 
 ## What's Inside This All-in-One Pack
 
-### 1. Real South Florida (`v1.3.0`) — 154 Real Places, Parks, Landmarks & Highways + **10 Custom Miami Map Blips** *(302 Hashes + 10 Blips)*
+### 1. Real South Florida (`v1.4.0`) — 164 Real Places, Parks, Landmarks & Highways + **10 Native `.dgtex` Miami Map Blips** *(312 Hashes + 10 `.dgtex`)*
 ![Custom Miami Map Blips Preview](docs/blips_preview.png)
 - **NEW Custom Real-World Map & Radar Blips (0 Text Slots!):** Replaces stock map/minimap icons for **E11EVEN** *(neon `11`)*, **Club Space** *(replacing The Vault's `V`)*, **MIA Airport**, **Kaseya Center / Miami Heat**, **Hard Rock Stadium**, **Jackson Memorial Hospital**, **Homestead-Miami / Sebring Speedway**, plus **Naples Police** & **Miami Firearms** avatars!
 - **Iconic Parks, Stadiums, Museums & Teams (20 new):** **Bayfront Park, FPL Solar Amphitheater, Bayside Marketplace, South Pointe Park, Wynwood Walls, loanDepot park, Hard Rock Stadium, Homestead-Miami Speedway, Sebring International Raceway, Perez Art Museum Miami (PAMM), Adrienne Arsht Center, Government Center, Zoo Miami, Jackson Memorial Hospital, Bahia Honda State Park, Miami Beach Marina, Miami Heat, Miami Dolphins, Miami Marlins**
@@ -35,12 +35,12 @@
 - **`landmarks\` (15):** **Kaseya Center**, **Hard Rock Stadium**, **PortMiami**, **Miami Beach Marina**, **Bayside Marketplace** flags, **Sawgrass Mills**, **Everglades Welcome Center**, **Homestead-Miami Speedway**, **Sebring Raceway**, **FPL**, **Miami Parking Authority**
 - **`nightlife\` (2) · `banks\` (6):** **E11EVEN Miami** aerial plane banner & **E11EVEN Valet Parking**, and 5 real bank ATMs + Chase posters
 
-### 3. Real Apps VI (`v1.3.0`) — **100% Smartphone Home Screen, In-App Branding & Miami Wallpapers** *(18 Apps / 36 Icons + 4 In-App + 8 Wallpapers)*
+### 3. Real Apps VI (`v1.4.0`) — **100% Smartphone Home Screen, In-App Branding & Miami Wallpapers** *(All 79 Labels + 48 Native `.dgtex`)*
 ![Real Apps VI Icons Preview](docs/icons_preview.png)
 - **All 18 Stock GTA VI Phone Apps Rebranded:** **Uber** *(RydeMe)* · **Cash App** *(BuckMe)* · **WhatsApp** *(WhatUp)* · **Instagram** *(Snapmatic)* · **ChatGPT** *(WAiNK)* · **The Weather Channel** *(Weather)* · **Miami Herald** *(News)* · **Google Maps** *(Map)* · **Photos** *(Gallery)* · **Pro Camera** *(Camera)* · **Apple Fitness** *(Fitness)* · **Tinder** *(Dating)* · **Coinbase** *(DacityCoin)* · **Zillow** *(Real Estate)* · **AAA Roadside** *(Scooter Bros)* · **iOS Reminders** · **Phone** *(Contacts)* · **Settings**
 - **NEW In-App Branding & Miami Wallpapers:** Replaces **Cash App** tiled background & HUD `$`, **Coinbase** blue splash screen, **AAA Roadside** avatar, and all **8** stock phone wallpapers with **Miami Vice Sunset** & **Brickell Neon Skyline** wallpapers!
 
-### 4. Real Brands VI (`v1.3.0`) — Compact HUD + **46 Iconic Car Models** + **99 `.dgtex` Badges, Ammo & Miami Sports Jerseys** *(149 Slots + 99 `.dgtex`)*
+### 4. Real Brands VI (`v1.4.0`) — **Full 237-Label Mode** + **46 Iconic Car Models** + **99 `.dgtex` Badges, Ammo & Miami Sports Jerseys**
 ![Real 3D Car Badges Preview](docs/badges_preview.png)
 ![Miami Sports Jerseys & Real Ammo Boxes Preview](docs/jerseys_ammo_preview.png)
 - **82 Real 3D Car Badges + Chevrolet Tachometer Gauge Cluster (`mods\textures\real-brands\badges\` — 83 `.dgtex`):** Physical emblem overrides across **18 brands** (**Ford, Dodge/Ram, Chevrolet/Corvette, Cadillac, Lamborghini, Porsche, Mitsubishi, Buick, Ferrari, Honda, BMW/M, Toyota, Land Rover, Audi R8, Jaguar, Kawasaki, Ducati, Hummer**) PLUS the **Chevrolet** gauge cluster replacing `DECLASSE`.
@@ -62,7 +62,7 @@
 ## One-Click Installation
 1. Close GTA VI.
 2. *(Important)* If you previously installed legacy memory-patching ASIs (`mods\RealPlaces_BySFXenzo.asi` or `mods\RealBrands_BySFXenzo.asi`), remove them or rename them to `.asi.disabled` so they cannot conflict or crash.
-3. Extract `Real-Florida-Overhaul-v2.0.0.zip` anywhere and double-click **`Install.bat`**.
+3. Extract `Real-Florida-Overhaul-v2.1.0.zip` anywhere and double-click **`Install.bat`**.
    - Auto-detects VODKA / VISE, installs all 4 modules, and creates the zero-byte `data\ttdb` junction automatically on VODKA so `vise-textures.asi` activates on first launch.
 4. Launch GTA VI!
 

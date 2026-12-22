@@ -1,16 +1,15 @@
--- Real Brands VI v1.1.0 - Vehicle Make, Iconic Car Model & Firearm Brand Configuration
--- Crash-free replacement for memory-patching brand ASIs using VISE 0.9.5+ native text_override.
+-- Real Brands VI v1.4.0 - Vehicle Make, Iconic Car Model & Firearm Brand Configuration
+-- Crash-free replacement for memory-patching brand ASIs using VISE's 1,024-slot VISE::_SET_TEXT_LABEL
+-- store (with automatic seamless overflow to vise.gameui.text_override).
 --
--- COMPACT HUD MODE (compact_hud_only = true, ON by default):
---   Uses the 1 primary HUD joaat hash per car make (45 slots instead of 119) + skips redundant
---   long-form shop-suffix gun strings (15 slots), freeing 89 VISE slots so you can run
---   car_models_iconic = true (Camry, Charger, Mustang GT, Corvette C8, Urus, Escalade, 911,
---   G-Class, Model S, etc.) SIMULTANEOUSLY with the entire Real Florida Overhaul under the 512 cap!
---   (Set compact_hud_only = false if running Real Brands VI standalone without Real South Florida.)
+-- FULL MODE (compact_hud_only = false, NOW ON BY DEFAULT!):
+--   All 45 Car Makes (all 119 HUD + mod-shop hashes) + All 46 Iconic Car Models (47 hashes) +
+--   All 10 Firearm Makes (20 hashes) + All 45 Firearm Models (51 hashes) = 237 labels running
+--   SIMULTANEOUSLY alongside the entire Real Florida Overhaul with 0 text_override slots used!
 
 local Config = {}
 
-Config.compact_hud_only = true  -- true = 149 slots (fits full Overhaul!) | false = 237 slots (standalone full)
+Config.compact_hud_only = false  -- false = all 237 labels (default via 1,024-slot native store!) | true = 149 compact slots
 
 Config.enabled = {
     car_makes = true,           -- 45 real car/bike HUD makes (45 primary slots; +74 extra if compact_hud_only = false)

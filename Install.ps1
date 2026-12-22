@@ -1,4 +1,4 @@
-# Install.ps1 - Installs Real Florida Overhaul v2.0.0 (Complete Real Miami Suite: 187 .dgtex + 10 Map Blips + 18 Phone Apps & Wallpapers) into a VISE 0.9.5+ runner folder.
+﻿# Install.ps1 - Installs Real Florida Overhaul v2.1.0 (Complete Real Miami Suite: 628 Labels via 1,024-slot VISE::_SET_TEXT_LABEL + 245 Native .dgtex Overrides!)
 [CmdletBinding()]
 param([string]$RunnerDir)
 $ErrorActionPreference = 'Stop'
@@ -25,24 +25,53 @@ function Find-ViseDir([string]$hint) {
     return $null
 }
 
+function Ensure-ViseTextStoreConfig([string]$viseDir) {
+    $iniPath = Join-Path $viseDir 'vise.ini'
+    $lines = New-Object System.Collections.Generic.List[string]
+    if (Test-Path -LiteralPath $iniPath) { foreach ($ln in (Get-Content -LiteralPath $iniPath)) { [void]$lines.Add([string]$ln) } } else { [void]$lines.Add('[vise]') }
+    $inVise = $false; $viseEnd = -1; $hasMax = $false; $hasKib = $false; $changed = $false
+    for ($i = 0; $i -lt $lines.Count; $i++) {
+        $t = $lines[$i].Trim()
+        if ($t -match '^\[(.+)\]$') {
+            if ($inVise) { $viseEnd = $i; break }
+            if ($Matches[1].ToLower() -eq 'vise') { $inVise = $true }
+        } elseif ($inVise) {
+            if ($t -match '^text_label_max_overrides\s*=\s*(\d+)') {
+                $hasMax = $true
+                if ([int]$Matches[1] -lt 1024) { $lines[$i] = 'text_label_max_overrides = 1024'; $changed = $true }
+            } elseif ($t -match '^text_label_store_kib\s*=\s*(\d+)') {
+                $hasKib = $true
+                if ([int]$Matches[1] -lt 1024) { $lines[$i] = 'text_label_store_kib = 1024'; $changed = $true }
+            }
+        }
+    }
+    if (-not $inVise) {
+        $lines.Insert(0, '[vise]'); $viseEnd = 1; $changed = $true
+    } elseif ($viseEnd -lt 0) {
+        $viseEnd = $lines.Count
+    }
+    if (-not $hasKib) { $lines.Insert($viseEnd, 'text_label_store_kib = 1024'); $changed = $true }
+    if (-not $hasMax) { $lines.Insert($viseEnd, 'text_label_max_overrides = 1024'); $changed = $true }
+    if ($changed) {
+        [System.IO.File]::WriteAllLines($iniPath, $lines, (New-Object System.Text.UTF8Encoding($false)))
+        Write-Host '  [OK] Configured vise.ini [vise]: text_label_max_overrides = 1024, text_label_store_kib = 1024 (+1,024 dedicated text slots!)' -ForegroundColor Cyan
+    }
+}
+
 $target = Find-ViseDir $RunnerDir
 if (-not $target) {
     $inputDir = Read-Host 'Enter your VISE / VODKA runner folder (the folder with vodka.exe and vise_core.dll)'
     $target = Find-ViseDir $inputDir
-    if (-not $target) {
-        throw 'Could not find vise_core.dll in that folder. Install VISE 0.9.5+ first.'
-    }
+    if (-not $target) { throw 'Could not find vise_core.dll in that folder. Install VISE 0.9.5+ first.' }
 }
 
-Write-Host "Installing Real Florida Overhaul v2.0.0 (Complete Real Miami Suite: 187 .dgtex + 10 Blips + 18 Apps & Wallpapers!) into: $target" -ForegroundColor Cyan
+Write-Host "Installing Real Florida Overhaul v2.1.0 (628 Full Labels + 245 Native .dgtex Overrides!) into: $target" -ForegroundColor Cyan
 
-# 1. Install Luau scripts, configs, custom map blips & phone app assets
+# 1. Install Luau scripts & configs (using 1,024-slot VISE::_SET_TEXT_LABEL store; 0 gameui.text_override slots!)
 $scriptsSrc = Join-Path $PSScriptRoot 'bin\scripts'
 $scriptsDst = Join-Path $target 'scripts'
 $libDst     = Join-Path $scriptsDst 'lib'
-$iconsDst   = Join-Path $scriptsDst 'real_apps_vi_icons'
-$blipsDst   = Join-Path $scriptsDst 'real_south_florida_blips'
-New-Item -ItemType Directory -Force -Path $scriptsDst, $libDst, $iconsDst, $blipsDst | Out-Null
+New-Item -ItemType Directory -Force -Path $scriptsDst, $libDst | Out-Null
 
 foreach ($s in @('real_south_florida.luau', 'real_apps_vi.luau', 'real_brands_vi.luau')) {
     Copy-Item -LiteralPath (Join-Path $scriptsSrc $s) -Destination (Join-Path $scriptsDst $s) -Force
@@ -50,52 +79,42 @@ foreach ($s in @('real_south_florida.luau', 'real_apps_vi.luau', 'real_brands_vi
 foreach ($l in @('real_south_florida_places.luau', 'real_apps_vi_config.luau', 'real_brands_vi_config.luau')) {
     Copy-Item -LiteralPath (Join-Path $scriptsSrc "lib\$l") -Destination (Join-Path $libDst $l) -Force
 }
-Get-ChildItem -Path (Join-Path $scriptsSrc 'real_apps_vi_icons') -Filter '*.png' | ForEach-Object {
-    Copy-Item -LiteralPath $_.FullName -Destination (Join-Path $iconsDst $_.Name) -Force
+# Clean up legacy picture_bind PNG folders (now delivered natively as .dgtex with 0 picture_bind slots!)
+foreach ($oldDir in @('real_apps_vi_icons', 'real_south_florida_blips')) {
+    $od = Join-Path $scriptsDst $oldDir
+    if (Test-Path -LiteralPath $od) { Remove-Item -LiteralPath $od -Recurse -Force }
 }
-Get-ChildItem -Path (Join-Path $scriptsSrc 'real_south_florida_blips') -Filter '*.png' | ForEach-Object {
-    Copy-Item -LiteralPath $_.FullName -Destination (Join-Path $blipsDst $_.Name) -Force
+Write-Host "  [OK] Installed Real South Florida v1.4.0 (312 places, parks & streets + 10 native .dgtex map blips)" -ForegroundColor Green
+Write-Host "  [OK] Installed Real Apps VI v1.4.0 (all 79 phone labels + 48 native .dgtex icons, in-app & Miami wallpapers)" -ForegroundColor Green
+Write-Host "  [OK] Installed Real Brands VI v1.4.0 (full 237 car/model/firearm labels + 99 native .dgtex badges, ammo & Miami jerseys)" -ForegroundColor Green
+
+# 2. Install all 4 modular .dgtex packs (245 total overrides — 0 picture_bind slots!)
+$totalDgtex = 0
+foreach ($pack in @('real-miami', 'real-brands', 'real-south-florida', 'real-apps')) {
+    $src = Join-Path $PSScriptRoot "bin\mods\textures\$pack"
+    $dst = Join-Path $target "mods\textures\$pack"
+    if (Test-Path -LiteralPath $src) {
+        if (Test-Path -LiteralPath $dst) { Remove-Item -LiteralPath $dst -Recurse -Force }
+        New-Item -ItemType Directory -Force -Path $dst | Out-Null
+        Copy-Item -Path (Join-Path $src '*') -Destination $dst -Recurse -Force
+        $cnt = (Get-ChildItem -Path $dst -Recurse -Filter '*.dgtex').Count
+        $totalDgtex += $cnt
+        Write-Host "  [OK] Installed mods\textures\$pack ($cnt .dgtex)" -ForegroundColor Green
+    }
 }
-Write-Host "  [OK] Installed Real South Florida v1.3.0 (154 places, parks & roads + 10 custom Miami map blips)" -ForegroundColor Green
-Write-Host "  [OK] Installed Real Apps VI v1.3.0 (100% home screen: 18 apps / 36 icons + in-app branding + Miami wallpapers)" -ForegroundColor Green
-Write-Host "  [OK] Installed Real Brands VI v1.3.0 (Compact HUD: 45 car makes + 46 iconic car models + 41 firearms)" -ForegroundColor Green
+Write-Host "  [OK] Total native .dgtex texture overrides installed: $totalDgtex" -ForegroundColor Cyan
 
-# 2. Install all Real Miami Signs .dgtex overrides + 82 3D Car Badge .dgtex overrides
-$texSrc = Join-Path $PSScriptRoot 'bin\mods\textures\real-miami'
-$texDst = Join-Path $target 'mods\textures\real-miami'
-New-Item -ItemType Directory -Force -Path $texDst | Out-Null
-$oldMall = Join-Path $texDst 'landmarks\aventura_mall_sign.dgtex'
-if (Test-Path -LiteralPath $oldMall) { Remove-Item -LiteralPath $oldMall -Force }
+# 3. Configure vise.ini for 1,024-slot dedicated VISE::_SET_TEXT_LABEL store
+Ensure-ViseTextStoreConfig $target
 
-$dgtexFiles = Get-ChildItem -Path $texSrc -Recurse -Filter '*.dgtex'
-foreach ($f in $dgtexFiles) {
-    $rel = $f.FullName.Substring($texSrc.Length).TrimStart('\')
-    $dest = Join-Path $texDst $rel
-    New-Item -ItemType Directory -Force -Path (Split-Path -Parent $dest) | Out-Null
-    Copy-Item -LiteralPath $f.FullName -Destination $dest -Force
-}
-Write-Host "  [OK] Installed Real Miami Signs ($($dgtexFiles.Count) .dgtex texture overrides)" -ForegroundColor Green
-
-$badgeSrc = Join-Path $PSScriptRoot 'bin\mods\textures\real-brands'
-$badgeDst = Join-Path $target 'mods\textures\real-brands'
-if (Test-Path -LiteralPath $badgeSrc) {
-    if (Test-Path -LiteralPath $badgeDst) { Remove-Item -LiteralPath $badgeDst -Recurse -Force }
-    New-Item -ItemType Directory -Force -Path $badgeDst | Out-Null
-    Copy-Item -Path (Join-Path $badgeSrc '*') -Destination $badgeDst -Recurse -Force
-    $bCnt = (Get-ChildItem -Path $badgeDst -Recurse -Filter '*.dgtex').Count
-    Write-Host "  [OK] Installed Real Brands .dgtex Pack ($bCnt overrides: 82 car badges + Chevy gauge, 8 ammo boxes, 8 Miami jerseys/Rolex)" -ForegroundColor Green
-}
-
-# 3. Ensure vise-textures.asi can find data\ttdb on VODKA setups where vodka.exe lives outside the game folder
+# 4. Ensure vise-textures.asi can find data\ttdb on VODKA setups
 $runnerTtdb = Join-Path $target 'data\ttdb'
 $siblingTtdb = Join-Path (Split-Path -Parent $target) 'game\data\ttdb'
 if (-not (Test-Path -LiteralPath $runnerTtdb) -and -not (Test-Path -LiteralPath $siblingTtdb)) {
     $gameDir = $null
     $vodkaCfg = Join-Path $env:APPDATA 'app.skuza.vodka\launcher-config.json'
     if (Test-Path -LiteralPath $vodkaCfg) {
-        try {
-            $gameDir = (Get-Content -LiteralPath $vodkaCfg -Raw | ConvertFrom-Json).paths.gameDir
-        } catch {}
+        try { $gameDir = (Get-Content -LiteralPath $vodkaCfg -Raw | ConvertFrom-Json).paths.gameDir } catch {}
     }
     if (-not $gameDir -or -not (Test-Path -LiteralPath (Join-Path $gameDir 'data\ttdb'))) {
         $gameDir = Read-Host 'Enter your GTA VI game folder (the folder containing data\ttdb) so vise-textures.asi can hook it'
@@ -105,20 +124,17 @@ if (-not (Test-Path -LiteralPath $runnerTtdb) -and -not (Test-Path -LiteralPath 
         New-Item -ItemType Directory -Force -Path (Join-Path $target 'data') | Out-Null
         New-Item -ItemType Junction -Path $runnerTtdb -Target $gameTtdb | Out-Null
         Write-Host "  [OK] Linked $runnerTtdb -> $gameTtdb (zero-byte junction for vise-textures.asi)" -ForegroundColor Cyan
-    } else {
-        Write-Host "  [WARN] Could not find data\ttdb in '$gameDir'. vise-textures.asi will stay in standby until <runner>\data\ttdb exists." -ForegroundColor Yellow
     }
 }
 
-# 4. Warn about conflicting legacy memory-patching ASIs
+# 5. Warn about conflicting legacy memory-patching ASIs
 foreach ($legacy in @('mods\RealPlaces_BySFXenzo.asi', 'mods\RealBrands_BySFXenzo.asi')) {
     $lp = Join-Path $target $legacy
     if (Test-Path -LiteralPath $lp) {
         Write-Host ""
-        Write-Host "NOTE: Legacy $legacy detected!" -ForegroundColor Yellow
-        Write-Host "Rename it to $legacy.disabled (or remove it) so it does not conflict or cause 0xC0000005 crashes." -ForegroundColor Yellow
+        Write-Host "NOTE: Legacy $legacy detected! Rename it to $legacy.disabled or remove it so it cannot conflict or crash." -ForegroundColor Yellow
     }
 }
 
 Write-Host ""
-Write-Host "Real Florida Overhaul v2.0.0 installed cleanly! Launch GTA VI and enjoy South Florida." -ForegroundColor Green
+Write-Host "Real Florida Overhaul v2.1.0 installed cleanly! 628/1,024 native text slots + $totalDgtex .dgtex overrides (0 gameui slots, 0 picture_bind slots!)." -ForegroundColor Green

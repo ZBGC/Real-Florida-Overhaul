@@ -26,7 +26,7 @@ foreach ($rel in $files) {
     $p = Join-Path $target $rel
     if (Test-Path -LiteralPath $p) { Remove-Item -LiteralPath $p -Force; Write-Host "Removed $p" }
 }
-foreach ($dirRel in @('scripts\real_apps_vi_icons', 'scripts\real_south_florida_blips', 'mods\textures\real-miami', 'mods\textures\real-brands')) {
+foreach ($dirRel in @('scripts\real_apps_vi_icons', 'scripts\real_south_florida_blips', 'mods\textures\real-miami', 'mods\textures\real-brands', 'mods\textures\real-south-florida', 'mods\textures\real-apps')) {
     $d = Join-Path $target $dirRel
     if (Test-Path -LiteralPath $d) { Remove-Item -LiteralPath $d -Recurse -Force; Write-Host "Removed $d" }
 }

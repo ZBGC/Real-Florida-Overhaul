@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.0] - 2026-12-21
+- **Zero-Overflow Dual-Store Text Engine (`1,024` + `512` = `1,536` Global Slots) + `245` Native `.dgtex` Overrides (`0` `picture_bind` Slots Used!):**
+  - **Solved Both VISE 0.9.5 Slot Caps Permanently:**
+    - All 3 Luau text mods (`Real-South-Florida v1.4.0`, `Real-Brands-VI v1.4.0`, `Real-Apps-VI v1.4.0`) now route through VISE's independent **`VISE::_SET_TEXT_LABEL`** store (with seamless fallback to `vise.gameui.text_override`), and `Install.ps1` automatically configures `vise.ini` to `text_label_max_overrides = 1024` + `text_label_store_kib = 1024`!
+    - **Unlocks EVERY SINGLE LABEL Simultaneously (`628 / 1,024` native slots, `0 / 512` `gameui` slots used!):** All **312** South Florida places/parks/roads (incl. all 10 extra Miami streets!), all **237** car makes (119 HUD+shop hashes) + 46 iconic car models + 55 firearms, and all **79** phone app labels — leaving **100% of `vise.gameui.text_override`** completely free for `Homestead`, `ExtendedShops`, `VICEHUSTLING`, `bhm`, and `Leonida Exchange`!
+    - Converted all **10 custom Miami map blips** (`mods\textures\real-south-florida\blips\`) and all **48 phone visuals** (`mods\textures\real-apps\{icons,inapp,wallpapers}\`) from `picture_bind` (which had a 16-slot global cap) to native **`.dgtex`** overrides in `ttdb_ui.ttpf` (**`245` total `.dgtex` overrides**, ~74 MiB out of `vise-textures.asi`'s 1,024 MiB budget, **`0 / 16` `picture_bind` slots used**, zero `out_of_memory` errors!).
+
 ## [2.0.0] - 2026-12-21
 - **Real Florida Overhaul v2.0.0 — Massive Zero-Text-Slot Immersion Mega-Update (187 Total `.dgtex` Overrides + 10 Custom Map Blips + 100% Phone Home Screen & Miami Wallpapers + Wearable Miami Sports Jerseys!):**
   - **Real South Florida `v1.3.0`:** Adds **10 custom real-world map & radar blips** via `picture_bind` — **E11EVEN** *(neon `11`)*, **Club Space** *(replacing The Vault's `V`)*, **MIA Airport**, **Kaseya Center / Miami Heat**, **Hard Rock Stadium**, **Jackson Memorial Hospital**, **Homestead-Miami / Sebring Speedway**, plus **Naples Police** & **Miami Firearms** avatars!

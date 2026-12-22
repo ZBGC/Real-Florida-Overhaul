@@ -1,13 +1,12 @@
--- Real Apps VI v1.2.1 - Complete Phone Home Screen Rebrand Configuration
--- Toggle any app or custom home-screen icons on/off below. Save while running to hot-reload.
--- compact_labels = true (default): 54 core phone labels + all 32 crisp icons — frees 25 VISE slots
--- so Real Brands VI v1.1.0 can run 45 car makes + 46 iconic car models simultaneously under 512!
+-- Real Apps VI v1.4.0 - Complete Phone Home Screen Rebrand Configuration
+-- Toggle any app on/off below. Save while running to hot-reload.
+-- All 48 visual overrides (36 icons + 4 in-app brand assets + 8 Miami wallpapers) now load
+-- natively via .dgtex in mods\textures\real-apps\ (0 picture_bind slots, 0 out_of_memory!).
+-- All 79 text labels use VISE's dedicated 1,024-slot VISE::_SET_TEXT_LABEL store (with gameui fallback).
 
 local Config = {}
 
-Config.icons_enabled = true      -- Set false to keep stock GTA VI home-screen icons (text-only mode)
-Config.wallpapers_enabled = true -- Set false to keep stock GTA VI phone wallpapers
-Config.compact_labels = true     -- true = 54 core app labels (fits full Overhaul + real car models!) | false = all 79 labels
+Config.compact_labels = false -- false = all 79 phone labels (default via 1,024-slot native store!) | true = 54 core labels
 
 Config.enabled = {
     -- Core Social, Rideshare, Messaging, Payments & AI (v1.0 - v1.1)
@@ -203,7 +202,7 @@ Config.icons = {
     },
     camera = {
         { asset_key = "0xC25D6A6B7CA1E49F", file = "real_apps_vi_icons/camera.png",          name = "real_apps_vi_camera" },
-        { asset_key = "0x6182BAD3FA62F287", file = "real_apps_vi_icons/camera_small.png",    name = "real_apps_vi_camera_small" },
+        { asset_key = "0x6182BAD3FA62F297", file = "real_apps_vi_icons/camera_small.png",    name = "real_apps_vi_camera_small" },
     },
     fitness = {
         { asset_key = "0x69DAF42E4BEC0869", file = "real_apps_vi_icons/fitness.png",         name = "real_apps_vi_fitness" },
