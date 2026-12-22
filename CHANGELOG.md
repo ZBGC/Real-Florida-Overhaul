@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.3.0] - 2026-12-22
+- **Fix: crash while loading.** Real Miami Radio, added in v2.2.0, is now off by default. Installing this version turns off the old copy and keeps your music files. `Install.bat -IncludeRadio` installs it anyway.
+- **Real Miami Signs v1.5.0:** 859 highway and street sign models with real names and route numbers, 61 real police car decals, SunPass on toll signs.
+- **Real South Florida v1.6.0:** real logo pins for E11EVEN, Club Space, Kaseya Center and Hard Rock Stadium, and **The Big W**, a beach bar in Fort Lauderdale.
+- **Real Brands VI v1.5.2:** the radio change above.
+- Real Apps VI stays at v1.5.0.
+
 ## [2.2.0] - 2026-12-22
 - **Wave 2 Mega-Update — Now a 5-Mod Suite (`673 / 1,024` Native Labels in 10 Languages + `265` Native `.dgtex` Overrides + 5 Native Miami Radio Stations!):**
   - **NEW 5th Bundled Mod — Real Miami Radio (`v1.0.0`):** Adds **Power 96 (96.5 FM)**, **Y100 Miami (100.7 FM)**, **99 JAMZ (99.1 FM)**, **El Zol 106.7 FM**, and **Miami Vice 80s FM (88.4 FM)** right onto GTA VI's native radio wheel with official station tiles, built-in FM station-ID bumpers, and drop-in user `.wav` music folders (`Sync-Radio-Tracks.bat`)!
