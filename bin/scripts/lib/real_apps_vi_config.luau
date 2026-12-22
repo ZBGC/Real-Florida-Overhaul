@@ -1,11 +1,13 @@
--- Real Apps VI v1.4.0 - Complete Phone Home Screen Rebrand Configuration
+-- Real Apps VI v1.5.0 - Complete Phone Home Screen Rebrand Configuration
 -- Toggle any app on/off below. Save while running to hot-reload.
--- All 48 visual overrides (36 icons + 4 in-app brand assets + 8 Miami wallpapers) now load
+-- All 48 visual overrides (36 icons + 4 in-app brand assets + 8 Miami wallpapers) load
 -- natively via .dgtex in mods\textures\real-apps\ (0 picture_bind slots, 0 out_of_memory!).
--- All 79 text labels use VISE's dedicated 1,024-slot VISE::_SET_TEXT_LABEL store (with gameui fallback).
+-- All 79 text labels use VISE's dedicated 1,024-slot VISE::_SET_TEXT_LABEL store (with gameui fallback)
+-- and support Auto 10-Language Localization via LOCALIZATION::GET_CURRENT_LANGUAGE.
 
 local Config = {}
 
+Config.language = "auto"      -- "auto" detects GTA VI's active language, or force "en", "fr", "es", "de", "pt", "it", "pl", "ru", "ja", "ko", "zh", "zh-tw"
 Config.compact_labels = false -- false = all 79 phone labels (default via 1,024-slot native store!) | true = 54 core labels
 
 Config.enabled = {

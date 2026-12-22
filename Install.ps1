@@ -1,4 +1,4 @@
-﻿# Install.ps1 - Installs Real Florida Overhaul v2.1.0 (Complete Real Miami Suite: 628 Labels via 1,024-slot VISE::_SET_TEXT_LABEL + 245 Native .dgtex Overrides!)
+﻿# Install.ps1 - Installs Real Florida Overhaul v2.2.0 (Complete 5-Mod Real Miami Suite: 673 Labels in 10 Languages + 265 Native .dgtex Overrides + 5 Native Miami Radio Stations!)
 [CmdletBinding()]
 param([string]$RunnerDir)
 $ErrorActionPreference = 'Stop'
@@ -65,28 +65,45 @@ if (-not $target) {
     if (-not $target) { throw 'Could not find vise_core.dll in that folder. Install VISE 0.9.5+ first.' }
 }
 
-Write-Host "Installing Real Florida Overhaul v2.1.0 (628 Full Labels + 245 Native .dgtex Overrides!) into: $target" -ForegroundColor Cyan
+Write-Host "Installing Real Florida Overhaul v2.2.0 (673 Labels in 10 Languages + 265 Native .dgtex + 5 Miami Radio Stations!) into: $target" -ForegroundColor Cyan
 
-# 1. Install Luau scripts & configs (using 1,024-slot VISE::_SET_TEXT_LABEL store; 0 gameui.text_override slots!)
+# 1. Install Luau scripts, configs, 10-language i18n modules & Real Miami Radio assets
 $scriptsSrc = Join-Path $PSScriptRoot 'bin\scripts'
 $scriptsDst = Join-Path $target 'scripts'
 $libDst     = Join-Path $scriptsDst 'lib'
 New-Item -ItemType Directory -Force -Path $scriptsDst, $libDst | Out-Null
 
-foreach ($s in @('real_south_florida.luau', 'real_apps_vi.luau', 'real_brands_vi.luau')) {
+foreach ($s in @('real_south_florida.luau', 'real_apps_vi.luau', 'real_brands_vi.luau', 'real_miami_radio.luau')) {
     Copy-Item -LiteralPath (Join-Path $scriptsSrc $s) -Destination (Join-Path $scriptsDst $s) -Force
 }
-foreach ($l in @('real_south_florida_places.luau', 'real_apps_vi_config.luau', 'real_brands_vi_config.luau')) {
+foreach ($l in @('real_south_florida_places.luau', 'real_south_florida_i18n.luau', 'real_apps_vi_config.luau', 'real_apps_vi_i18n.luau', 'real_brands_vi_config.luau', 'real_miami_radio_config.luau')) {
     Copy-Item -LiteralPath (Join-Path $scriptsSrc "lib\$l") -Destination (Join-Path $libDst $l) -Force
 }
+
+# Copy Real Miami Radio tiles & default station_id.wav bumpers (preserving any existing user music tracks!)
+$radioDst = Join-Path $scriptsDst 'real_miami_radio'
+New-Item -ItemType Directory -Force -Path (Join-Path $radioDst 'tiles') | Out-Null
+Copy-Item -Path (Join-Path $scriptsSrc 'real_miami_radio\tiles\*') -Destination (Join-Path $radioDst 'tiles') -Force
+foreach ($st in (Get-ChildItem -LiteralPath (Join-Path $scriptsSrc 'real_miami_radio\stations') -Directory)) {
+    $dstSt = Join-Path $radioDst ("stations\" + $st.Name)
+    New-Item -ItemType Directory -Force -Path $dstSt | Out-Null
+    Copy-Item -Path (Join-Path $st.FullName '*') -Destination $dstSt -Force
+}
+if (Test-Path -LiteralPath (Join-Path $PSScriptRoot 'Sync-Radio-Tracks.ps1')) {
+    & (Join-Path $PSScriptRoot 'Sync-Radio-Tracks.ps1') -RunnerDir $target
+} else {
+    Copy-Item -LiteralPath (Join-Path $scriptsSrc 'lib\real_miami_radio_tracks.luau') -Destination (Join-Path $libDst 'real_miami_radio_tracks.luau') -Force
+}
+
 # Clean up legacy picture_bind PNG folders (now delivered natively as .dgtex with 0 picture_bind slots!)
 foreach ($oldDir in @('real_apps_vi_icons', 'real_south_florida_blips')) {
     $od = Join-Path $scriptsDst $oldDir
     if (Test-Path -LiteralPath $od) { Remove-Item -LiteralPath $od -Recurse -Force }
 }
-Write-Host "  [OK] Installed Real South Florida v1.4.0 (312 places, parks & streets + 10 native .dgtex map blips)" -ForegroundColor Green
-Write-Host "  [OK] Installed Real Apps VI v1.4.0 (all 79 phone labels + 48 native .dgtex icons, in-app & Miami wallpapers)" -ForegroundColor Green
-Write-Host "  [OK] Installed Real Brands VI v1.4.0 (full 237 car/model/firearm labels + 99 native .dgtex badges, ammo & Miami jerseys)" -ForegroundColor Green
+Write-Host "  [OK] Installed Real South Florida v1.5.0 (312 places/roads in 10 languages + 10 native .dgtex map blips)" -ForegroundColor Green
+Write-Host "  [OK] Installed Real Apps VI v1.5.0 (79 phone labels in 10 languages + 48 native .dgtex icons, in-app & wallpapers)" -ForegroundColor Green
+Write-Host "  [OK] Installed Real Brands VI v1.5.0 (282 car/model/firearm labels + 109 native .dgtex badges, ammo & Wave 1+2 Miami jerseys)" -ForegroundColor Green
+Write-Host "  [OK] Installed Real Miami Radio v1.0.0 (5 native Miami radio wheel stations: Power 96, Y100, 99 JAMZ, El Zol 106.7, Miami Vice 80s)" -ForegroundColor Green
 
 # 2. Install all 4 modular .dgtex packs (245 total overrides — 0 picture_bind slots!)
 $totalDgtex = 0
@@ -137,4 +154,4 @@ foreach ($legacy in @('mods\RealPlaces_BySFXenzo.asi', 'mods\RealBrands_BySFXenz
 }
 
 Write-Host ""
-Write-Host "Real Florida Overhaul v2.1.0 installed cleanly! 628/1,024 native text slots + $totalDgtex .dgtex overrides (0 gameui slots, 0 picture_bind slots!)." -ForegroundColor Green
+Write-Host "Real Florida Overhaul v2.2.0 installed cleanly! 673/1,024 native text slots (10 languages) + $totalDgtex .dgtex overrides + 5 Miami radio stations (0 gameui slots, 0 picture_bind slots!)." -ForegroundColor Green

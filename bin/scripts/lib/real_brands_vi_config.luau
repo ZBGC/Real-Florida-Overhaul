@@ -1,19 +1,20 @@
--- Real Brands VI v1.4.0 - Vehicle Make, Iconic Car Model & Firearm Brand Configuration
+-- Real Brands VI v1.5.0 - Vehicle Make, 86 Real Car Models & Firearm Brand Configuration
 -- Crash-free replacement for memory-patching brand ASIs using VISE's 1,024-slot VISE::_SET_TEXT_LABEL
 -- store (with automatic seamless overflow to vise.gameui.text_override).
 --
 -- FULL MODE (compact_hud_only = false, NOW ON BY DEFAULT!):
---   All 45 Car Makes (all 119 HUD + mod-shop hashes) + All 46 Iconic Car Models (47 hashes) +
---   All 10 Firearm Makes (20 hashes) + All 45 Firearm Models (51 hashes) = 237 labels running
+--   All 45 Car Makes (119 hashes) + 46 Iconic Car Models (47 hashes) + 40 Expanded Car Models (45 hashes) +
+--   All 10 Firearm Makes (20 hashes) + All 45 Firearm Models (51 hashes) = 282 labels running
 --   SIMULTANEOUSLY alongside the entire Real Florida Overhaul with 0 text_override slots used!
 
 local Config = {}
 
-Config.compact_hud_only = false  -- false = all 237 labels (default via 1,024-slot native store!) | true = 149 compact slots
+Config.compact_hud_only = false  -- false = all 282 labels (default via 1,024-slot native store!) | true = 194 compact slots
 
 Config.enabled = {
     car_makes = true,           -- 45 real car/bike HUD makes (45 primary slots; +74 extra if compact_hud_only = false)
     car_models_iconic = true,   -- 46 iconic real car models (47 slots: Camry, Charger, Mustang GT, C8, Urus, 911, etc.)
+    car_models_expanded = true, -- 40 extra verified GTA VI car models (45 slots: Bronco, F-150 Raptor, 718 Cayman, Civic Type R, WRX, etc.)
     weapon_makes = true,        -- 10 firearm manufacturers (20 slots)
     weapon_models = true,       -- 31 core weapon-wheel firearms (37 slots; +14 long-form shop suffixes if compact = false)
 }
@@ -115,6 +116,49 @@ Config.categories = {
         { orig = "Gresley XT", name = "Durango", hashes = { 0xD7C7B446 } },
         { orig = "PMP 700", name = "300C", hashes = { 0x20FE4623 } },
         { orig = "Patriot", name = "H2", hashes = { 0x2921EA26 } },
+    },
+    -- 40 Extra Verified GTA VI 1.0.2.1 Car Models (45 hashes — Wave 2 expansion!)
+    car_models_expanded = {
+        { orig = "Growler", name = "718 Cayman", hashes = { 0x4DC079D7 } },
+        { orig = "Astron", name = "Macan", hashes = { 0x258C9364 } },
+        { orig = "Futo", name = "AE86 Trueno", hashes = { 0xF04FBD26 } },
+        { orig = "Sultan", name = "Impreza WRX", hashes = { 0x39DA2754, 0x585E37D9 } },
+        { orig = "Penumbra", name = "Eclipse", hashes = { 0xE9805550 } },
+        { orig = "Sugoi", name = "Civic Type R FK8", hashes = { 0x3ADB9758 } },
+        { orig = "Phoenix", name = "Firebird", hashes = { 0x607292A7 } },
+        { orig = "Sabre Turbo", name = "Chevelle SS", hashes = { 0x9B909C94 } },
+        { orig = "Furia", name = "F8 Tributo", hashes = { 0x3944D5A0 } },
+        { orig = "Carbonizzare", name = "California", hashes = { 0x7B8AB45F } },
+        { orig = "Zorrusso", name = "Zerouno", hashes = { 0xD757D97D } },
+        { orig = "XLS", name = "GLS-Class", hashes = { 0x47BBCF2E } },
+        { orig = "Windsor Drop", name = "Dawn", hashes = { 0x8CF5CAE1 } },
+        { orig = "Massacro", name = "Vanquish", hashes = { 0xF77ADE32 } },
+        { orig = "Champion", name = "Victor", hashes = { 0xFEB0E300 } },
+        { orig = "Intruder", name = "Infiniti Q45", hashes = { 0x34DD8AA1 } },
+        { orig = "Primo", name = "Seville", hashes = { 0xBB6B404F } },
+        { orig = "Granger", name = "Suburban", hashes = { 0x9628879C } },
+        { orig = "Baller", name = "Range Rover", hashes = { 0x08852855 } },
+        { orig = "Caracara 4x4", name = "F-150 Raptor", hashes = { 0xF3A5F200 } },
+        { orig = "Riata", name = "Bronco", hashes = { 0xA4A4E453 } },
+        { orig = "Bison", name = "Ram 2500", hashes = { 0xFEFD644F } },
+        { orig = "Contender", name = "Tundra", hashes = { 0x28B67ACA } },
+        { orig = "Mesa", name = "Wrangler", hashes = { 0x36848602 } },
+        { orig = "Kamacho", name = "Crew Chief 715", hashes = { 0xF8C2E0E7 } },
+        { orig = "Freecrawler", name = "Rezvani Tank", hashes = { 0xFCC2F483 } },
+        { orig = "Bifta", name = "Meyers Manx", hashes = { 0xEB298297 } },
+        { orig = "Club", name = "Golf MK1", hashes = { 0x70CD6F52, 0x9B81A0A5 } },
+        { orig = "Sanchez", name = "YZ450F", hashes = { 0x2EF89E46 } },
+        { orig = "Nightblade", name = "V-Rod", hashes = { 0x4B70D427, 0x79DE2E5C } },
+        { orig = "Speedo", name = "Express Van", hashes = { 0xCFB3870C } },
+        { orig = "Rumpo", name = "Econoline", hashes = { 0x4543B74D } },
+        { orig = "Moonbeam", name = "Astro Van", hashes = { 0x1F52A43F } },
+        { orig = "Minivan", name = "Caravan", hashes = { 0x639B4C3A } },
+        { orig = "Mule", name = "NPR Box Truck", hashes = { 0x35ED670B } },
+        { orig = "Hauler", name = "Freightliner", hashes = { 0x5A82F9AE } },
+        { orig = "Packer", name = "International", hashes = { 0x21EEE87D } },
+        { orig = "Unmarked Cruiser", name = "Unmarked Crown Victoria", hashes = { 0x8A63C7B9 } },
+        { orig = "Vivanite", name = "Sienna", hashes = { 0xAE2CC02A } },
+        { orig = "Blade", name = "Falcon", hashes = { 0x8A78838F, 0xB820ED5E, 0xC029C6FD } },
     },
     -- 10 Firearm Manufacturers (20 hashes)
     weapon_makes = {

@@ -2,18 +2,18 @@
 
 ![Real Florida Overhaul Banner](docs/banner.jpg)
 
-**The complete, 100% crash-free, non-destructive real-world Miami & South Florida overhaul for GTA VI (1.0.2.1) — bundling all 4 mods of the Real Miami Suite into a single one-click VISE 0.9.5+ pack.**
+**The complete, 100% crash-free, non-destructive real-world Miami & South Florida overhaul for GTA VI (1.0.2.1) — bundling all 5 mods of the Real Miami Suite into a single one-click VISE 0.9.5+ pack.**
 
 - **Zero `.rpf` or `.ttpf` game files modified** — uninstalling restores 100% stock GTA VI immediately.
 - **Zero `0xC0000005` crashes** — replaces legacy memory-scanning ASIs with VISE 0.9.5+'s native `vise.gameui.text_override`, `picture_bind`, and `vise-textures.asi`.
-- **Fits with massive headroom (`628 / 1,024` dedicated `VISE::_SET_TEXT_LABEL` slots + `0 / 512` `vise.gameui.text_override` + `0 / 16` `picture_bind` slots!):** `Install.ps1` automatically configures `vise.ini` (`text_label_max_overrides = 1024`, `text_label_store_kib = 1024`) — unlocking **every single place, extra street, car make, mod-shop duplicate, 46 iconic car models, 55 firearms & 79 phone labels simultaneously** while leaving 100% of `vise.gameui.text_override` & `picture_bind` free for `Homestead`, `ExtendedShops`, `VICEHUSTLING`, `bhm`, and `Leonida Exchange`!
+- **Fits with massive headroom (`673 / 1,024` dedicated `VISE::_SET_TEXT_LABEL` slots + `0 / 512` `vise.gameui.text_override` + `0 / 16` `picture_bind` slots!):** `Install.ps1` automatically configures `vise.ini` (`text_label_max_overrides = 1024`, `text_label_store_kib = 1024`) — unlocking **every single place, extra street, car make, mod-shop duplicate, 46 iconic car models, 55 firearms & 79 phone labels simultaneously** while leaving 100% of `vise.gameui.text_override` & `picture_bind` free for `Homestead`, `ExtendedShops`, `VICEHUSTLING`, `bhm`, and `Leonida Exchange`!
 - **Modular by design** — toggle or delete any individual module, category, or signage subfolder anytime.
 
 ---
 
 ## What's Inside This All-in-One Pack
 
-### 1. Real South Florida (`v1.4.0`) — 164 Real Places, Parks, Landmarks & Highways + **10 Native `.dgtex` Miami Map Blips** *(312 Hashes + 10 `.dgtex`)*
+### 1. Real South Florida (`v1.5.0`) — **Auto 10-Language Localization** + — 164 Real Places, Parks, Landmarks & Highways + **10 Native `.dgtex` Miami Map Blips** *(312 Hashes + 10 `.dgtex`)*
 ![Custom Miami Map Blips Preview](docs/blips_preview.png)
 - **NEW Custom Real-World Map & Radar Blips (0 Text Slots!):** Replaces stock map/minimap icons for **E11EVEN** *(neon `11`)*, **Club Space** *(replacing The Vault's `V`)*, **MIA Airport**, **Kaseya Center / Miami Heat**, **Hard Rock Stadium**, **Jackson Memorial Hospital**, **Homestead-Miami / Sebring Speedway**, plus **Naples Police** & **Miami Firearms** avatars!
 - **Iconic Parks, Stadiums, Museums & Teams (20 new):** **Bayfront Park, FPL Solar Amphitheater, Bayside Marketplace, South Pointe Park, Wynwood Walls, loanDepot park, Hard Rock Stadium, Homestead-Miami Speedway, Sebring International Raceway, Perez Art Museum Miami (PAMM), Adrienne Arsht Center, Government Center, Zoo Miami, Jackson Memorial Hospital, Bahia Honda State Park, Miami Beach Marina, Miami Heat, Miami Dolphins, Miami Marlins**
@@ -24,7 +24,7 @@
 - **Beaches, Islands & Keys:** Miami Beach, South Beach, Mid-Beach, Hollywood Beach, Fort Lauderdale, Star Island, Venetian Islands, Key Biscayne, Fisher Island, Virginia Key, Indian Creek, Palm Island, Sunset Islands, Watson Island, Key Largo, Islamorada, Marathon, Big Pine Key, Key West, Marco Island, Homestead, Naples, Clewiston, Everglades City, Turkey Point
 - **Venues & Airport:** Kaseya Center, Hard Rock Stadium, E11EVEN, Club Space, Hard Rock Cafe, **Sawgrass Mills**, **Aventura Mall**, Magic City Casino, Miami Seaquarium, The Bass, **MIA** *(overview map + MIA Terminals, Concourses, Dolphin Garage & Flamingo Garage)*
 
-### 2. Real Miami Signs (`v1.3.0`) — **88 Original 3D World `.dgtex` Texture Overrides**
+### 2. Real Miami Signs (`v1.4.0`) — **98 Original 3D World `.dgtex` Texture Overrides**
 ![Real Miami Signs v1.3.0 Preview](docs/preview_v130.png)
 - **`plates\` (18):** Live **Florida** (`MYFLORIDA.COM / SUNSHINE STATE`, Vintage 1975, Everglades, Miami Beach, Classic Green, **Miami Heat**, **Miami Dolphins**, **Miami Marlins**, **University of Miami**, **Inter Miami CF**, **Miami Law Enforcement**, **FHP**, City/County/State) + **Georgia Peach State** & loose FL/FHP plates
 - **`transit\` (4):** Complete **Miami-Dade Metrorail / Metromover / MIA Mover** interior signage, full route map, **EASY Card / GO Miami-Dade** posters & overhead **Miami Heat / Dolphins / Flanigan's / Publix** transit ad strip
@@ -35,12 +35,12 @@
 - **`landmarks\` (15):** **Kaseya Center**, **Hard Rock Stadium**, **PortMiami**, **Miami Beach Marina**, **Bayside Marketplace** flags, **Sawgrass Mills**, **Everglades Welcome Center**, **Homestead-Miami Speedway**, **Sebring Raceway**, **FPL**, **Miami Parking Authority**
 - **`nightlife\` (2) · `banks\` (6):** **E11EVEN Miami** aerial plane banner & **E11EVEN Valet Parking**, and 5 real bank ATMs + Chase posters
 
-### 3. Real Apps VI (`v1.4.0`) — **100% Smartphone Home Screen, In-App Branding & Miami Wallpapers** *(All 79 Labels + 48 Native `.dgtex`)*
+### 3. Real Apps VI (`v1.5.0`) — **Auto 10-Language Localization** + — **100% Smartphone Home Screen, In-App Branding & Miami Wallpapers** *(All 79 Labels + 48 Native `.dgtex`)*
 ![Real Apps VI Icons Preview](docs/icons_preview.png)
 - **All 18 Stock GTA VI Phone Apps Rebranded:** **Uber** *(RydeMe)* · **Cash App** *(BuckMe)* · **WhatsApp** *(WhatUp)* · **Instagram** *(Snapmatic)* · **ChatGPT** *(WAiNK)* · **The Weather Channel** *(Weather)* · **Miami Herald** *(News)* · **Google Maps** *(Map)* · **Photos** *(Gallery)* · **Pro Camera** *(Camera)* · **Apple Fitness** *(Fitness)* · **Tinder** *(Dating)* · **Coinbase** *(DacityCoin)* · **Zillow** *(Real Estate)* · **AAA Roadside** *(Scooter Bros)* · **iOS Reminders** · **Phone** *(Contacts)* · **Settings**
 - **NEW In-App Branding & Miami Wallpapers:** Replaces **Cash App** tiled background & HUD `$`, **Coinbase** blue splash screen, **AAA Roadside** avatar, and all **8** stock phone wallpapers with **Miami Vice Sunset** & **Brickell Neon Skyline** wallpapers!
 
-### 4. Real Brands VI (`v1.4.0`) — **Full 237-Label Mode** + **46 Iconic Car Models** + **99 `.dgtex` Badges, Ammo & Miami Sports Jerseys**
+### 4. Real Brands VI (`v1.5.0`) — **Full 282-Label Mode** + **86 Real Car Models** + **109 `.dgtex` Badges, Ammo & Miami Sports Jerseys**
 ![Real 3D Car Badges Preview](docs/badges_preview.png)
 ![Miami Sports Jerseys & Real Ammo Boxes Preview](docs/jerseys_ammo_preview.png)
 - **82 Real 3D Car Badges + Chevrolet Tachometer Gauge Cluster (`mods\textures\real-brands\badges\` — 83 `.dgtex`):** Physical emblem overrides across **18 brands** (**Ford, Dodge/Ram, Chevrolet/Corvette, Cadillac, Lamborghini, Porsche, Mitsubishi, Buick, Ferrari, Honda, BMW/M, Toyota, Land Rover, Audi R8, Jaguar, Kawasaki, Ducati, Hummer**) PLUS the **Chevrolet** gauge cluster replacing `DECLASSE`.
@@ -50,6 +50,11 @@
 - **46 Iconic Real Car Models (47 hashes — NOW ON BY DEFAULT!):** **Camry, '19 Charger, '07 Charger, Police Charger, Mustang, Mustang GT, Mustang Mach 1, '65 Mustang, '95 F50, '96 Diablo, Crown Victoria, 911 (992), '88 911, Escalade ESV, Suburban LTZ, Police Suburban, Camaro ZL1 Convertible, Corvette, Corvette C8, Viper, Challenger SRT Demon, Urus, Huracan, SF90 Stradale, G-Class, AMG E63, Range Rover Sport, Cullinan, F-450 Super Duty, Explorer, Model S, Civic, M2, X5 M, RS5, A4, Taycan, Senna, Divo, Navigator L, Ram 1500, Ram 3500, Durango, 300C, H2**
 - **10 Firearm Manufacturers + 31 Core Weapon-Wheel Models (57 hashes):** Glock 17/MOS, Beretta 92FS/M9A3/1301/A300/686, Colt 1911/Python/M4A1, HK MP5/MP5K/G36, AK-47/AK-74M/Saiga-12, Smith & Wesson .38/Model 29/M&P15, Mossberg 500/590/Patriot, Remington 870/700/MSR, Taurus 856/Raging Bull, Zastava M92, Norinco Type 79, Axon Taser
 - Toggle `Config.compact_hud_only = false` in `scripts\lib\real_brands_vi_config.luau` if running standalone to also include 74 secondary mod-shop make duplicates + 14 long-form firearm strings.
+
+### 5. Real Miami Radio (`v1.0.0`) — **5 Native Miami Radio Wheel Stations** + Drop-In `.wav` Music Player
+![Real Miami Radio Wheel Preview](docs/radio_preview.png)
+- Registers **Power 96 (96.5 FM)**, **Y100 Miami (100.7 FM)**, **99 JAMZ (99.1 FM)**, **El Zol 106.7 FM**, and **Miami Vice 80s FM (88.4 FM)** right onto GTA VI's native radio wheel using official station logos via `vise.gameui.radio.station_add` + `tile_set` (`0` text slots, `0` `picture_bind` slots!).
+- Drop your own `.wav` tracks (or `.mp3`/`.ogg`/`.flac` with `ffmpeg`) into `scripts\real_miami_radio\stations\<station>\` and double-click **`Sync-Radio-Tracks.bat`**!
 
 ---
 

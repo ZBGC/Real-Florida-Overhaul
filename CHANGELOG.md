@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.2.0] - 2026-12-22
+- **Wave 2 Mega-Update — Now a 5-Mod Suite (`673 / 1,024` Native Labels in 10 Languages + `265` Native `.dgtex` Overrides + 5 Native Miami Radio Stations!):**
+  - **NEW 5th Bundled Mod — Real Miami Radio (`v1.0.0`):** Adds **Power 96 (96.5 FM)**, **Y100 Miami (100.7 FM)**, **99 JAMZ (99.1 FM)**, **El Zol 106.7 FM**, and **Miami Vice 80s FM (88.4 FM)** right onto GTA VI's native radio wheel with official station tiles, built-in FM station-ID bumpers, and drop-in user `.wav` music folders (`Sync-Radio-Tracks.bat`)!
+  - **Real South Florida `v1.5.0` & Real Apps VI `v1.5.0`:** Auto **10-Language Localization** via `LOCALIZATION::GET_CURRENT_LANGUAGE` (EN / FR / ES / DE / PT / IT / PL / RU / JA / KO / ZH-CN / ZH-TW).
+  - **Real Miami Signs `v1.4.0` (`98` `.dgtex`):** Adds **Monroe County Sheriff** patrol door star, **Fort Lauderdale PD** uniform, **Broward County Sheriff** official shield, **Clewiston/Hendry PD** patch, **Miami PD** bumper sticker, **FL Design District** & **FL Rail Safety** plates, **Chevron & Shell** fuel tankers, **Miami Heat** bumper sticker, and real official **SunPass** logo upgrade!
+  - **Real Brands VI `v1.5.0` (`282` Labels + `109` `.dgtex`):** Adds **+40 verified real car models** (*F-150 Raptor, Bronco, 718 Cayman, Civic Type R FK8, Impreza WRX, Wrangler, Suburban, Range Rover, Unmarked Crown Victoria, etc.*) AND **10 Wave 2 Miami sports jerseys & tees** (**Miami Marlins, Miami Dolphins, Miami Heat, Inter Miami CF #10 Messi, University of Miami Hurricanes, Harley-Davidson Miami FL, Instagram tee**) — keeping sports apparel strictly in athletic/sports contexts!
+
 ## [2.1.0] - 2026-12-21
 - **Zero-Overflow Dual-Store Text Engine (`1,024` + `512` = `1,536` Global Slots) + `245` Native `.dgtex` Overrides (`0` `picture_bind` Slots Used!):**
   - **Solved Both VISE 0.9.5 Slot Caps Permanently:**

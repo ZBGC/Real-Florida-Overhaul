@@ -1,12 +1,13 @@
 --!strict
--- Real Apps VI v1.4.0
+-- Real Apps VI v1.5.0
 -- Rebrands 100% of GTA VI's in-game smartphone — 79 verified app labels via VISE's 1,024-slot
--- VISE::_SET_TEXT_LABEL store (with automatic overflow to vise.gameui.text_override),
+-- VISE::_SET_TEXT_LABEL store (with automatic overflow to vise.gameui.text_override and
+-- auto 10-language localization via LOCALIZATION::GET_CURRENT_LANGUAGE),
 -- PLUS 48 native .dgtex visual overrides in mods\textures\real-apps\ (36 home/small icons,
 -- 4 in-app brand assets & 8 Miami phone wallpapers — 0 picture_bind slots used!).
 -- License: MIT
 
-local VERSION = "1.4.0"
+local VERSION = "1.5.0"
 local TAG = "[RealAppsVI] "
 
 local ok_cfg, Config = pcall(require, "real_apps_vi_config")
@@ -14,6 +15,8 @@ if not ok_cfg or type(Config) ~= "table" then
     vise.log(TAG .. "ERROR: could not load scripts/lib/real_apps_vi_config.luau: " .. tostring(Config))
     return
 end
+
+local ok_i18n, I18n = pcall(require, "real_apps_vi_i18n")
 
 local native_hashes: { number } = {}
 local gameui_hashes: { number } = {}
@@ -45,10 +48,15 @@ local function apply_text()
     local apps_tbl = (Config :: any).apps or {}
     local ext_tbl = (Config :: any).extended_apps or {}
     local compact_labels = ((Config :: any).compact_labels == true)
+    local lang = "en"
+    if ok_i18n and type(I18n) == "table" and type((I18n :: any).detect_language) == "function" then
+        lang = (I18n :: any).detect_language((Config :: any).language)
+    end
     local seen: { [number]: boolean } = {}
     local native_count = 0
     local gameui_count = 0
     local failed_count = 0
+    local localized_count = 0
 
     local function apply_table(tbl: any)
         if type(tbl) ~= "table" then return end
@@ -56,7 +64,14 @@ local function apply_text()
             if enabled[app_key] ~= false and type(entries) == "table" then
                 for _, item in ipairs(entries) do
                     local h = item.hash
-                    local txt = item.text
+                    local base_txt = item.text
+                    local txt = base_txt
+                    if type(base_txt) == "string" and lang ~= "en" and ok_i18n and type(I18n) == "table" then
+                        txt = (I18n :: any).translate(base_txt, lang)
+                        if txt ~= base_txt then
+                            localized_count += 1
+                        end
+                    end
                     if type(h) == "number" and h ~= 0 and type(txt) == "string" and #txt > 0 and #txt <= 255 and not seen[h] then
                         seen[h] = true
                         local ok, where = set_text_dual(h, txt)
@@ -87,8 +102,8 @@ local function apply_text()
     end
 
     text_done = true
-    vise.log(string.format("%sv%s loaded: %d app label(s) overridden (%d native, %d gameui, %d failed)",
-        TAG, VERSION, native_count + gameui_count, native_count, gameui_count, failed_count))
+    vise.log(string.format("%sv%s loaded (lang=%s, %d localized): %d app label(s) overridden (%d native, %d gameui, %d failed)",
+        TAG, VERSION, lang, localized_count, native_count + gameui_count, native_count, gameui_count, failed_count))
 end
 
 vise.on_tick(function(_dt: number)

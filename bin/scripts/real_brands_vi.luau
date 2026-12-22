@@ -1,11 +1,12 @@
 --!strict
--- Real Brands VI v1.4.0
--- Crash-free real-world vehicle makes (all 119 HUD+shop hashes), 46 iconic car models & 55 firearm
--- brands/models (237 total labels) via VISE's 1,024-slot VISE::_SET_TEXT_LABEL store (with automatic
--- overflow to vise.gameui.text_override) + 99 native .dgtex badges, Chevy gauge, ammo & Miami jerseys!
+-- Real Brands VI v1.5.0
+-- Crash-free real-world vehicle makes (all 119 HUD+shop hashes), 86 iconic + expanded car models
+-- & 55 firearm brands/models (282 total labels) via VISE's 1,024-slot VISE::_SET_TEXT_LABEL store
+-- (with automatic overflow to vise.gameui.text_override) + 109 native .dgtex badges, Chevy gauge,
+-- ammo boxes & Wave 1 + Wave 2 Miami sports jerseys!
 -- License: MIT
 
-local VERSION = "1.4.0"
+local VERSION = "1.5.0"
 local TAG = "[RealBrandsVI] "
 
 local ok_cfg, Config = pcall(require, "real_brands_vi_config")
@@ -22,6 +23,7 @@ local initialized = false
 local CATEGORY_ORDER = {
     "car_makes",
     "car_models_iconic",
+    "car_models_expanded",
     "weapon_makes",
     "weapon_models",
     "car_makes_extra",
