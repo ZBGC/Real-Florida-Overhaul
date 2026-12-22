@@ -5,7 +5,7 @@
 -- 10 firearm makes + 31 core firearms simultaneously (149 slots) safely alongside Real Florida Overhaul!
 -- License: MIT
 
-local VERSION = "1.1.0"
+local VERSION = "1.2.0"
 local TAG = "[RealBrandsVI] "
 
 local ok_cfg, Config = pcall(require, "real_brands_vi_config")

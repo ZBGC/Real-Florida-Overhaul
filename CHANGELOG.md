@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.6.0] - 2026-12-21
+- **NEW Real 3D Car Grill, Hood & Trunk Badges Add-On (`+82` original `.dgtex` emblem overrides — `151` total `.dgtex` textures in the Overhaul!):**
+  - Updated bundled **Real Brands VI** to **`v1.2.0`** adding **82 physical 3D vehicle manufacturer badges** across **18 real-world brands** (**Ford, Dodge/Ram, Chevrolet, Corvette, Cadillac, Lamborghini, Porsche, Mitsubishi, Buick, Ferrari, Honda, BMW & BMW M, Toyota, Land Rover, Audi R8, Jaguar, Kawasaki, Ducati, Hummer**) — zero VISE text slots used, cleanly modular by brand inside `mods\textures\real-brands\badges\`.
+
 ## [1.5.0] - 2026-12-21
 - **Unlocked 46 Iconic Real Car Models Simultaneously!**
   - Updated bundled **Real Brands VI** to **`v1.1.0`** with **`Config.compact_hud_only = true`** + **`car_models_iconic = true`** ON by default (**149** slots: all 45 car makes + **46 real car models** like *Camry, Charger, Mustang GT, Corvette C8, Urus, Escalade ESV, 911, G-Class, AMG E63, Model S, Huracan, SF90 Stradale, Civic, Ram 1500, Wrangler/Explorer* + 10 firearm brands + 31 core firearms!).
