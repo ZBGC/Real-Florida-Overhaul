@@ -20,14 +20,15 @@
 - **Beaches, Islands & Keys:** Miami Beach, South Beach, Mid-Beach, Hollywood Beach, Fort Lauderdale, Star Island, Venetian Islands, Key Biscayne, Fisher Island, Virginia Key, Indian Creek, Palm Island, Sunset Islands, Watson Island, Key Largo, Islamorada, Marathon, Big Pine Key, Key West, Marco Island, Homestead, Naples, Clewiston, Everglades City, Turkey Point
 - **Venues & Airport:** Kaseya Center, Hard Rock Stadium, E11EVEN, Club Space, Hard Rock Cafe, **Sawgrass Mills**, **Aventura Mall**, Magic City Casino, Miami Seaquarium, The Bass, **MIA** *(overview map + MIA Terminals, Concourses, Dolphin Garage & Flamingo Garage)*
 
-### 2. Real Miami Signs (`v1.1.1`) — 36 Original 3D World `.dgtex` Texture Overrides
-![Real Miami Signs Preview](docs/preview_v110.png)
-- **`chains\` (13):** **Pollo Tropical** (rest sign & turnpike signboard), **Publix** & **Publix / Pub Subs & Deli**, **7-Eleven** (rest sign, giant sign, Coffee/Cold Beer/Big Bite/fascia posters, Big Gulp & Slurpee pylon), **Starbucks Coffee**, **Chevron with Techron**, **Shell** (fascia, A-frame & spinner)
-- **`airport\` (5):** **MIA** 16-airline directory boards (Board 1 & 2) + matching overhead road-sign airline text atlas, **Florida SunPass** + MIA Dolphin & Flamingo garage emblem, **Signature Aviation Miami (MIA)** private jet FBO
-- **`landmarks\` (10):** **Kaseya Center / Miami Heat** jumbotron & flag, **Hard Rock Stadium / Miami Dolphins / NFL** columns & directory, **PortMiami** entrance sign, **Sawgrass Mills (Sunrise, FL)**, **Everglades Welcome Center**, **FPL** Downtown Substation & Turkey Point notices, **Miami Parking Authority**
-- **`police\` (1):** **City of Miami Police Department — State of Florida** official HQ station seal
-- **`nightlife\` (1):** **E11EVEN Miami — 24/7 Ultraclub** aerial plane banner
-- **`banks\` (6):** **Chase**, **Citibank**, **Wells Fargo**, **Bank of America**, **TD Bank** ATMs + **Chase Miami** branch posters
+### 2. Real Miami Signs (`v1.2.0`) — 69 Original 3D World `.dgtex` Texture Overrides
+![Real Miami Signs v1.2.0 Preview](docs/preview_v120.png)
+- **`plates\` (15):** Live Florida license plates — Standard **MYFLORIDA.COM / SUNSHINE STATE**, Vintage 1975, Everglades, Miami Beach, Classic Green, **Miami Heat**, **Miami Dolphins**, **Miami Marlins**, **University of Miami**, **Inter Miami CF**, **Miami Law Enforcement**, **Florida Highway Patrol (FHP)**, and City/County/State
+- **`transit\` (2):** Complete **Miami-Dade Metrorail / Metromover / MIA Mover** interior signage & full interior route map
+- **`billboards\` (6):** Street bus-stop ads for **Miami Heat**, **Miami Dolphins**, **Inter Miami CF**, **Wawa Hoagiefest**, **Dunkin' Iced Coffee**, and **CVS Pharmacy**
+- **`chains\` (21):** **Flanigan's**, **Pollo Tropical**, **Publix / Pub Subs**, **7-Eleven**, **Chick-fil-A**, **McDonald's**, **Dunkin'**, **Starbucks**, **Walgreens**, **Uber Eats**, **Chevron**, **Shell**
+- **`airport\` (5):** **MIA** 16-airline boards + overhead text atlas, **Florida SunPass**, **Signature Aviation MIA**
+- **`landmarks\` (12):** **Kaseya Center**, **Hard Rock Stadium**, **PortMiami**, **Sawgrass Mills**, **Everglades Welcome Center**, **Homestead-Miami Speedway**, **Sebring Raceway**, **FPL**, **Miami Parking Authority**
+- **`police\` (1) · `nightlife\` (1) · `banks\` (6):** **City of Miami Police Dept**, **E11EVEN Miami**, and 5 real bank ATMs + Chase posters
 
 ### 3. Real Apps VI (`v1.1.1`) — Real Phone Apps & Full-Size Home Screen Icons *(60 Labels + 10 Icons)*
 - **RydeMe → Uber** · **BuckMe → Cash App** · **WhatUp → WhatsApp** · **Snapmatic → Instagram** · **WAiNK → ChatGPT**

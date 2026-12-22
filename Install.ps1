@@ -34,7 +34,7 @@ if (-not $target) {
     }
 }
 
-Write-Host "Installing Real Florida Overhaul v1.0.0 (All 4 Real Miami Suite Mods) into: $target" -ForegroundColor Cyan
+Write-Host "Installing Real Florida Overhaul v1.1.0 (All 4 Real Miami Suite Mods) into: $target" -ForegroundColor Cyan
 
 # 1. Install Luau scripts, configs & phone app icons
 $scriptsSrc = Join-Path $PSScriptRoot 'bin\scripts'
@@ -107,4 +107,4 @@ foreach ($legacy in @('mods\RealPlaces_BySFXenzo.asi', 'mods\RealBrands_BySFXenz
 }
 
 Write-Host ""
-Write-Host "Real Florida Overhaul v1.0.0 installed cleanly! Launch GTA VI and enjoy South Florida." -ForegroundColor Green
+Write-Host "Real Florida Overhaul v1.1.0 installed cleanly! Launch GTA VI and enjoy South Florida." -ForegroundColor Green

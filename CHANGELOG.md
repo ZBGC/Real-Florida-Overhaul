@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.1.0] - 2026-12-21
+- Updated bundled **Real Miami Signs** from `v1.1.1` → **`v1.2.0`** (**+33 new `.dgtex` overrides — 69 total!**):
+  - **15 live Florida license plates** (`MYFLORIDA.COM / SUNSHINE STATE`, Miami Heat, Miami Dolphins, Miami Marlins, University of Miami, Inter Miami CF, FHP, Everglades, Miami Beach, City/County/State)
+  - **Miami-Dade Metrorail** interior signage & full route map
+  - **Flanigan's**, **Dunkin'**, **Walgreens**, **Chick-fil-A**, **McDonald's**, **Uber Eats**, **Homestead-Miami Speedway**, **Sebring Raceway**, plus **6 Miami street bus-stop ads** (Miami Heat, Miami Dolphins, Inter Miami CF, Wawa, Dunkin', CVS).
+
 ## [1.0.0] - 2026-12-21
 - Initial All-in-One **Real Florida Overhaul** bundle combining the complete **Real Miami Suite** into a single one-click VISE 0.9.5+ installer:
   - **Real South Florida `v1.0.2`** (106 real Miami & South Florida locations / 226 verified hashes, incl. MIA & Sawgrass Mills)
