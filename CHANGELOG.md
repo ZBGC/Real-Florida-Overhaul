@@ -1,5 +1,8 @@
 # Changelog
 
+## [1.2.0] - 2026-12-21
+- Updated bundled **Real South Florida** from `v1.0.2` → **`v1.1.0`** (**+28 iconic Miami Streets, Causeways & Highways**, 134 places & roads / 254 verified hashes — `Ocean Drive`, `Collins Ave`, `Biscayne Blvd`, `Brickell Ave`, `Calle Ocho`, `MacArthur / Julia Tuttle / Rickenbacker / Venetian Causeways`, `Seven Mile Bridge`, `I-95`, `I-395`, `I-195`, `Florida's Turnpike`, `Overseas Hwy (US-1)`, `Palmetto Expy`, `Dolphin Expy`, plus 10 opt-in extra streets).
+
 ## [1.1.0] - 2026-12-21
 - Updated bundled **Real Miami Signs** from `v1.1.1` → **`v1.2.0`** (**+33 new `.dgtex` overrides — 69 total!**):
   - **15 live Florida license plates** (`MYFLORIDA.COM / SUNSHINE STATE`, Miami Heat, Miami Dolphins, Miami Marlins, University of Miami, Inter Miami CF, FHP, Everglades, Miami Beach, City/County/State)
