@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.7.1] - 2026-12-23
+- **Fix:** all pictures now show on the first start after installing. Windows' check of the new files made that start too slow, and none of them loaded. The installer opens them once itself.
+- **Fix:** Marco Island, Peanut Island and Jupiter Island did not fit in VISE's name list. The list has free room again for the game's own menus.
+- **Kaseya Center:** the signs above the entrance and on the solar roof are real too.
+- **Miami Heat jerseys** redrawn after the official City Edition. **Marlins shirts** with sharp lettering and the Retrowave lines instead of the Flamingos print.
+- **Shields painted on the highways:** 404 reads 195, 297 reads 395 (22 road pieces).
+
 ## [2.7.0] - 2026-12-23
 - **Real Miami Signs v1.9.0:** the Brightline, real banks and gas stations (TD Bank, Chase, Truist, Exxon, Shell, Gulf, Mobil), the Kaseya Center and its Nike store, hotels and stores with real raised logos, real firms on trucks and planes, real city signs, Wendy's, Nathan's Famous, 7-Eleven, Checkers, 133 more road signs with real route numbers, more Florida plates, and signs that keep their real names from far away.
 - **Real Brands VI v1.8.3:** this season's Miami Heat jerseys, the official Marlins Retrowave jersey, 415 real item and shop names, and real 3D badges on 31 cars, now with Toyota and Volkswagen.

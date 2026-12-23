@@ -1,4 +1,4 @@
-﻿# Install.ps1 - Installs Real Florida Overhaul v2.7.0. Add -IncludeRadio for the experimental radio stations.
+﻿# Install.ps1 - Installs Real Florida Overhaul v2.7.1. Add -IncludeRadio for the experimental radio stations.
 [CmdletBinding()]
 param([string]$RunnerDir, [switch]$IncludeRadio)
 $ErrorActionPreference = 'Stop'
@@ -65,7 +65,7 @@ if (-not $target) {
     if (-not $target) { throw 'Could not find vise_core.dll in that folder. Install VISE 0.9.5+ first.' }
 }
 
-Write-Host "Installing Real Florida Overhaul v2.7.0 into: $target" -ForegroundColor Cyan
+Write-Host "Installing Real Florida Overhaul v2.7.1 into: $target" -ForegroundColor Cyan
 
 # 1. Install Luau scripts, configs, 10-language modules
 $scriptsSrc = Join-Path $PSScriptRoot 'bin\scripts'
@@ -220,5 +220,19 @@ foreach ($legacy in @('mods\RealPlaces_BySFXenzo.asi', 'mods\RealBrands_BySFXenz
     }
 }
 
+# Windows checks every new file the first time a program opens it. The game reads all pictures while it starts, and that
+# check made the first start so slow that no picture showed up. Opening them all once here gets it done before the game runs.
+$pictures = @([System.IO.Directory]::GetFiles((Join-Path $target 'mods\textures'), '*.dgtex', [System.IO.SearchOption]::AllDirectories))
+Write-Host "Preparing $($pictures.Count) pictures, so the game shows them on the first start (can take a minute) ..." -ForegroundColor Cyan
+$workers = [runspacefactory]::CreateRunspacePool(1, 4); $workers.Open()
+$jobs = foreach ($part in 0..3) {
+    $ps = [powershell]::Create(); $ps.RunspacePool = $workers
+    [void]$ps.AddScript({ param($all, $part) for ($i = $part; $i -lt $all.Count; $i += 4) { try { [void][System.IO.File]::ReadAllBytes($all[$i]) } catch {} } }).AddArgument($pictures).AddArgument($part)
+    [pscustomobject]@{ Shell = $ps; Handle = $ps.BeginInvoke() }
+}
+foreach ($job in $jobs) { [void]$job.Shell.EndInvoke($job.Handle); $job.Shell.Dispose() }
+$workers.Close()
+Write-Host '  [OK] Pictures ready' -ForegroundColor Green
+
 Write-Host ""
-Write-Host "Real Florida Overhaul v2.7.0 installed: 1,759 real names, $totalDgtex textures and 2,012 road sign models. Restart GTA VI to see everything." -ForegroundColor Green
+Write-Host "Real Florida Overhaul v2.7.1 installed: 1,759 real names, $totalDgtex textures and 2,012 road sign models. Restart GTA VI to see everything." -ForegroundColor Green

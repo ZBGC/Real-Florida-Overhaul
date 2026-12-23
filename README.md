@@ -6,12 +6,22 @@
 
 - **Zero `.rpf` or `.ttpf` game files modified** — uninstalling restores 100% stock GTA VI immediately.
 - **Uses VISE's own functions** instead of the memory-scanning name replacers that could crash the game.
-- **1,759 real names**, 1,340 textures and 2,012 road sign models.
+- **1,759 real names**, 1,341 textures and 2,012 road sign models.
 - **Modular by design** — toggle or delete any individual module, category, or signage subfolder anytime.
+
+## New in v2.7.1
+
+![What's new in v2.7.1](docs/whats_new.jpg)
+
+- **Fix: all pictures on the first start.** Windows checks every new file the first time the game opens it. With 1,341 pictures that took so long that the first start after installing showed none of them: no logos, jerseys or badges. The installer now opens them once itself, so they are there right away.
+- **Fix: four island names** (Marco Island twice, Peanut Island, Jupiter Island) did not fit in VISE's name list. They are back, and the list has free room again for the game's own menus.
+- **The Kaseya Center:** the sign above the entrance and the one on the solar roof still said Sahara Arena. All three signs are real now.
+- **Miami Heat jerseys, redrawn:** clean lettering and the thin shadow line of the official City Edition.
+- **Marlins shirts:** the sharp official MIAMI lettering, and the thin Retrowave lines instead of the Flamingos print all over the shirt.
+- **Shields painted on the highways:** 404 now reads 195 and 297 reads 395.
 
 ## New in v2.7.0
 
-![What's new in v2.7.0](docs/whats_new.jpg)
 ![Real city logos](docs/preview_v270_city_logos.jpg)
 
 - **The Brightline:** the passenger train with a yellow and white engine, the real logo on the coaches and matching ticket machines
@@ -110,7 +120,7 @@ The five Miami stations are still in the pack, but they can crash the game while
 ## One-Click Installation
 1. Close GTA VI.
 2. *(Important)* If you previously installed legacy memory-patching ASIs (`mods\RealPlaces_BySFXenzo.asi` or `mods\RealBrands_BySFXenzo.asi`), remove them or rename them to `.asi.disabled` so they cannot conflict or crash.
-3. Extract `Real-Florida-Overhaul-v2.7.0.zip` anywhere and double-click **`Install.bat`**.
+3. Extract `Real-Florida-Overhaul-v2.7.1.zip` anywhere and double-click **`Install.bat`**. It takes about half a minute.
    - Auto-detects VODKA / VISE, installs all 4 modules, and creates the zero-byte `data\ttdb` junction automatically on VODKA so `vise-textures.asi` activates on first launch.
 4. Launch GTA VI!
 
