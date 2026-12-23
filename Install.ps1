@@ -1,4 +1,4 @@
-﻿# Install.ps1 - Installs Real Florida Overhaul v2.6.0. Add -IncludeRadio for the experimental radio stations.
+﻿# Install.ps1 - Installs Real Florida Overhaul v2.7.0. Add -IncludeRadio for the experimental radio stations.
 [CmdletBinding()]
 param([string]$RunnerDir, [switch]$IncludeRadio)
 $ErrorActionPreference = 'Stop'
@@ -65,7 +65,7 @@ if (-not $target) {
     if (-not $target) { throw 'Could not find vise_core.dll in that folder. Install VISE 0.9.5+ first.' }
 }
 
-Write-Host "Installing Real Florida Overhaul v2.6.0 into: $target" -ForegroundColor Cyan
+Write-Host "Installing Real Florida Overhaul v2.7.0 into: $target" -ForegroundColor Cyan
 
 # 1. Install Luau scripts, configs, 10-language modules
 $scriptsSrc = Join-Path $PSScriptRoot 'bin\scripts'
@@ -85,14 +85,18 @@ $iconDst = Join-Path $scriptsDst 'real_south_florida_icons'
 New-Item -ItemType Directory -Force -Path $iconDst | Out-Null
 Copy-Item -Path (Join-Path $scriptsSrc 'real_south_florida_icons\*') -Destination $iconDst -Force
 
-# The Big W, the beach bar. The main script goes last, so a running game never loads it before its parts are there.
+# Extra models and scripts. The main script goes last, so a running game never loads it before its parts are there.
 $bigwModels = Join-Path $target 'mods\stream\addon'
-New-Item -ItemType Directory -Force -Path (Join-Path $scriptsDst 'big_w\music'), $bigwModels | Out-Null
+New-Item -ItemType Directory -Force -Path (Join-Path $scriptsDst 'big_w'), $bigwModels | Out-Null
+foreach ($old in @('big_w\patio_loop.wav', 'big_w\music\README.txt')) {
+    $p = Join-Path $scriptsDst $old
+    if (Test-Path -LiteralPath $p) { Remove-Item -LiteralPath $p -Force }
+}
 Copy-Item -Path (Join-Path $PSScriptRoot 'bin\mods\stream\addon\bigw_*') -Destination $bigwModels -Force
 Copy-Item -Path (Join-Path $PSScriptRoot 'bin\scripts\big_w\*') -Destination (Join-Path $scriptsDst 'big_w') -Recurse -Force
 Copy-Item -Path (Join-Path $PSScriptRoot 'bin\scripts\lib\big_w_*.luau') -Destination $libDst -Force
 Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'bin\scripts\the_big_w.luau') -Destination $scriptsDst -Force
-Write-Host '  [OK] Installed The Wharf v1.2.0 (The Big W on the map)' -ForegroundColor Green
+Write-Host '  [OK] Installed the extra models and scripts' -ForegroundColor Green
 if (-not (Test-Path -LiteralPath (Join-Path $target 'plugins\vise-vfs.asi'))) {
     Write-Host '  NOTE: plugins\vise-vfs.asi is missing, so custom models and road signs cannot load.' -ForegroundColor Yellow
 }
@@ -102,14 +106,32 @@ $roadDst = Join-Path $target 'mods\stream\real-miami-roads'
 if (Test-Path -LiteralPath $roadDst) { Remove-Item -LiteralPath $roadDst -Recurse -Force }
 New-Item -ItemType Directory -Force -Path $roadDst | Out-Null
 Copy-Item -Path (Join-Path $PSScriptRoot 'bin\mods\stream\real-miami-roads\*') -Destination $roadDst -Force
-Write-Host "  [OK] Installed $(@(Get-ChildItem -LiteralPath $roadDst -Filter '*.zdr').Count) road sign models with real names" -ForegroundColor Green
+Write-Host "  [OK] Installed $(@(Get-ChildItem -LiteralPath $roadDst -File).Count) road sign models with real names" -ForegroundColor Green
 
-# Restaurant buildings with the real Pollo Tropical letters (same loader)
+# Restaurants, banks and stores with the real letters (same loader)
 $storeDst = Join-Path $target 'mods\stream\real-miami-storefronts'
 if (Test-Path -LiteralPath $storeDst) { Remove-Item -LiteralPath $storeDst -Recurse -Force }
 New-Item -ItemType Directory -Force -Path $storeDst | Out-Null
 Copy-Item -Path (Join-Path $PSScriptRoot 'bin\mods\stream\real-miami-storefronts\*') -Destination $storeDst -Force
-Write-Host "  [OK] Installed $(@(Get-ChildItem -LiteralPath $storeDst -Filter '*.zdr').Count) storefront models" -ForegroundColor Green
+# Gas stations and store signs with the real logos (same loader)
+$stationDst = Join-Path $target 'mods\stream\real-miami-stations'
+if (Test-Path -LiteralPath $stationDst) { Remove-Item -LiteralPath $stationDst -Recurse -Force }
+New-Item -ItemType Directory -Force -Path $stationDst | Out-Null
+Copy-Item -Path (Join-Path $PSScriptRoot 'bin\mods\stream\real-miami-stations\*') -Destination $stationDst -Force
+# Town welcome signs with the real names, and the Brightline engine (same loader)
+foreach ($name in @('real-miami-towns', 'real-miami-train')) {
+    $extraDst = Join-Path $target "mods\stream\$name"
+    if (Test-Path -LiteralPath $extraDst) { Remove-Item -LiteralPath $extraDst -Recurse -Force }
+    New-Item -ItemType Directory -Force -Path $extraDst | Out-Null
+    Copy-Item -Path (Join-Path $PSScriptRoot "bin\mods\stream\$name\*") -Destination $extraDst -Force
+}
+Write-Host "  [OK] Installed $(@(Get-ChildItem -LiteralPath $storeDst -File).Count) storefront and $(@(Get-ChildItem -LiteralPath $stationDst -File).Count) gas station models" -ForegroundColor Green
+# Car bodies with real badges (loaded by vise-vfs.asi from mods\stream)
+$carDst = Join-Path $target 'mods\stream\real-brands-cars'
+if (Test-Path -LiteralPath $carDst) { Remove-Item -LiteralPath $carDst -Recurse -Force }
+New-Item -ItemType Directory -Force -Path $carDst | Out-Null
+Copy-Item -Path (Join-Path $PSScriptRoot 'bin\mods\stream\real-brands-cars\*') -Destination $carDst -Force
+Write-Host "  [OK] Installed $(@(Get-ChildItem -LiteralPath $carDst -File).Count) car body files with real badges" -ForegroundColor Green
 $viseInfo = Join-Path $target 'vise-bundle.json'
 if (Test-Path -LiteralPath $viseInfo) {
     try {
@@ -146,9 +168,9 @@ foreach ($oldDir in @('real_apps_vi_icons', 'real_south_florida_blips')) {
     $od = Join-Path $scriptsDst $oldDir
     if (Test-Path -LiteralPath $od) { Remove-Item -LiteralPath $od -Recurse -Force }
 }
-Write-Host "  [OK] Installed Real South Florida v1.9.0 (517 places, roads and stores, real logo map pins)" -ForegroundColor Green
-Write-Host "  [OK] Installed Real Apps VI v1.5.0 (79 phone labels in 10 languages + 48 native .dgtex icons, in-app & wallpapers)" -ForegroundColor Green
-Write-Host "  [OK] Installed Real Brands VI v1.7.0 (740 car and firearm names, badges, ammo, jerseys and streetwear)" -ForegroundColor Green
+Write-Host "  [OK] Installed Real South Florida v1.10.1 (562 places, roads and stores, real logo map pins)" -ForegroundColor Green
+Write-Host "  [OK] Installed Real Apps VI v1.5.2 (79 phone labels in 10 languages + 51 native .dgtex icons, in-app & wallpapers)" -ForegroundColor Green
+Write-Host "  [OK] Installed Real Brands VI v1.8.3 (1,155 car, gun and clothing names, badges, ammo, jerseys and clothes)" -ForegroundColor Green
 
 # 2. Install all 4 modular .dgtex packs 
 $totalDgtex = 0
@@ -199,4 +221,4 @@ foreach ($legacy in @('mods\RealPlaces_BySFXenzo.asi', 'mods\RealBrands_BySFXenz
 }
 
 Write-Host ""
-Write-Host "Real Florida Overhaul v2.6.0 installed: 1,336 real names, $totalDgtex textures, 1,879 road signs and The Wharf v1.2.0 (The Big W on the map). Restart GTA VI to see everything." -ForegroundColor Green
+Write-Host "Real Florida Overhaul v2.7.0 installed: 1,759 real names, $totalDgtex textures and 2,012 road sign models. Restart GTA VI to see everything." -ForegroundColor Green

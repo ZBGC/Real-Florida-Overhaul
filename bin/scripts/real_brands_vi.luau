@@ -1,11 +1,11 @@
 --!strict
--- Real Brands VI v1.7.0
+-- Real Brands VI v1.8.3
 -- Real vehicle makes and models, full vehicle names on the map, and real firearm names, shown through
 -- VISE's text functions, plus native .dgtex car badges, a Chevrolet gauge cluster, ammo boxes, Miami
 -- sports jerseys and real streetwear and luxury clothing textures.
 -- License: MIT
 
-local VERSION = "1.7.0"
+local VERSION = "1.8.3"
 local TAG = "[RealBrandsVI] "
 
 local ok_cfg, Config = pcall(require, "real_brands_vi_config")
@@ -17,6 +17,11 @@ end
 local native_hashes: { number } = {}
 local gameui_hashes: { number } = {}
 local initialized = false
+
+-- Clothes: the first names (shops, brands and the sports gear) use the two stores above. The rest use the game item
+-- text store, which has room of its own, so the shared stores are never filled up by shirts and shoes.
+local CLOTHES_IN_STORES = 120
+local item_text_count = 0
 
 -- Deterministic order so primary HUD makes, iconic car models, and core firearms always claim slots first.
 local CATEGORY_ORDER = {
@@ -30,6 +35,7 @@ local CATEGORY_ORDER = {
     "car_makes_more",
     "weapon_desert_eagle",
     "weapon_models_more",
+    "clothes_and_shops",
     "vehicle_names",
     "vehicle_info_names",
 }
@@ -51,7 +57,7 @@ local function should_load_category(cat_name: string, enabled: any, compact_hud_
     end
     if cat_name == "car_makes_more" then return enabled.car_makes == true end
     if cat_name == "weapon_desert_eagle" or cat_name == "weapon_models_more" then return enabled.weapon_models == true end
-    if cat_name == "vehicle_names" or cat_name == "vehicle_info_names" then
+    if cat_name == "vehicle_names" or cat_name == "vehicle_info_names" or cat_name == "clothes_and_shops" then
         return not compact_hud_only and enabled[cat_name] == true
     end
     return enabled[cat_name] == true
@@ -85,6 +91,15 @@ local function set_text_dual(hash: number, text: string, gameui_first: boolean):
     return false, why
 end
 
+local function set_item_text(hash: number, text: string): boolean
+    local nat = (vise :: any).native
+    if type(nat) ~= "table" or type(nat.call) ~= "function" then return false end
+    local words = buffer.create(#text + 1)
+    buffer.writestring(words, 0, text)
+    local ok, res = pcall(nat.call, "VISE::_TEXT_SET", "u64,buf->i32", hash, words)
+    return ok and res == 1
+end
+
 local function apply_all()
     if initialized then return end
 
@@ -95,6 +110,7 @@ local function apply_all()
     local native_count = 0
     local gameui_count = 0
     local failed_count = 0
+    local clothes = 0
 
     for _, cat_name in ipairs(CATEGORY_ORDER) do
         local entries = categories[cat_name]
@@ -106,11 +122,23 @@ local function apply_all()
                     for _, h in ipairs(hashes) do
                         if type(h) == "number" and h ~= 0 and not seen[h] then
                             seen[h] = true
-                            local ok, where = set_text_dual(h, new_name, GAMEUI_FIRST[cat_name] == true)
+                            local ok, where
+                            if cat_name == "clothes_and_shops" then
+                                clothes += 1
+                                if clothes > CLOTHES_IN_STORES and set_item_text(h, new_name) then
+                                    ok, where = true, "item"
+                                else
+                                    ok, where = set_text_dual(h, new_name, false)
+                                end
+                            else
+                                ok, where = set_text_dual(h, new_name, GAMEUI_FIRST[cat_name] == true)
+                            end
                             if ok then
                                 if where == "native" then
                                     native_count += 1
                                     table.insert(native_hashes, h)
+                                elseif where == "item" then
+                                    item_text_count += 1
                                 else
                                     gameui_count += 1
                                     table.insert(gameui_hashes, h)
@@ -131,8 +159,8 @@ local function apply_all()
 
     initialized = true
     local mode_str = compact_hud_only and "compact HUD" or "full"
-    vise.log(string.format("%sv%s (%s mode) loaded: %d brand/model label(s) overridden (%d native, %d gameui, %d failed)",
-        TAG, VERSION, mode_str, native_count + gameui_count, native_count, gameui_count, failed_count))
+    vise.log(string.format("%sv%s (%s mode) loaded: %d brand/model label(s) overridden (%d native, %d gameui, %d item text, %d failed)",
+        TAG, VERSION, mode_str, native_count + gameui_count + item_text_count, native_count, gameui_count, item_text_count, failed_count))
 end
 
 vise.on_tick(function(_dt: number)

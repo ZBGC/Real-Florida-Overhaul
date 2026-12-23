@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.7.0] - 2026-12-23
+- **Real Miami Signs v1.9.0:** the Brightline, real banks and gas stations (TD Bank, Chase, Truist, Exxon, Shell, Gulf, Mobil), the Kaseya Center and its Nike store, hotels and stores with real raised logos, real firms on trucks and planes, real city signs, Wendy's, Nathan's Famous, 7-Eleven, Checkers, 133 more road signs with real route numbers, more Florida plates, and signs that keep their real names from far away.
+- **Real Brands VI v1.8.3:** this season's Miami Heat jerseys, the official Marlins Retrowave jersey, 415 real item and shop names, and real 3D badges on 31 cars, now with Toyota and Volkswagen.
+- **Real South Florida v1.10.1:** 48 real city logos when you enter a district, and store, bank, gas and railroad names on the map that match the new signs.
+- **Real Apps VI v1.5.2:** new phone icon, repaired wallpapers and Cash App background.
+
 ## [2.6.0] - 2026-12-22
 - **Real Miami Signs v1.8.0:** Pollo Tropical restaurants, real gas stations, banks and stores, road signs that fit, 76 more police decals, and billboards that keep their real ads from far away.
 - **Real Brands VI v1.7.0:** full vehicle names on the map, Desert Eagle .50 AE and 22 more real gun names, 37 corrected names.
@@ -7,18 +13,18 @@
 - Real Apps VI stays at v1.5.0.
 
 ## [2.5.0] - 2026-12-22
-- **Real South Florida v1.8.0:** 176 real stores on the map, and The Wharf v1.2.0 with color, height and map pin fixes, the entrance arch, Jaden, Big Ben and a Bluey you can hold, drink and throw.
+- **Real South Florida v1.8.0:** 176 real stores on the map.
 - **Real Miami Signs v1.7.0:** 18 Florida plates, 42 highway billboards and signs, 60 more police and civic car decals, Florida's Turnpike emblem, 7-Eleven sign fix.
 - **Real Brands VI v1.6.0:** 15 clothing textures.
 - Real Apps VI stays at v1.5.0.
 
 ## [2.4.0] - 2026-12-22
-- The Big W v1.1.1 and Real Miami Signs v1.6.0 with 1,879 road signs.
+- Real Miami Signs v1.6.0 with 1,879 road signs.
 
 ## [2.3.0] - 2026-12-22
 - **Fix: crash while loading.** Real Miami Radio, added in v2.2.0, is now off by default. Installing this version turns off the old copy and keeps your music files. `Install.bat -IncludeRadio` installs it anyway.
 - **Real Miami Signs v1.5.0:** 859 highway and street sign models with real names and route numbers, 61 real police car decals, SunPass on toll signs.
-- **Real South Florida v1.6.0:** real logo pins for E11EVEN, Club Space, Kaseya Center and Hard Rock Stadium, and **The Big W**, a beach bar in Fort Lauderdale.
+- **Real South Florida v1.6.0:** real logo pins for E11EVEN, Club Space, Kaseya Center and Hard Rock Stadium.
 - **Real Brands VI v1.5.2:** the radio change above.
 - Real Apps VI stays at v1.5.0.
 
