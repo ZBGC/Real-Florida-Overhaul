@@ -20,9 +20,7 @@ local initialized = false
 
 -- Clothes: the first names (shops, brands and the sports gear) use the two stores above. The rest use the game item
 -- text store, which has room of its own, so the shared stores are never filled up by shirts and shoes.
--- (96, not 120: with all our mods together the shared list was full to the last place, four island names were left out,
--- and the game's own lists need a few free places.)
-local CLOTHES_IN_STORES = 96
+local CLOTHES_IN_STORES = 120
 local item_text_count = 0
 
 -- Deterministic order so primary HUD makes, iconic car models, and core firearms always claim slots first.
@@ -40,6 +38,7 @@ local CATEGORY_ORDER = {
     "clothes_and_shops",
     "vehicle_names",
     "vehicle_info_names",
+    "souvenir_clothes",
 }
 
 -- These go to the gameui store first, so the native store keeps room for other mods.

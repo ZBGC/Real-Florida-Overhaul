@@ -170,7 +170,7 @@ foreach ($oldDir in @('real_apps_vi_icons', 'real_south_florida_blips')) {
 }
 Write-Host "  [OK] Installed Real South Florida v1.10.1 (562 places, roads and stores, real logo map pins)" -ForegroundColor Green
 Write-Host "  [OK] Installed Real Apps VI v1.5.2 (79 phone labels in 10 languages + 51 native .dgtex icons, in-app & wallpapers)" -ForegroundColor Green
-Write-Host "  [OK] Installed Real Brands VI v1.8.3 (1,155 car, gun and clothing names, badges, ammo, jerseys and clothes)" -ForegroundColor Green
+Write-Host "  [OK] Installed Real Brands VI v1.8.3 (1,123 car, gun and clothing names, badges, ammo, jerseys and clothes)" -ForegroundColor Green
 
 # 2. Install all 4 modular .dgtex packs 
 $totalDgtex = 0
@@ -235,4 +235,4 @@ $workers.Close()
 Write-Host '  [OK] Pictures ready' -ForegroundColor Green
 
 Write-Host ""
-Write-Host "Real Florida Overhaul v2.7.1 installed: 1,759 real names, $totalDgtex textures and 2,012 road sign models. Restart GTA VI to see everything." -ForegroundColor Green
+Write-Host "Real Florida Overhaul v2.7.1 installed: 1,727 real names, $totalDgtex textures and 2,012 road sign models. Restart GTA VI to see everything." -ForegroundColor Green

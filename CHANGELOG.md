@@ -2,7 +2,7 @@
 
 ## [2.7.1] - 2026-12-23
 - **Fix:** all pictures now show on the first start after installing. Windows' check of the new files made that start too slow, and none of them loaded. The installer opens them once itself.
-- **Fix:** Marco Island, Peanut Island and Jupiter Island did not fit in VISE's name list. The list has free room again for the game's own menus.
+- **Fix:** Marco Island, Peanut Island and Jupiter Island did not fit in VISE's name list. They are back; 32 souvenir shirts and caps keep the game's names instead, and the game's own menus have free places again.
 - **Kaseya Center:** the signs above the entrance and on the solar roof are real too.
 - **Miami Heat jerseys** redrawn after the official City Edition. **Marlins shirts** with sharp lettering and the Retrowave lines instead of the Flamingos print.
 - **Shields painted on the highways:** 404 reads 195, 297 reads 395 (22 road pieces).

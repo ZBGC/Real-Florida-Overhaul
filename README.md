@@ -6,7 +6,7 @@
 
 - **Zero `.rpf` or `.ttpf` game files modified** — uninstalling restores 100% stock GTA VI immediately.
 - **Uses VISE's own functions** instead of the memory-scanning name replacers that could crash the game.
-- **1,759 real names**, 1,341 textures and 2,012 road sign models.
+- **1,727 real names**, 1,341 textures and 2,012 road sign models.
 - **Modular by design** — toggle or delete any individual module, category, or signage subfolder anytime.
 
 ## New in v2.7.1
@@ -14,7 +14,7 @@
 ![What's new in v2.7.1](docs/whats_new.jpg)
 
 - **Fix: all pictures on the first start.** Windows checks every new file the first time the game opens it. With 1,341 pictures that took so long that the first start after installing showed none of them: no logos, jerseys or badges. The installer now opens them once itself, so they are there right away.
-- **Fix: four island names** (Marco Island twice, Peanut Island, Jupiter Island) did not fit in VISE's name list. They are back, and the list has free room again for the game's own menus.
+- **Fix: four island names** (Marco Island twice, Peanut Island, Jupiter Island) did not fit in VISE's name list. They are back. To make room, 32 souvenir shirts and caps keep the game's names (you can turn them on in `real_brands_vi_config.luau`), and the game's own menus have free places again.
 - **The Kaseya Center:** the sign above the entrance and the one on the solar roof still said Sahara Arena. All three signs are real now.
 - **Miami Heat jerseys, redrawn:** clean lettering and the thin shadow line of the official City Edition.
 - **Marlins shirts:** the sharp official MIAMI lettering, and the thin Retrowave lines instead of the Flamingos print all over the shirt.
@@ -95,7 +95,7 @@ The full list is in the [changelog](CHANGELOG.md).
 - **All 18 Stock GTA VI Phone Apps Rebranded:** **Uber** *(RydeMe)* · **Cash App** *(BuckMe)* · **WhatsApp** *(WhatUp)* · **Instagram** *(Snapmatic)* · **ChatGPT** *(WAiNK)* · **The Weather Channel** *(Weather)* · **Miami Herald** *(News)* · **Google Maps** *(Map)* · **Photos** *(Gallery)* · **Pro Camera** *(Camera)* · **Apple Fitness** *(Fitness)* · **Tinder** *(Dating)* · **Coinbase** *(DacityCoin)* · **Zillow** *(Real Estate)* · **AAA Roadside** *(Scooter Bros)* · **iOS Reminders** · **Phone** *(Contacts)* · **Settings**
 - **NEW In-App Branding & Miami Wallpapers:** Replaces **Cash App** tiled background & HUD `$`, **Coinbase** blue splash screen, **AAA Roadside** avatar, and all **8** stock phone wallpapers with **Miami Vice Sunset** & **Brickell Neon Skyline** wallpapers!
 
-### 4. Real Brands VI (`v1.8.3`): 1,155 car, gun and clothing names, 358 textures and 31 cars with new badges
+### 4. Real Brands VI (`v1.8.3`): 1,123 car, gun and clothing names, 359 textures and 31 cars with new badges
 ![Real 3D Car Badges Preview](docs/badges_preview.png)
 ![Miami Sports Jerseys & Real Ammo Boxes Preview](docs/jerseys_ammo_preview.png)
 - **82 Real 3D Car Badges + Chevrolet Tachometer Gauge Cluster (`mods\textures\real-brands\badges\` — 83 `.dgtex`):** Physical emblem overrides across **18 brands** (**Ford, Dodge/Ram, Chevrolet/Corvette, Cadillac, Lamborghini, Porsche, Mitsubishi, Buick, Ferrari, Honda, BMW/M, Toyota, Land Rover, Audi R8, Jaguar, Kawasaki, Ducati, Hummer**) PLUS the **Chevrolet** gauge cluster replacing `DECLASSE`.
