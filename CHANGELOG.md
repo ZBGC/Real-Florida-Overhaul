@@ -1,5 +1,25 @@
 # Changelog
 
+## [2.9.5] - 2026-12-24
+- **Real Miami Signs v2.1.0, Real Brands VI v1.11.0, Real iPhone v1.1.0, Real Apps VI v1.6.1, Real South Florida v1.10.4.**
+- **Real signs from far away.** The game shows a simple copy of every block at a distance, and those copies still had the old names on them. About 1,060 signs in 255 blocks are rebuilt, so Kaseya Center, Bayside Market, Holiday Inn, Starbucks, Burger King, Citibank, Truist, AT&T, Diesel, Adidas and Sawgrass Mills read the same from across the street as from the sidewalk. These files are large, so they are in the release zips and not in the repository folder.
+- **Adrienne Arsht Center:** both halls carry the center's own sign with its symbol, instead of the old arts center.
+- **Kaseya Center, outside and inside:** Miami Heat and Florida flags at the entrance, Heat ticket posters, gate signs and office banners, framed Wade and Mourning jerseys, and Nike walls.
+- **Louis Vuitton at Sawgrass Mills:** the LV monogram on all four walls, the colorful monogram in the windows and a new bag advert.
+- **The iPhone 18 Pro is white.** Body, camera plateau, rings and buttons follow Apple's silver model.
+- **The picture fills the screen** instead of leaving a dark strip at the bottom, and the Dynamic Island sits higher.
+- **Apple's own iPhone 18 wallpapers** in black, silver, glacier and burgundy, with signal, Wi-Fi and battery symbols next to the island. The symbols are part of the picture and do not change.
+- **Men's Nike Dunks and high tops** carry the swoosh on the side now, like the women's pairs.
+- **Car badges in the right light:** 1,498 badge parts on 110 car files reflect the sun from the same side as the rest of the car.
+- **Shop prompts and menu headings** use the real clothing and shoe names, not only the lists.
+- **Trucks and stickers:** the prints of Exxon, Chevron, U-Haul, 7-Eleven and Subaru are redrawn and no longer mix with the old names. Twelve more stickers on trucks, boats and cars say Florida, Miami Beach, Biscayne Bay and Miami-Dade.
+- **7-Eleven from a distance:** the old numbers no longer shine through the sign.
+- **The installer finds Tequila** as well as VODKA, and the folder it is started from.
+- **Prepare-Pictures.bat:** if signs and icons show the old pictures after a fresh start of the PC, run this file before the game. It loads the pictures into memory, so they are ready in time.
+- **Not possible yet:** the round frame around the selected app on the phone stays until VISE can replace that part of the menu.
+
+**Lite version:** `Real-Florida-Overhaul-Lite-v2.9.5.zip` is the same pack under 500 MB. `docs/LITE.md` lists what goes in first. The signs from far away are in the full pack, and only the arena is in Lite.
+
 ## [2.9.0] - 2026-12-24
 - **Real iPhone v1.0.0 (new), Real Apps VI v1.6.0, Real Miami Signs v2.0.2, Real Brands VI v1.10.0.**
 - **The phone is an iPhone 18 Pro in burgundy:** a new model with the camera plateau, three raised lenses, flash, Dynamic Island, Apple logo, buttons and a display that reaches the edges. The game's own phone cases still fit.
