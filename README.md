@@ -152,3 +152,5 @@ Double-click **`Uninstall.bat`** to cleanly remove all 4 modules.
 
 ## License
 MIT License for the scripts and original artwork, see [LICENSE](LICENSE). The road signs, car decals and other replaced textures and models are edited versions of the game's own files or built on its file formats, so parts of them belong to Rockstar Games. Brand, venue and agency names belong to their owners. Fan-made, non-commercial, for offline single-player use only.
+
+portwatch-verify-p3gyi7ztprsy
