@@ -1,5 +1,28 @@
 # Changelog
 
+## [2.8.1] - 2026-12-24
+- **Real Miami Signs v2.0.1, Real Brands VI v1.9.2, Real South Florida v1.10.3, Real Apps VI v1.5.3.**
+- **Miami Beach, store by store:** Raising Cane's, KFC, Shake Shack on both sides of the corner, CVS, Walgreens, Pizza Hut, Applebee's, Little Caesars, Dollar General, Häagen-Dazs, 7-Eleven with its full sign, Uniqlo and H&M where the old names were still hanging, the Miami Beach Community Health Center, and the welcome sign that says Miami Beach.
+- **Sedano's** in its own red, black and white, and the name on the map to match.
+- **The museum on Washington Avenue** is the Smithsonian, on the plaque and on the doors.
+- **Banks:** Truist in purple outside and inside, with letters that read the right way round. Citibank inside no longer mirrored, with new window lettering. The card machines of all banks lost the last traces of the old logos.
+- **Champs Sports and Fanatics inside:** posters, window pictures, counter and hanging signs. Uniqlo's posters too.
+- **Billboards:** E11EVEN, LIV, Nike, Rolex, Gucci, Goodyear, Honda, 7-Eleven, FPL, TD Bank, USPS, U.S. Sugar and Jackson Health.
+- **Also real now:** Ford dealer, Hilton, Enterprise and Avis at the airport, AmeriGas, the post office, Miami Fire Rescue, Miami Beach Ocean Rescue, Miami-Dade Water and Sewer, Miami-Dade Transit and the Miami Theater, which no longer overlaps the old name.
+- **From far away:** the game shows a simple copy of each block at a distance, and those copies still had the old signs. Posters, window art and flat signs of 65 buildings now match there too. Raised letters on distant copies still show the old shape.
+- **80 stickers on cars, vans, trucks and boats** with the real brands: Honda, Toyota, Nissan, Mitsubishi, Chevrolet, Dodge, Cadillac, Buick, Lexus, Subaru, Audi, Volkswagen, Bugatti, Koenigsegg, Lamborghini, Maserati, Aston Martin, Ducati, Kawasaki, Suzuki, Harley-Davidson, Sprite, Walgreens, Starbucks, GEICO, AmeriGas, USPS, FPL, Hilton and Miami Seaquarium.
+- **Tour buses** say Big Bus Miami Tours.
+- **Clothes on the hangers:** Miami Heat, Dolphins, Marlins, Inter Miami, Lakers, Dodgers and New York instead of the made-up teams, and Adidas prints on the Adidas shirts.
+- **Food bags** of Burger King, Taco Bell, Arby's and Checkers.
+- **Toyota Sienna:** the badge on the back sat over an open hole. The hole is closed.
+- **Buick:** the old maker's name is gone from the back of the Skylark, the Reatta and the Regal.
+- **Fix: metal shards on cars.** The badges of the Ram pickups, some Mercedes, the Cadillac Escalade and Seville, the Dodge Charger and others could tear apart into long shards. Every badge now carries the data that ties it to its part of the car, as in the game's own files.
+- **Fix: missing names with VISE 0.9.9.** That version counts every clothing name twice, so 228 names of places and streets stayed generic. Now all names fit again, and the big places go in first.
+- **Fix: signs, trucks and city logos that stayed generic.** VISE loads at most 1,024 MB of pictures, and version 2.8.0 had 1,163 MB, so the last 369 pictures never showed up: 7-Eleven, many stores, trucks, town signs and the city logos. The pack is back under the limit with every picture still in it.
+- **New installer:** one window with Install, Update and Uninstall. It checks the download first, and an update only copies what changed.
+
+**Lite version:** `Real-Florida-Overhaul-Lite-v2.8.1.zip` is the same pack under 500 MB. It has flat car badges instead of raised ones, and buildings off the main streets keep the game's own signs. `docs/LITE.md` lists what goes in first.
+
 ## [2.8.0] - 2026-12-23
 - **Real Miami Signs v2.0.0, Real Brands VI v1.9.0, Real South Florida v1.10.2.**
 - **Sawgrass Mills:** the whole outlet mall, with tower signs, more than 100 real store fronts, posters and map boards.

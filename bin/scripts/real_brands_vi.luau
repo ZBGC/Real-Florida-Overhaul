@@ -1,11 +1,11 @@
 --!strict
--- Real Brands VI v1.9.0
+-- Real Brands VI v1.9.2
 -- Real vehicle makes and models, full vehicle names on the map, and real firearm names, shown through
 -- VISE's text functions, plus native .dgtex car badges, a Chevrolet gauge cluster, ammo boxes, Miami
 -- sports jerseys and real streetwear and luxury clothing textures.
 -- License: MIT
 
-local VERSION = "1.9.0"
+local VERSION = "1.9.2"
 local TAG = "[RealBrandsVI] "
 
 local ok_cfg, Config = pcall(require, "real_brands_vi_config")
@@ -21,7 +21,13 @@ local initialized = false
 -- Clothes: the first names (shops, brands and the sports gear) use the two stores above. The rest use the game item
 -- text store, which has room of its own, so the shared stores are never filled up by shirts and shoes.
 local CLOTHES_IN_STORES = 120
+-- Since VISE 0.9.9 each item text also takes a place in the shared gameui store (512 for all mods) when one is free.
+-- They go in a little later than everything else, so the map names of other mods find their places first.
+local ITEM_TEXT_WAIT_S = 5.0
 local item_text_count = 0
+local item_text_failed = 0
+local item_text_wait = 0.0
+local late_items: { { hash: number, name: string } } = {}
 
 -- Deterministic order so primary HUD makes, iconic car models, and core firearms always claim slots first.
 local CATEGORY_ORDER = {
@@ -126,7 +132,8 @@ local function apply_all()
                             local ok, where
                             if cat_name == "clothes_and_shops" then
                                 clothes += 1
-                                if clothes > CLOTHES_IN_STORES and set_item_text(h, new_name) then
+                                if clothes > CLOTHES_IN_STORES then
+                                    table.insert(late_items, { hash = h, name = new_name })
                                     ok, where = true, "item"
                                 else
                                     ok, where = set_text_dual(h, new_name, false)
@@ -138,9 +145,7 @@ local function apply_all()
                                 if where == "native" then
                                     native_count += 1
                                     table.insert(native_hashes, h)
-                                elseif where == "item" then
-                                    item_text_count += 1
-                                else
+                                elseif where ~= "item" then
                                     gameui_count += 1
                                     table.insert(gameui_hashes, h)
                                 end
@@ -160,13 +165,36 @@ local function apply_all()
 
     initialized = true
     local mode_str = compact_hud_only and "compact HUD" or "full"
-    vise.log(string.format("%sv%s (%s mode) loaded: %d brand/model label(s) overridden (%d native, %d gameui, %d item text, %d failed)",
-        TAG, VERSION, mode_str, native_count + gameui_count + item_text_count, native_count, gameui_count, item_text_count, failed_count))
+    vise.log(string.format("%sv%s (%s mode) loaded: %d brand/model label(s) overridden (%d native, %d gameui, %d failed), %d clothing name(s) follow",
+        TAG, VERSION, mode_str, native_count + gameui_count, native_count, gameui_count, failed_count, #late_items))
 end
 
-vise.on_tick(function(_dt: number)
+local function apply_late_items()
+    for _, item in ipairs(late_items) do
+        if set_item_text(item.hash, item.name) then
+            item_text_count += 1
+        else
+            local ok, where = set_text_dual(item.hash, item.name, false)
+            if ok then
+                item_text_count += 1
+                table.insert(if where == "native" then native_hashes else gameui_hashes, item.hash)
+            else
+                item_text_failed += 1
+            end
+        end
+    end
+    vise.log(string.format("%sclothing names: %d set, %d failed", TAG, item_text_count, item_text_failed))
+    late_items = {}
+end
+
+vise.on_tick(function(dt: number)
     if not initialized then
         apply_all()
+    elseif #late_items > 0 then
+        item_text_wait += dt
+        if item_text_wait >= ITEM_TEXT_WAIT_S then
+            apply_late_items()
+        end
     end
 end)
 

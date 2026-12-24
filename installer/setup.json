@@ -1,0 +1,232 @@
+{
+ "id": "Real Florida Overhaul",
+ "title": "Real Florida Overhaul",
+ "version": "2.8.1",
+ "whole": true,
+ "done": "Done. Start the game to see everything.",
+ "parts": [
+  {
+   "id": "map",
+   "name": "Places, map and city logos",
+   "names": true,
+   "needs": [
+    "vise-luau.asi",
+    "vise-textures.asi",
+    "vise-vfs.asi"
+   ],
+   "folders": [
+    "mods/textures/real-south-florida",
+    "scripts/real_south_florida_icons"
+   ],
+   "files": [
+    "scripts/lib/real_south_florida_*.luau",
+    "mods/stream/addon/bigw_*",
+    "scripts/big_w/*",
+    "scripts/lib/big_w_*.luau",
+    "scripts/the_big_w.luau",
+    "scripts/real_south_florida.luau"
+   ],
+   "empty": [
+    "scripts/big_w/music",
+    "scripts/big_w",
+    "mods/stream/addon"
+   ],
+   "count": 205,
+   "bytes": 47160045
+  },
+  {
+   "id": "roads",
+   "name": "Road and city signs",
+   "needs": [
+    "vise-vfs.asi",
+    "vise-textures.asi"
+   ],
+   "folders": [
+    "mods/stream/real-miami-roads",
+    "mods/stream/real-miami-towns",
+    "mods/textures/real-miami/highways",
+    "mods/textures/real-miami/towns"
+   ],
+   "files": [],
+   "count": 2055,
+   "bytes": 166837072
+  },
+  {
+   "id": "stores",
+   "name": "Stores, food, banks and gas",
+   "needs": [
+    "vise-vfs.asi",
+    "vise-textures.asi"
+   ],
+   "folders": [
+    "mods/stream/real-miami-storefronts",
+    "mods/stream/real-miami-stations",
+    "mods/textures/real-miami/storefronts",
+    "mods/textures/real-miami/chains",
+    "mods/textures/real-miami/nike-store",
+    "mods/textures/real-miami/banks",
+    "mods/textures/real-miami/gas-stations-and-banks",
+    "mods/textures/real-miami/pollo-tropical",
+    "mods/textures/real-miami/landmarks",
+    "mods/textures/real-miami/airport",
+    "mods/textures/real-miami/nightlife",
+    "mods/textures/real-miami/far-signs"
+   ],
+   "files": [],
+   "count": 1458,
+   "bytes": 1548412544
+  },
+  {
+   "id": "billboards",
+   "name": "Billboards",
+   "needs": [
+    "vise-textures.asi"
+   ],
+   "folders": [
+    "mods/textures/real-miami/billboards"
+   ],
+   "files": [],
+   "count": 110,
+   "bytes": 90430464
+  },
+  {
+   "id": "transit",
+   "name": "Brightline and Metrorail",
+   "needs": [
+    "vise-vfs.asi",
+    "vise-textures.asi"
+   ],
+   "folders": [
+    "mods/stream/real-miami-train",
+    "mods/textures/real-miami/transit"
+   ],
+   "files": [],
+   "count": 16,
+   "bytes": 30632496
+  },
+  {
+   "id": "police",
+   "name": "Police and fire",
+   "needs": [
+    "vise-textures.asi"
+   ],
+   "folders": [
+    "mods/textures/real-miami/police",
+    "mods/textures/real-miami/police-cars"
+   ],
+   "files": [],
+   "count": 222,
+   "bytes": 91184128
+  },
+  {
+   "id": "trucks",
+   "name": "Trucks and license plates",
+   "needs": [
+    "vise-textures.asi"
+   ],
+   "folders": [
+    "mods/textures/real-miami/vehicles",
+    "mods/textures/real-miami/plates"
+   ],
+   "files": [],
+   "count": 222,
+   "bytes": 73522176
+  },
+  {
+   "id": "cars",
+   "name": "Car badges",
+   "needs": [
+    "vise-vfs.asi",
+    "vise-textures.asi"
+   ],
+   "folders": [
+    "mods/stream/real-brands-cars",
+    "mods/textures/real-brands/badges",
+    "mods/textures/real-brands/vehicles"
+   ],
+   "files": [],
+   "count": 425,
+   "bytes": 728142480
+  },
+  {
+   "id": "clothes",
+   "name": "Clothes, jerseys, food and ammo",
+   "needs": [
+    "vise-textures.asi"
+   ],
+   "folders": [
+    "mods/textures/real-brands/streetwear",
+    "mods/textures/real-brands/jerseys",
+    "mods/textures/real-brands/food",
+    "mods/textures/real-brands/ammo"
+   ],
+   "files": [],
+   "count": 535,
+   "bytes": 288710144
+  },
+  {
+   "id": "names",
+   "name": "Car, gun and clothing names",
+   "names": true,
+   "needs": [
+    "vise-luau.asi"
+   ],
+   "folders": [],
+   "files": [
+    "scripts/lib/real_brands_vi_*.luau",
+    "scripts/real_brands_vi.luau"
+   ],
+   "count": 2,
+   "bytes": 120906
+  },
+  {
+   "id": "phone",
+   "name": "Phone apps",
+   "names": true,
+   "needs": [
+    "vise-luau.asi",
+    "vise-textures.asi"
+   ],
+   "folders": [
+    "mods/textures/real-apps"
+   ],
+   "files": [
+    "scripts/lib/real_apps_vi_*.luau",
+    "scripts/real_apps_vi.luau"
+   ],
+   "count": 54,
+   "bytes": 6116088
+  }
+ ],
+ "roots": [
+  "mods/textures/real-miami",
+  "mods/textures/real-brands"
+ ],
+ "old": [
+  "scripts/real_apps_vi_icons",
+  "scripts/real_south_florida_blips",
+  "scripts/big_w/patio_loop.wav",
+  "scripts/big_w/music/README.txt",
+  "mods/stream/addon/bigw_deck.zdr",
+  "mods/stream/addon/bigw_deck.ztyp",
+  "mods/stream/addon/bigw_bluey.zdr",
+  "mods/stream/addon/bigw_bluey.ztyp",
+  "mods/stream/addon/bigw_deck_a.zdr",
+  "mods/stream/addon/bigw_deck_a.ztyp",
+  "mods/stream/addon/bigw_deck_b.zdr",
+  "mods/stream/addon/bigw_deck_b.ztyp",
+  "mods/stream/addon/bigw_deck_c.zdr",
+  "mods/stream/addon/bigw_deck_c.ztyp",
+  "mods/stream/addon/bigw_deck_d.zdr",
+  "mods/stream/addon/bigw_deck_d.ztyp",
+  "mods/stream/addon/bigw_deck_e.zdr",
+  "mods/stream/addon/bigw_deck_e.ztyp",
+  "mods/stream/addon/bigw_deck_f.zdr",
+  "mods/stream/addon/bigw_deck_f.ztyp",
+  "mods/stream/addon/bigw_deck_side_a.zdr",
+  "mods/stream/addon/bigw_deck_side_a.ztyp",
+  "mods/stream/addon/bigw_deck_side_b.zdr",
+  "mods/stream/addon/bigw_deck_side_b.ztyp"
+ ],
+ "radio": true
+}
