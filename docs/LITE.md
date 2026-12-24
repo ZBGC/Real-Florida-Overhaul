@@ -8,25 +8,25 @@ Lite is the Real Florida Overhaul in one zip under 500 MB. Not everything fits, 
 
 | District | Weight | Buildings in Lite | Only in the full version |
 |---|---|---|---|
-| Downtown | 3 | 91 | 21 |
-| Brickell and south of Downtown | 3 | 63 | 12 |
-| Miami Beach | 3 | 93 | 8 |
+| Downtown | 3 | 94 | 18 |
+| Brickell and south of Downtown | 3 | 66 | 9 |
+| Miami Beach | 3 | 94 | 7 |
 | Inside of stores | 2 | 5 | 3 |
 | Sawgrass Mills | 2 | 46 | 1 |
-| Little Havana and the south side | 2 | 32 | 8 |
-| The airport | 1.5 | 11 | 11 |
+| Little Havana and the south side | 2 | 33 | 7 |
+| The airport | 1.5 | 14 | 8 |
 | The northern suburbs | 1.5 | 7 | 4 |
-| Wynwood and the north side | 1.5 | 28 | 20 |
-| The Florida Keys | 1.3 | 6 | 6 |
+| Wynwood and the north side | 1.5 | 33 | 15 |
+| The Florida Keys | 1.3 | 7 | 5 |
 | Other places | 1 | 1 | 0 |
 | The south-west suburbs | 0.8 | 7 | 12 |
 | The industrial area | 0.7 | 1 | 2 |
-| The inland towns | 0.7 | 37 | 83 |
+| The inland towns | 0.7 | 43 | 77 |
 | The farmland | 0.6 | 1 | 2 |
-| Lake Okeechobee | 0.6 | 20 | 8 |
+| Lake Okeechobee | 0.6 | 21 | 7 |
 | The marshes | 0.6 | 3 | 2 |
 | The highways | 0.5 | 2 | 1 |
 
-Lite 454 of 658 buildings. The raised metal car badges are only in the full version, Lite has flat ones.
+Lite 478 of 658 buildings. The raised metal car badges are only in the full version, Lite has flat ones.
 
 Missing something in Lite? Open an issue with the place, and it can move up the list.
