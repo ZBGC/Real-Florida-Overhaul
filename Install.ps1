@@ -1,4 +1,4 @@
-﻿# Install.ps1 - Installs Real Florida Overhaul v2.7.1. Add -IncludeRadio for the experimental radio stations.
+﻿# Install.ps1 - Installs Real Florida Overhaul v2.8.0. Add -IncludeRadio for the experimental radio stations.
 [CmdletBinding()]
 param([string]$RunnerDir, [switch]$IncludeRadio)
 $ErrorActionPreference = 'Stop'
@@ -65,7 +65,7 @@ if (-not $target) {
     if (-not $target) { throw 'Could not find vise_core.dll in that folder. Install VISE 0.9.5+ first.' }
 }
 
-Write-Host "Installing Real Florida Overhaul v2.7.1 into: $target" -ForegroundColor Cyan
+Write-Host "Installing Real Florida Overhaul v2.8.0 into: $target" -ForegroundColor Cyan
 
 # 1. Install Luau scripts, configs, 10-language modules
 $scriptsSrc = Join-Path $PSScriptRoot 'bin\scripts'
@@ -168,9 +168,9 @@ foreach ($oldDir in @('real_apps_vi_icons', 'real_south_florida_blips')) {
     $od = Join-Path $scriptsDst $oldDir
     if (Test-Path -LiteralPath $od) { Remove-Item -LiteralPath $od -Recurse -Force }
 }
-Write-Host "  [OK] Installed Real South Florida v1.10.1 (562 places, roads and stores, real logo map pins)" -ForegroundColor Green
+Write-Host "  [OK] Installed Real South Florida v1.10.2 (562 places, roads and stores, real logo map pins)" -ForegroundColor Green
 Write-Host "  [OK] Installed Real Apps VI v1.5.2 (79 phone labels in 10 languages + 51 native .dgtex icons, in-app & wallpapers)" -ForegroundColor Green
-Write-Host "  [OK] Installed Real Brands VI v1.8.3 (1,123 car, gun and clothing names, badges, ammo, jerseys and clothes)" -ForegroundColor Green
+Write-Host "  [OK] Installed Real Brands VI v1.9.0 (1,123 car, gun and clothing names, badges, ammo, jerseys and clothes)" -ForegroundColor Green
 
 # 2. Install all 4 modular .dgtex packs 
 $totalDgtex = 0
@@ -235,4 +235,4 @@ $workers.Close()
 Write-Host '  [OK] Pictures ready' -ForegroundColor Green
 
 Write-Host ""
-Write-Host "Real Florida Overhaul v2.7.1 installed: 1,727 real names, $totalDgtex textures and 2,012 road sign models. Restart GTA VI to see everything." -ForegroundColor Green
+Write-Host "Real Florida Overhaul v2.8.0 installed: 1,727 real names, $totalDgtex textures and 2,012 road sign models. Restart GTA VI to see everything." -ForegroundColor Green

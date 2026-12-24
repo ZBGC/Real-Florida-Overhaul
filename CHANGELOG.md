@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.8.0] - 2026-12-23
+- **Real Miami Signs v2.0.0, Real Brands VI v1.9.0, Real South Florida v1.10.2.**
+- **Sawgrass Mills:** the whole outlet mall, with tower signs, more than 100 real store fronts, posters and map boards.
+- **Downtown and Miami Beach:** Bayside Marketplace, the Adrienne Arsht Center, Holiday Inn, WeWork, the Cash App tower, BankUnited, Hyatt, Shake Shack, Sedano's, CVS, Verizon, Best Buy, FPL and many more.
+- **Inside the buildings:** all banks with their real letters, posters and doors, Burger King, Popeyes, Arby's, the downtown mall, the airport and the hospital.
+- **Cars:** Audi rings on the RS3, A7 and RS5, a full-size Porsche crest, Macan lettering, the Chevrolet bow tie on the Impala, the Jaguar leaper, and 114 wheel caps with 33 real makers.
+- **Trucks and plates:** Exxon tankers, U-Haul, Enterprise, Citi Bike, real adverts on trailers, and plates from New York, New Jersey, California, Texas, Georgia and North Dakota.
+- **Clothes:** more than 260 prints redone from the official logos.
+- **Police and towns:** Miami Police Department, Miami-Dade, Fort Lauderdale, Homestead, Naples and Key Largo on doors and seals.
+- **Fix:** long metal spikes on some pickups and Mercedes. The new badges had more corners than the game's own parts. All car files are rebuilt.
+
 ## [2.7.1] - 2026-12-23
 - **Fix:** all pictures now show on the first start after installing. Windows' check of the new files made that start too slow, and none of them loaded. The installer opens them once itself.
 - **Fix:** Marco Island, Peanut Island and Jupiter Island did not fit in VISE's name list. They are back; 32 souvenir shirts and caps keep the game's names instead, and the game's own menus have free places again.

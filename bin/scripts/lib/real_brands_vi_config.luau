@@ -1,4 +1,4 @@
--- Real Brands VI v1.8.3 - vehicle makes, real car names and firearm names
+-- Real Brands VI v1.9.0 - vehicle makes, real car names and firearm names
 -- Every name is shown through VISE's own text functions, so no game file and no memory is patched.
 --
 -- Two stores are used (sizes are VISE's own limits, shared by every mod you run):
@@ -318,13 +318,13 @@ Config.categories = {
         { orig = "DWNPLY x Eris High Tops", name = "DWNPLY x Nike High Tops", hashes = { 0x21813BC3 } },
         { orig = "Disheveled Ranch Logo Tank", name = "Disheveled Wrangler Logo Tank", hashes = { 0x7A182505 } },
         { orig = "Faded Flamingos T-Shirt", name = "Faded Marlins T-Shirt", hashes = { 0xEEEB2988 } },
-        { orig = "Ferruccio Tucci Car T-Shirt", name = "Emilio Pucci Car T-Shirt", hashes = { 0x810B3763 } },
-        { orig = "Ferruccio Tucci Chef T-Shirt", name = "Emilio Pucci Chef T-Shirt", hashes = { 0x193A6B0B } },
-        { orig = "Ferruccio Tucci Cuban Shirt", name = "Emilio Pucci Cuban Shirt", hashes = { 0x012CB0E6 } },
-        { orig = "Ferruccio Tucci Luxury T-Shirt", name = "Emilio Pucci Luxury T-Shirt", hashes = { 0x1B75EC3A } },
-        { orig = "Ferruccio Tucci Mini Dress", name = "Emilio Pucci Mini Dress", hashes = { 0xB8B3AFFF } },
-        { orig = "Ferruccio Tucci Satin Shirt", name = "Emilio Pucci Satin Shirt", hashes = { 0x80E5B04E } },
-        { orig = "Ferruccio Tucci Skull T-Shirt", name = "Emilio Pucci Skull T-Shirt", hashes = { 0x073BC3C6 } },
+        { orig = "Ferruccio Tucci Car T-Shirt", name = "Ferragamo Car T-Shirt", hashes = { 0x810B3763 } },
+        { orig = "Ferruccio Tucci Chef T-Shirt", name = "Ferragamo Chef T-Shirt", hashes = { 0x193A6B0B } },
+        { orig = "Ferruccio Tucci Cuban Shirt", name = "Ferragamo Cuban Shirt", hashes = { 0x012CB0E6 } },
+        { orig = "Ferruccio Tucci Luxury T-Shirt", name = "Ferragamo Luxury T-Shirt", hashes = { 0x1B75EC3A } },
+        { orig = "Ferruccio Tucci Mini Dress", name = "Ferragamo Mini Dress", hashes = { 0xB8B3AFFF } },
+        { orig = "Ferruccio Tucci Satin Shirt", name = "Ferragamo Satin Shirt", hashes = { 0x80E5B04E } },
+        { orig = "Ferruccio Tucci Skull T-Shirt", name = "Ferragamo Skull T-Shirt", hashes = { 0x073BC3C6 } },
         { orig = "LC Penetrators Cap", name = "NY Knicks Cap", hashes = { 0x6DF881CC } },
         { orig = "LC Penetrators Shorts", name = "NY Knicks Shorts", hashes = { 0xA683E343 } },
         { orig = "LC Penetrators Visor", name = "NY Knicks Visor", hashes = { 0x8966992C } },

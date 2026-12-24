@@ -6,12 +6,28 @@
 
 - **Zero `.rpf` or `.ttpf` game files modified** — uninstalling restores 100% stock GTA VI immediately.
 - **Uses VISE's own functions** instead of the memory-scanning name replacers that could crash the game.
-- **1,727 real names**, 1,341 textures and 2,012 road sign models.
+- **1,727 real names**, 2,048 textures, 2,012 road sign models, 682 buildings and signs and 36 cars with real badges.
 - **Modular by design** — toggle or delete any individual module, category, or signage subfolder anytime.
+
+## New in v2.8.0
+
+![What's new in v2.8.0](docs/whats_new.jpg)
+![Sawgrass Mills](docs/preview_v200_sawgrass.jpg)
+![Real stores in the city](docs/preview_v200_city.jpg)
+![Inside the banks and restaurants](docs/preview_v200_inside.jpg)
+![Real wheel caps](docs/preview_v190_wheel_caps.jpg)
+
+- **Sawgrass Mills:** the whole outlet mall, with tower signs, more than 100 real store fronts, posters and map boards.
+- **Downtown and Miami Beach:** Bayside Marketplace, the Adrienne Arsht Center, Holiday Inn, WeWork, the Cash App tower, BankUnited, Hyatt, Shake Shack, Sedano's, CVS, Verizon, Best Buy, FPL and many more.
+- **Inside the buildings:** all banks with their real letters, posters and doors, Burger King, Popeyes, Arby's, the downtown mall, the airport and the hospital.
+- **Cars:** Audi rings on the RS3, A7 and RS5, a full-size Porsche crest, Macan lettering, the Chevrolet bow tie on the Impala, the Jaguar leaper, and 114 wheel caps with 33 real makers.
+- **Trucks and plates:** Exxon tankers, U-Haul, Enterprise, Citi Bike, real adverts on trailers, and plates from New York, New Jersey, California, Texas, Georgia and North Dakota.
+- **Clothes:** more than 260 prints redone from the official logos.
+- **Police and towns:** Miami Police Department, Miami-Dade, Fort Lauderdale, Homestead, Naples and Key Largo on doors and seals.
+- **Fix:** long metal spikes on some pickups and Mercedes. The new badges had more corners than the game's own parts. All car files are rebuilt.
 
 ## New in v2.7.1
 
-![What's new in v2.7.1](docs/whats_new.jpg)
 
 - **Fix: all pictures on the first start.** Windows checks every new file the first time the game opens it. With 1,341 pictures that took so long that the first start after installing showed none of them: no logos, jerseys or badges. The installer now opens them once itself, so they are there right away.
 - **Fix: four island names** (Marco Island twice, Peanut Island, Jupiter Island) did not fit in VISE's name list. They are back. To make room, 32 souvenir shirts and caps keep the game's names (you can turn them on in `real_brands_vi_config.luau`), and the game's own menus have free places again.
@@ -24,7 +40,7 @@
 
 ![Real city logos](docs/preview_v270_city_logos.jpg)
 
-- **The Brightline:** the passenger train with a yellow and white engine, the real logo on the coaches and matching ticket machines
+- **The Brightline:** the real logo on the passenger train and matching ticket machines
 - **Real banks, outside and inside:** TD Bank (Fleeca), Chase (Leonida National), Truist (ShoreFront), Regions (Druthers), Wells Fargo (Hobbs Milford), Bank of America, Citibank, Santander, Capital One, PNC and HSBC, with lit letters over the doors and the right posters, counters and bank machines.
 - **70 more store fronts with the real logo built in.** Many shops had the game's name as raised letters in the wall. They now carry the real logo: Popeyes, Arby's, Burger King, Taco Bell, Starbucks, Jersey Mike's, Dairy Queen, Dunkin', Checkers, 7-Eleven, Levi's, Adidas, Nike, H&M, Gucci, Uniqlo, Champs Sports, Dick's, Fanatics, Foot Locker, Chase, Citibank, TD Bank, HSBC and Truist.
 - **Real city signs:** Homestead, Hollywood Beach, Key Largo, Clewiston, Pahokee and Ocala
@@ -65,7 +81,7 @@ The full list is in the [changelog](CHANGELOG.md).
 
 ## What's Inside This All-in-One Pack
 
-### 1. Real South Florida (`v1.10.1`): 562 names in 10+ languages and real map pins
+### 1. Real South Florida (`v1.10.2`): 562 names in 10+ languages and real map pins
 ![Real map pins](docs/preview_v160_pins.png)
 - **Real logos on the game's own blue pin** for E11EVEN, Club Space, Kaseya Center and Hard Rock Stadium, plus icons for MIA, Jackson Memorial Hospital, the raceways, Naples Police and Miami Firearms
 - **Iconic Parks, Stadiums, Museums & Teams (20 new):** **Bayfront Park, FPL Solar Amphitheater, Bayside Marketplace, South Pointe Park, Wynwood Walls, loanDepot park, Hard Rock Stadium, Homestead-Miami Speedway, Sebring International Raceway, Perez Art Museum Miami (PAMM), Adrienne Arsht Center, Government Center, Zoo Miami, Jackson Memorial Hospital, Bahia Honda State Park, Miami Beach Marina, Miami Heat, Miami Dolphins, Miami Marlins**
@@ -76,7 +92,7 @@ The full list is in the [changelog](CHANGELOG.md).
 - **Beaches, Islands & Keys:** Miami Beach, South Beach, Mid-Beach, Hollywood Beach, Fort Lauderdale, Star Island, Venetian Islands, Key Biscayne, Fisher Island, Virginia Key, Indian Creek, Palm Island, Sunset Islands, Watson Island, Key Largo, Islamorada, Marathon, Big Pine Key, Key West, Marco Island, Homestead, Naples, Clewiston, Everglades City, Turkey Point
 - **Venues & Airport:** Kaseya Center, Hard Rock Stadium, E11EVEN, Club Space, Hard Rock Cafe, **Sawgrass Mills**, **Aventura Mall**, Magic City Casino, Miami Seaquarium, The Bass, **MIA** *(overview map + MIA Terminals, Concourses, Dolphin Garage & Flamingo Garage)*
 
-### 2. Real Miami Signs (`v1.9.0`): 2,012 road sign models, 142 building, city sign and train models and 736 textures
+### 2. Real Miami Signs (`v2.0.0`): 2,012 road sign models, 682 building, city sign and train models and 1,146 textures
 ![Real Miami Signs v1.4.0 Preview](docs/preview_v140.png)
 ![Real Miami Signs v1.3.0 Preview](docs/preview_v130.png)
 - **Road signs (2,012 models):** Miami, Fort Lauderdale, Homestead, Naples, Ocala, PortMiami, Kaseya Center, Coconut Grove Playhouse, routes 95, 395, 195, 826, 27, 41 and more (icon-clipping fixed for Miami Airport `[✈]`!)
@@ -95,7 +111,7 @@ The full list is in the [changelog](CHANGELOG.md).
 - **All 18 Stock GTA VI Phone Apps Rebranded:** **Uber** *(RydeMe)* · **Cash App** *(BuckMe)* · **WhatsApp** *(WhatUp)* · **Instagram** *(Snapmatic)* · **ChatGPT** *(WAiNK)* · **The Weather Channel** *(Weather)* · **Miami Herald** *(News)* · **Google Maps** *(Map)* · **Photos** *(Gallery)* · **Pro Camera** *(Camera)* · **Apple Fitness** *(Fitness)* · **Tinder** *(Dating)* · **Coinbase** *(DacityCoin)* · **Zillow** *(Real Estate)* · **AAA Roadside** *(Scooter Bros)* · **iOS Reminders** · **Phone** *(Contacts)* · **Settings**
 - **NEW In-App Branding & Miami Wallpapers:** Replaces **Cash App** tiled background & HUD `$`, **Coinbase** blue splash screen, **AAA Roadside** avatar, and all **8** stock phone wallpapers with **Miami Vice Sunset** & **Brickell Neon Skyline** wallpapers!
 
-### 4. Real Brands VI (`v1.8.3`): 1,123 car, gun and clothing names, 359 textures and 31 cars with new badges
+### 4. Real Brands VI (`v1.9.0`): 1,123 car, gun and clothing names, 744 textures and 36 cars with new badges
 ![Real 3D Car Badges Preview](docs/badges_preview.png)
 ![Miami Sports Jerseys & Real Ammo Boxes Preview](docs/jerseys_ammo_preview.png)
 - **82 Real 3D Car Badges + Chevrolet Tachometer Gauge Cluster (`mods\textures\real-brands\badges\` — 83 `.dgtex`):** Physical emblem overrides across **18 brands** (**Ford, Dodge/Ram, Chevrolet/Corvette, Cadillac, Lamborghini, Porsche, Mitsubishi, Buick, Ferrari, Honda, BMW/M, Toyota, Land Rover, Audi R8, Jaguar, Kawasaki, Ducati, Hummer**) PLUS the **Chevrolet** gauge cluster replacing `DECLASSE`.
@@ -120,7 +136,7 @@ The five Miami stations are still in the pack, but they can crash the game while
 ## One-Click Installation
 1. Close GTA VI.
 2. *(Important)* If you previously installed legacy memory-patching ASIs (`mods\RealPlaces_BySFXenzo.asi` or `mods\RealBrands_BySFXenzo.asi`), remove them or rename them to `.asi.disabled` so they cannot conflict or crash.
-3. Extract `Real-Florida-Overhaul-v2.7.1.zip` anywhere and double-click **`Install.bat`**. It takes about half a minute.
+3. Extract `Real-Florida-Overhaul-v2.8.0.zip` anywhere and double-click **`Install.bat`**. It takes about half a minute.
    - Auto-detects VODKA / VISE, installs all 4 modules, and creates the zero-byte `data\ttdb` junction automatically on VODKA so `vise-textures.asi` activates on first launch.
 4. Launch GTA VI!
 
