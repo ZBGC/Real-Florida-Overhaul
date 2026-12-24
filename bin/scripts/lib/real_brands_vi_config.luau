@@ -1,4 +1,4 @@
--- Real Brands VI v1.9.2 - vehicle makes, real car names and firearm names
+-- Real Brands VI v1.10.0 - vehicle makes, real car names and firearm names
 -- Every name is shown through VISE's own text functions, so no game file and no memory is patched.
 --
 -- Two stores are used (sizes are VISE's own limits, shared by every mod you run):
@@ -385,6 +385,8 @@ Config.categories = {
         { orig = "Worn Vice City Sweatshirt", name = "Worn Miami Sweatshirt", hashes = { 0xE9D389BA } },
         { orig = "Narcos", name = "Heat", hashes = { 0xBB23DE11, 0xE77EE430 } },
         { orig = "Manatees", name = "Dolphins", hashes = { 0x45EF99DB, 0x6E9744F9, 0x9CB35E85 } },
+        { orig = "eCola Soda", name = "Coca-Cola", hashes = { 0x19915FA3, 0x342A3550, 0x464A9E5E, 0x4990FB84 } },
+        { orig = "Sprunk Soda", name = "Sprite", hashes = { 0x01FE50F5, 0x65136655, 0x75801783, 0x776EC55F } },
     },
     -- Souvenir clothes: only the place changes, no brand. Off, because VISE has 1,792 places for names and this pack fills them.
     souvenir_clothes = {

@@ -1,5 +1,5 @@
 --!strict
--- Real Apps VI v1.5.3
+-- Real Apps VI v1.6.0
 -- Rebrands 100% of GTA VI's in-game smartphone — 79 verified app labels via VISE's 1,024-slot
 -- VISE::_SET_TEXT_LABEL store (with automatic overflow to vise.gameui.text_override and
 -- auto 10-language localization via LOCALIZATION::GET_CURRENT_LANGUAGE),
@@ -7,7 +7,7 @@
 -- 4 in-app brand assets & 8 Miami phone wallpapers — 0 picture_bind slots used!).
 -- License: MIT
 
-local VERSION = "1.5.3"
+local VERSION = "1.6.0"
 local TAG = "[RealAppsVI] "
 
 local ok_cfg, Config = pcall(require, "real_apps_vi_config")
