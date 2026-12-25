@@ -6,12 +6,26 @@
 
 - **Zero `.rpf` or `.ttpf` game files modified** — uninstalling restores 100% stock GTA VI immediately.
 - **Uses VISE's own functions** instead of the memory-scanning name replacers that could crash the game.
-- **1,727 real names**, 2,707 textures, 2,012 road sign models, 703 buildings and signs and 36 cars with real badges.
+- **1,727 real names**, 2,734 textures, 2,012 road sign models, 706 buildings and signs and 36 cars with real badges.
 - **Modular by design** — toggle or delete any individual module, category, or signage subfolder anytime.
+
+## New in v2.9.6
+
+![New in v2.9.6](docs/whats_new.jpg)
+
+- **Real Miami Signs v2.1.1, Real Brands VI v1.11.1, Real South Florida v1.10.5, Real iPhone v1.1.1, Real Apps VI v1.6.2.**
+- **Tesla Supercharger stations:** public EV charging kiosks around Miami now carry the red Supercharger arch, official Tesla T and wordmark, 250kW side decals, handle badge, and dark-mode Supercharger screen.
+- **Miami Seaquarium monument signs:** both coastal rock entrance signs now read Miami Seaquarium in 3D lettering alongside the wave and fish sculpture.
+- **Nike store polish:** replaced the giant glowing entrance arrow with a 3D glowing Nike Swoosh, converted the rotunda sky ceiling to a Nike Swoosh starburst, removed leftover Eris marks from the curved LED ribbon, overlay (`Just Do It.`), shoe customization stand relief, and floating sneaker ads.
+- **Cleaner Nike sneakers and jerseys:** completely flattened residual Eris relief ridges across all 7 shoe models and shelf display shoes, flattened leftover embossed text on hanging Dolphins football jerseys, and added 12 missing Nike and Miami sports shop prompts (`Miami Heat Jersey`, `Miami Dolphins Jersey`, `Miami Marlins Jersey`, `Nike Heat Merch`, and matching gear).
+- **8 more cars with 3D badges + 95 bone-table fixes:** Corvette C8 crossed flags and rear `CORVETTE`, Lincoln Navigator compass star and `LINCOLN`, Dodge Stratus shield and `DODGE`, Nissan Skyline GT-R badges and `NISSAN`, Ford Bronco starter truck `FORD` grille and steering wheel oval, Ford Ranchero `FORD` tailgate, Toyota RAV4 front emblem lifted cleanly behind its grille cover, and Honda Civic Type R rear `HONDA` and `CIVIC` lettering. Rebuilt missing cluster bone tables across 95 car files to prevent detached badges.
+- **Vehicles, delivery and soda rebrands:** DoorDash delivery scooter boxes and bags, Sprite trucks/ads/slogans (`OBEY YOUR THIRST`), Miami Heat #34 billboard truck, Ford F-250 Super Duty tailgate/fender relief badges, Honda XL250 dirt-bike tank emblem, and Key Largo Police cruiser lettering.
+- **More Miami signs:** Holiday Inn entrance sign unified with the rooftop sign, FedEx wall logo replacing GoPostal, and Kaseya Center flags around the arena plaza.
+
+**Lite version:** `Real-Florida-Overhaul-Lite-v2.9.6.zip` is the same pack under 500 MB. `docs/LITE.md` lists what goes in first. The signs from far away are in the full pack, and only the arena is in Lite.
 
 ## New in v2.9.5
 
-![New in v2.9.5](docs/whats_new.jpg)
 
 - **Real Miami Signs v2.1.0, Real Brands VI v1.11.0, Real iPhone v1.1.0, Real Apps VI v1.6.1, Real South Florida v1.10.4.**
 - **Real signs from far away.** The game shows a simple copy of every block at a distance, and those copies still had the old names on them. About 1,060 signs in 255 blocks are rebuilt, so Kaseya Center, Bayside Market, Holiday Inn, Starbucks, Burger King, Citibank, Truist, AT&T, Diesel, Adidas and Sawgrass Mills read the same from across the street as from the sidewalk. These files are large, so they are in the release zips and not in the repository folder.
@@ -30,7 +44,7 @@
 - **Prepare-Pictures.bat:** if signs and icons show the old pictures after a fresh start of the PC, run this file before the game. It loads the pictures into memory, so they are ready in time.
 - **Not possible yet:** the round frame around the selected app on the phone stays until VISE can replace that part of the menu.
 
-**Lite version:** `Real-Florida-Overhaul-Lite-v2.9.5.zip` is the same pack under 500 MB. `docs/LITE.md` lists what goes in first. The signs from far away are in the full pack, and only the arena is in Lite.
+**Lite version:** `Real-Florida-Overhaul-Lite-v2.9.6.zip` is the same pack under 500 MB. `docs/LITE.md` lists what goes in first. The signs from far away are in the full pack, and only the arena is in Lite.
 
 ## New in v2.9.0
 
@@ -166,7 +180,7 @@ The full list is in the [changelog](CHANGELOG.md).
 
 ## What's Inside This All-in-One Pack
 
-### 1. Real South Florida (`v1.10.4`): 562 names in 10+ languages and real map pins
+### 1. Real South Florida (`v1.10.5`): 562 names in 10+ languages and real map pins
 ![Real map pins](docs/preview_v160_pins.png)
 - **Real logos on the game's own blue pin** for E11EVEN, Club Space, Kaseya Center and Hard Rock Stadium, plus icons for MIA, Jackson Memorial Hospital, the raceways, Naples Police and Miami Firearms
 - **Iconic Parks, Stadiums, Museums & Teams (20 new):** **Bayfront Park, FPL Solar Amphitheater, Bayside Marketplace, South Pointe Park, Wynwood Walls, loanDepot park, Hard Rock Stadium, Homestead-Miami Speedway, Sebring International Raceway, Perez Art Museum Miami (PAMM), Adrienne Arsht Center, Government Center, Zoo Miami, Jackson Memorial Hospital, Bahia Honda State Park, Miami Beach Marina, Miami Heat, Miami Dolphins, Miami Marlins**
@@ -177,7 +191,7 @@ The full list is in the [changelog](CHANGELOG.md).
 - **Beaches, Islands & Keys:** Miami Beach, South Beach, Mid-Beach, Hollywood Beach, Fort Lauderdale, Star Island, Venetian Islands, Key Biscayne, Fisher Island, Virginia Key, Indian Creek, Palm Island, Sunset Islands, Watson Island, Key Largo, Islamorada, Marathon, Big Pine Key, Key West, Marco Island, Homestead, Naples, Clewiston, Everglades City, Turkey Point
 - **Venues & Airport:** Kaseya Center, Hard Rock Stadium, E11EVEN, Club Space, Hard Rock Cafe, **Sawgrass Mills**, **Aventura Mall**, Magic City Casino, Miami Seaquarium, The Bass, **MIA** *(overview map + MIA Terminals, Concourses, Dolphin Garage & Flamingo Garage)*
 
-### 2. Real Miami Signs (`v2.1.0`): 2,012 road sign models, 703 building, city sign and train models and 1,374 textures
+### 2. Real Miami Signs (`v2.1.1`): 2,012 road sign models, 706 building, city sign and train models and 1,384 textures
 ![Real Miami Signs v1.4.0 Preview](docs/preview_v140.png)
 ![Real Miami Signs v1.3.0 Preview](docs/preview_v130.png)
 - **Road signs (2,012 models):** Miami, Fort Lauderdale, Homestead, Naples, Ocala, PortMiami, Kaseya Center, Coconut Grove Playhouse, routes 95, 395, 195, 826, 27, 41 and more (icon-clipping fixed for Miami Airport `[✈]`!)
@@ -191,12 +205,12 @@ The full list is in the [changelog](CHANGELOG.md).
 - **`landmarks\` (27):** **Kaseya Center**, **Hard Rock Stadium**, **PortMiami**, **Miami Beach Marina**, **Bayside Marketplace** flags, **Sawgrass Mills**, **Everglades Welcome Center**, **Homestead-Miami Speedway**, **Sebring Raceway**, **FPL**, **Miami Parking Authority**
 - **`nightlife\` (2):** **E11EVEN Miami** aerial plane banner & **E11EVEN Valet Parking**
 
-### 3. Real Apps VI (`v1.6.1`) — **Auto 10-Language Localization** + — **100% Smartphone Home Screen, In-App Branding & Miami Wallpapers** *(All 79 Labels + 51 Native `.dgtex`)*
+### 3. Real Apps VI (`v1.6.2`) — **Auto 10-Language Localization** + — **100% Smartphone Home Screen, In-App Branding & Miami Wallpapers** *(All 79 Labels + 51 Native `.dgtex`)*
 ![Real Apps VI Icons Preview](docs/icons_preview.png)
 - **All 18 Stock GTA VI Phone Apps Rebranded:** **Uber** *(RydeMe)* · **Cash App** *(BuckMe)* · **WhatsApp** *(WhatUp)* · **Instagram** *(Snapmatic)* · **ChatGPT** *(WAiNK)* · **The Weather Channel** *(Weather)* · **Miami Herald** *(News)* · **Google Maps** *(Map)* · **Photos** *(Gallery)* · **Pro Camera** *(Camera)* · **Apple Fitness** *(Fitness)* · **Tinder** *(Dating)* · **Coinbase** *(DacityCoin)* · **Zillow** *(Real Estate)* · **AAA Roadside** *(Scooter Bros)* · **iOS Reminders** · **Phone** *(Contacts)* · **Settings**
 - **NEW In-App Branding & Miami Wallpapers:** Replaces **Cash App** tiled background & HUD `$`, **Coinbase** blue splash screen, **AAA Roadside** avatar, and all **8** stock phone wallpapers with **Miami Vice Sunset** & **Brickell Neon Skyline** wallpapers!
 
-### 4. Real Brands VI (`v1.11.0`): 1,123 car, gun and clothing names, 1,107 textures and 36 cars with new badges
+### 4. Real Brands VI (`v1.11.1`): 1,123 car, gun and clothing names, 1,124 textures and 36 cars with new badges
 ![Real 3D Car Badges Preview](docs/badges_preview.png)
 ![Miami Sports Jerseys & Real Ammo Boxes Preview](docs/jerseys_ammo_preview.png)
 - **82 Real 3D Car Badges + Chevrolet Tachometer Gauge Cluster (`mods\textures\real-brands\badges\` — 83 `.dgtex`):** Physical emblem overrides across **18 brands** (**Ford, Dodge/Ram, Chevrolet/Corvette, Cadillac, Lamborghini, Porsche, Mitsubishi, Buick, Ferrari, Honda, BMW/M, Toyota, Land Rover, Audi R8, Jaguar, Kawasaki, Ducati, Hummer**) PLUS the **Chevrolet** gauge cluster replacing `DECLASSE`.

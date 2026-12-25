@@ -1,4 +1,4 @@
--- Real Brands VI v1.11.0 - vehicle makes, real car names and firearm names
+-- Real Brands VI v1.11.1 - vehicle makes, real car names and firearm names
 -- Every name is shown through VISE's own text functions, so no game file and no memory is patched.
 --
 -- Two stores are used (sizes are VISE's own limits, shared by every mod you run):
@@ -58,6 +58,18 @@ Config.categories = {
         { orig = "Eris Fitness Gear", name = "Nike Fitness Gear", hashes = { 0xD7221AA8 } },
         { orig = "Eris High Tops", name = "Nike High Tops", hashes = { 0x0C90957E } },
         { orig = "Eris Manatees Merch", name = "Nike Dolphins Merch", hashes = { 0x0D4FD8EE } },
+        { orig = "Eris Narcos Merch", name = "Nike Heat Merch", hashes = { 0xFEEB44F0 } },
+        { orig = "Vice City Narcos Jersey", name = "Miami Heat Jersey", hashes = { 0xDBE00C92 } },
+        { orig = "Vice City Narcos Shorts", name = "Miami Heat Shorts", hashes = { 0x66045FF5 } },
+        { orig = "Vice City Narcos T-Shirt", name = "Miami Heat T-Shirt", hashes = { 0x778FD914 } },
+        { orig = "Vice City Manatees Jersey", name = "Miami Dolphins Jersey", hashes = { 0x49484992 } },
+        { orig = "Vice City Manatees Shorts", name = "Miami Dolphins Shorts", hashes = { 0x93DB3BA6 } },
+        { orig = "Vice City Manatees T-Shirt", name = "Miami Dolphins T-Shirt", hashes = { 0x533E6C31 } },
+        { orig = "Vice City Manatees Jacket", name = "Miami Dolphins Jacket", hashes = { 0x0A6A22BF } },
+        { orig = "Vice City Flamingos Jersey", name = "Miami Marlins Jersey", hashes = { 0x9EE1F624 } },
+        { orig = "Vice City Flamingos Shorts", name = "Miami Marlins Shorts", hashes = { 0xAF34F259 } },
+        { orig = "Vice City Flamingos T-Shirt", name = "Miami Marlins T-Shirt", hashes = { 0xE6C89347 } },
+        { orig = "Vice City Flamingos Jacket", name = "Miami Marlins Jacket", hashes = { 0x2B0B6401 } },
         { orig = "Eris Origins Classic Sneakers", name = "Nike Origins Classic Sneakers", hashes = { 0xF38BED91 } },
         { orig = "Eris Origins Slides", name = "Nike Origins Slides", hashes = { 0x8DAED76C } },
         { orig = "Eris Rise Low", name = "Nike Dunk Low", hashes = { 0x3C25A271 } },

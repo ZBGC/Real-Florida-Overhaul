@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.9.6] - 2026-12-25
+- **Real Miami Signs v2.1.1, Real Brands VI v1.11.1, Real South Florida v1.10.5, Real iPhone v1.1.1, Real Apps VI v1.6.2.**
+- **Tesla Supercharger stations:** public EV charging kiosks around Miami now carry the red Supercharger arch, official Tesla T and wordmark, 250kW side decals, handle badge, and dark-mode Supercharger screen.
+- **Miami Seaquarium monument signs:** both coastal rock entrance signs now read Miami Seaquarium in 3D lettering alongside the wave and fish sculpture.
+- **Nike store polish:** replaced the giant glowing entrance arrow with a 3D glowing Nike Swoosh, converted the rotunda sky ceiling to a Nike Swoosh starburst, removed leftover Eris marks from the curved LED ribbon, overlay (`Just Do It.`), shoe customization stand relief, and floating sneaker ads.
+- **Cleaner Nike sneakers and jerseys:** completely flattened residual Eris relief ridges across all 7 shoe models and shelf display shoes, flattened leftover embossed text on hanging Dolphins football jerseys, and added 12 missing Nike and Miami sports shop prompts (`Miami Heat Jersey`, `Miami Dolphins Jersey`, `Miami Marlins Jersey`, `Nike Heat Merch`, and matching gear).
+- **8 more cars with 3D badges + 95 bone-table fixes:** Corvette C8 crossed flags and rear `CORVETTE`, Lincoln Navigator compass star and `LINCOLN`, Dodge Stratus shield and `DODGE`, Nissan Skyline GT-R badges and `NISSAN`, Ford Bronco starter truck `FORD` grille and steering wheel oval, Ford Ranchero `FORD` tailgate, Toyota RAV4 front emblem lifted cleanly behind its grille cover, and Honda Civic Type R rear `HONDA` and `CIVIC` lettering. Rebuilt missing cluster bone tables across 95 car files to prevent detached badges.
+- **Vehicles, delivery and soda rebrands:** DoorDash delivery scooter boxes and bags, Sprite trucks/ads/slogans (`OBEY YOUR THIRST`), Miami Heat #34 billboard truck, Ford F-250 Super Duty tailgate/fender relief badges, Honda XL250 dirt-bike tank emblem, and Key Largo Police cruiser lettering.
+- **More Miami signs:** Holiday Inn entrance sign unified with the rooftop sign, FedEx wall logo replacing GoPostal, and Kaseya Center flags around the arena plaza.
+
+**Lite version:** `Real-Florida-Overhaul-Lite-v2.9.6.zip` is the same pack under 500 MB. `docs/LITE.md` lists what goes in first. The signs from far away are in the full pack, and only the arena is in Lite.
+
 ## [2.9.5] - 2026-12-24
 - **Real Miami Signs v2.1.0, Real Brands VI v1.11.0, Real iPhone v1.1.0, Real Apps VI v1.6.1, Real South Florida v1.10.4.**
 - **Real signs from far away.** The game shows a simple copy of every block at a distance, and those copies still had the old names on them. About 1,060 signs in 255 blocks are rebuilt, so Kaseya Center, Bayside Market, Holiday Inn, Starbucks, Burger King, Citibank, Truist, AT&T, Diesel, Adidas and Sawgrass Mills read the same from across the street as from the sidewalk. These files are large, so they are in the release zips and not in the repository folder.
