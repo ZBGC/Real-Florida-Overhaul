@@ -9,9 +9,19 @@
 - **1,727 real names**, 2,734 textures, 2,012 road sign models, 706 buildings and signs and 36 cars with real badges.
 - **Modular by design** — toggle or delete any individual module, category, or signage subfolder anytime.
 
-## New in v2.9.6
+## New in v2.9.7
 
-![New in v2.9.6](docs/whats_new.jpg)
+![New in v2.9.7](docs/whats_new.jpg)
+
+- **Real Miami Signs v2.1.2, Real Brands VI v1.11.2, Real South Florida v1.10.6, Real iPhone v1.1.2, Real Apps VI v1.6.3.**
+- **Real Miami gyms (3D signs, interiors & names):** swapped exterior and lobby 3D signage to the official **Equinox** logo, rebranded 10 interior gym posters, flyers, and wall murals to **Equinox**, **Crunch Fitness**, **Planet Fitness**, **LA Fitness**, and **YouFit**, and added real gym place, membership, and athletic apparel names across South Florida.
+- **9 major Miami 3D landmark signs + 6 rebuilt far skyline LODs:** MIA Airport **Marriott** hotel & **DHL** air cargo depot, Downtown Miami **Wells Fargo** tower (up to 18 m), Brickell **Hyatt** hotel (up to 23 m), Miami Beach **Marriott**, plus distant skyline **Holiday Inn** and glowing green **Cash App** `$` SLOD fixes.
+- **17 more vehicle & freight badges:** **UPS**, **RAM**, flattened **Dodge Charger** normal, **Jeep** Gladiator tailgate, **Cadillac**, **Toyota**, **Lincoln**, **Pontiac**, **Chevrolet**, **GMC 3500 HD**, **GMC BearCat**, **Suzuki**, **Lamborghini**, **Ducati Scrambler**, and **Shell / Exxon / Mobil / Chevron** fuel tanker placards.
+- **Exxon Car Wash relief fix & cleaner budgets:** flattened leftover `XERO HAND CAR WASH` specular/relief ghosting, removed 3 duplicate `.dgtex` texture hash conflicts, and freed 37+ native `VISE::_SET_TEXT_LABEL` slots.
+
+**Lite version:** `Real-Florida-Overhaul-Lite-v2.9.7.zip` is the same pack under 500 MB. `docs/LITE.md` lists what goes in first. The signs from far away are in the full pack, and only the arena is in Lite.
+
+## New in v2.9.6
 
 - **Real Miami Signs v2.1.1, Real Brands VI v1.11.1, Real South Florida v1.10.5, Real iPhone v1.1.1, Real Apps VI v1.6.2.**
 - **Tesla Supercharger stations:** public EV charging kiosks around Miami now carry the red Supercharger arch, official Tesla T and wordmark, 250kW side decals, handle badge, and dark-mode Supercharger screen.

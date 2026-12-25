@@ -1,7 +1,7 @@
 {
  "id": "Real Florida Overhaul",
  "title": "Real Florida Overhaul",
- "version": "2.9.6",
+ "version": "2.9.7",
  "whole": true,
  "done": "Done. Start the game to see everything.",
  "parts": [
@@ -32,7 +32,7 @@
     "mods/stream/addon"
    ],
    "count": 205,
-   "bytes": 47161851
+   "bytes": 47163071
   },
   {
    "id": "roads",
@@ -63,6 +63,7 @@
     "mods/stream/real-miami-stations",
     "mods/textures/real-miami/storefronts",
     "mods/textures/real-miami/chains",
+    "mods/textures/real-miami/gyms",
     "mods/textures/real-miami/nike-store",
     "mods/textures/real-miami/banks",
     "mods/textures/real-miami/gas-stations-and-banks",
@@ -74,8 +75,8 @@
     "mods/textures/real-miami/arena"
    ],
    "files": [],
-   "count": 1500,
-   "bytes": 1572434944
+   "count": 1525,
+   "bytes": 1579243440
   },
   {
    "id": "far",
@@ -88,7 +89,7 @@
    ],
    "files": [],
    "count": 255,
-   "bytes": 1289924960
+   "bytes": 1290318176
   },
   {
    "id": "billboards",
@@ -143,8 +144,8 @@
     "mods/textures/real-miami/plates"
    ],
    "files": [],
-   "count": 222,
-   "bytes": 73522176
+   "count": 223,
+   "bytes": 74964480
   },
   {
    "id": "cars",
@@ -159,8 +160,8 @@
     "mods/textures/real-brands/vehicles"
    ],
    "files": [],
-   "count": 452,
-   "bytes": 838869536
+   "count": 467,
+   "bytes": 843190304
   },
   {
    "id": "clothes",
@@ -196,7 +197,7 @@
     "scripts/real_brands_vi.luau"
    ],
    "count": 2,
-   "bytes": 122369
+   "bytes": 122942
   },
   {
    "id": "iphone",

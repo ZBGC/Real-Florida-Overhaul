@@ -399,6 +399,12 @@ Config.categories = {
         { orig = "Manatees", name = "Dolphins", hashes = { 0x45EF99DB, 0x6E9744F9, 0x9CB35E85 } },
         { orig = "eCola Soda", name = "Coca-Cola", hashes = { 0x19915FA3, 0x342A3550, 0x464A9E5E, 0x4990FB84 } },
         { orig = "Sprunk Soda", name = "Sprite", hashes = { 0x01FE50F5, 0x65136655, 0x75801783, 0x776EC55F } },
+        { orig = "Ajax Gym T-Shirt", name = "Equinox T-Shirt", hashes = { 0x31833B07 } },
+        { orig = "Ajax Gym Tank", name = "Equinox Tank", hashes = { 0x4394CE86 } },
+        { orig = "Ajax Gym Twist Crop Top", name = "Equinox Twist Crop Top", hashes = { 0xD461E063 } },
+        { orig = "Dynamix Fitness Tank", name = "Crunch Fitness Tank", hashes = { 0x857A5250 } },
+        { orig = "Venus Fitness T-Shirt", name = "Planet Fitness T-Shirt", hashes = { 0x1E7D14FB } },
+        { orig = "Venus Fitness Tank", name = "Planet Fitness Tank", hashes = { 0x318A2A71 } },
     },
     -- Souvenir clothes: only the place changes, no brand. Off, because VISE has 1,792 places for names and this pack fills them.
     souvenir_clothes = {

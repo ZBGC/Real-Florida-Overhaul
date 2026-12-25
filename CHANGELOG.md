@@ -1,5 +1,20 @@
 # Changelog
 
+## [2.9.7] - 2026-12-25
+- **Real Miami Signs v2.1.2, Real Brands VI v1.11.2, Real South Florida v1.10.6, Real iPhone v1.1.2, Real Apps VI v1.6.3.**
+- **Real Miami gyms (3D signs, interiors & names):**
+  - Swapped exterior Brickell flagship 3D storefront (`dn_32c_structure_01_zenith.zdr`), interior backlit lobby wall (`dn32c_gym_1_gfa_branding.zdr`), and luxury hotel gym lobby (`nb15b_hot1b_gym_lobby_branding.zdr`) to the official **Equinox** logo.
+  - Rebranded 10 interior gym posters, class flyers, plaques, and wall murals with official **Equinox**, **Crunch Fitness**, **Planet Fitness**, **LA Fitness**, and **YouFit** branding while keeping locker-room rules and background photography intact.
+  - Added real gym place, membership, cafe, and athletic apparel names across South Florida (**Equinox**, **Crunch Fitness**, **Planet Fitness**, **YouFit**).
+- **9 major Miami 3D building & airport landmark signs + 6 rebuilt far skyline LODs:**
+  - **Miami International Airport:** replaced the terminal hotel `Chariot` sign with **Marriott** and the air cargo `DTH` depot sign with **DHL**.
+  - **Downtown Miami & Brickell:** replaced the 3 giant `ARCADIA` / `ARCADIA TOWERS` skyscraper signs (up to 18 m wide) with **Wells Fargo**, the 3 giant Brickell `AKIO HOTEL` signs (up to 23 m wide) with **Hyatt**, and the North Beach `Grand View` oceanfront hotel sign with **Marriott**.
+  - **Distant skyline & airport LODs:** rebuilt 6 far SLOD bundles (`dn_10_slod_children`, `dn_21_slod_b_children`, `ap_09_slod_children`, `ap_15_slod1_children`, `dn_14_slod1_children`, `nb_24_slod1_children`) so **Holiday Inn**, glowing green **Cash App** `$`, **Marriott**, **DHL**, and **Wells Fargo** stay crisp across the skyline.
+- **17 more vehicle & freight badges:** replaced leftover vehicle emblems and decals with **UPS** (`Go Loco`), **RAM** circle emblem, flattened **Dodge Charger** normal map, **Jeep** Gladiator tailgate, **Cadillac** crest, **Toyota**, **Lincoln** (×2), **Pontiac** (×2), **By Chevrolet** interior plaque, **GMC 3500 HD**, **GMC BearCat** SWAT truck, **Suzuki**, **Lamborghini** (`Zorrusso`), **Ducati Scrambler** tank emblem, and **Shell / Exxon / Mobil / Chevron** fuel tanker safety placards.
+- **Exxon Car Wash relief fix & cleaner budgets:** flattened leftover `XERO HAND CAR WASH` specular/relief ghosting maps, removed 3 duplicate `.dgtex` texture hash conflicts, and freed 37+ native `VISE::_SET_TEXT_LABEL` slots for smoother compatibility with other mods and menus.
+
+**Lite version:** `Real-Florida-Overhaul-Lite-v2.9.7.zip` is the same pack under 500 MB. `docs/LITE.md` lists what goes in first. The signs from far away are in the full pack, and only the arena is in Lite.
+
 ## [2.9.6] - 2026-12-25
 - **Real Miami Signs v2.1.1, Real Brands VI v1.11.1, Real South Florida v1.10.5, Real iPhone v1.1.1, Real Apps VI v1.6.2.**
 - **Tesla Supercharger stations:** public EV charging kiosks around Miami now carry the red Supercharger arch, official Tesla T and wordmark, 250kW side decals, handle badge, and dark-mode Supercharger screen.

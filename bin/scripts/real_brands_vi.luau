@@ -20,7 +20,7 @@ local initialized = false
 
 -- Clothes: the first names (shops, brands and the sports gear) use the two stores above. The rest use the game item
 -- text store, which has room of its own, so the shared stores are never filled up by shirts and shoes.
-local CLOTHES_IN_STORES = 120
+local CLOTHES_IN_STORES = 65
 -- Since VISE 0.9.9 each item text also takes a place in the shared gameui store (512 for all mods) when one is free.
 -- They go in a little later than everything else, so the map names of other mods find their places first.
 local ITEM_TEXT_WAIT_S = 5.0
