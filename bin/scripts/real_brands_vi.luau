@@ -1,17 +1,31 @@
 --!strict
--- Real Brands VI v1.12.0
+-- Real Brands VI v1.12.1
 -- Real vehicle makes and models, full vehicle names on the map, and real firearm names, shown through
 -- VISE's text functions, plus native .dgtex car badges, a Chevrolet gauge cluster, ammo boxes, Miami
 -- sports jerseys and real streetwear and luxury clothing textures.
 -- License: MIT
 
-local VERSION = "1.12.0"
+local VERSION = "1.12.1"
 local TAG = "[RealBrandsVI] "
 
 local ok_cfg, Config = pcall(require, "real_brands_vi_config")
 if not ok_cfg or type(Config) ~= "table" then
     vise.log(TAG .. "ERROR: could not load scripts/lib/real_brands_vi_config.luau: " .. tostring(Config))
     return
+end
+
+local ok_user, UserCfg = pcall(require, "user_real_brands_vi")
+if ok_user and type(UserCfg) == "table" then
+    for k, v in pairs(UserCfg) do
+        if k == "enabled" and type(v) == "table" and type((Config :: any).enabled) == "table" then
+            for ek, ev in pairs(v) do
+                (Config :: any).enabled[ek] = ev
+            end
+        elseif k ~= "categories" then
+            (Config :: any)[k] = v
+        end
+    end
+    vise.log(TAG .. "Loaded user overrides from scripts/lib/user_real_brands_vi.luau")
 end
 
 local native_hashes: { number } = {}

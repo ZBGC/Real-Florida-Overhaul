@@ -1,5 +1,22 @@
 # Changelog
 
+## [3.0.1] - 2026-12-26
+- **Real Miami Signs v2.2.1, Real Brands VI v1.12.1, Real South Florida v1.11.1, Real iPhone v1.2.1, Real Apps VI v1.7.1.**
+- **Installer Component Toggles & Persistent Preferences (Fixes #6):**
+  - Added a collapsible **Customize parts** panel right inside `Install.bat` so you can uncheck individual parts (e.g. **Car badges**, **Trucks and license plates**, **Real signs from far away**, **iPhone 18 Pro**, etc.) plus a dedicated **Skip vehicle make/model names (keep gun & clothing names)** option for players running another vehicle overhaul pack.
+  - Choices are saved to `real-florida-prefs.json` and `scripts/lib/user_real_brands_vi.luau` so every future **Update** automatically remembers your toggles and never overwrites custom `user_real_*.luau` overrides.
+  - Synced all Luau script header comments and `VERSION` strings across `Real Brands VI`, `Real South Florida`, and `Real Apps VI`, and updated the installer's VISE v1.0.0 texture-pool check to 2,048 MB.
+- **6 Iconic Semi-Trailer & Miami Sightseeing Bus Liveries:**
+  - Replaced `RAPTORADE` semi-trailers with **Gatorade**, `eCola` with **Coca-Cola**, `24/7` with **7-Eleven**, `Sitzpinkler` with **White Claw Hard Seltzer**, and `Bulldog Bus Tours` with **Big Bus Tours Miami** (both sides).
+- **4 New Miami Beach 3D Landmark Signs:**
+  - Added 3D exterior signage for **Loews Miami Beach** (`sb_12_12_hotel_03b_branding01`), **1 Hotel South Beach** (`sb_01_build2_branding`), **Pubbelly Sushi** (`nb_lel02_mal1b_mall_branding04`), and **The Carillon Miami Beach** (`nb_14_building07_branding`).
+- **Visual Bugfixes (Live Testing):**
+  - **Edge-to-Edge iPhone 18 Pro Screen:** narrowed the titanium bezel to 2.0 mm, matched the curved corners, and stretched the full display height behind the Dynamic Island pill (`prop_am_smartphone_01a.zft`), while removing unused `.zmt` stream files that triggered startup warnings.
+  - **Cash App Downtown Tower Daytime Fix:** copied emerald green & white vertex colors into daytime `COLOR0` (stream `24`) alongside nighttime emissive `COLOR1` (stream `25`) on `dn_21_building_05_branding_03` and `02_cln` — fixing the solid purple square in daylight.
+  - **RAM 1500/3500 & Dodge Charger 3D Badges:** removed the overlapping 3D `BISON` grille backing geometry (`fd20991a`) on `bison1800` & `bison3800` (`_hi`/`_mid`) so `RAM` renders cleanly, and lifted the Dodge Charger (`buffalo`) trunk & front Ramhead crests `+5 mm` clear of the backing plate.
+
+**Lite version:** `Real-Florida-Overhaul-Lite-v3.0.1.zip` is the same pack under 500 MB. `docs/LITE.md` lists what goes in first.
+
 ## [3.0.0] - 2026-12-26
 - **Real Miami Signs v2.2.0, Real Brands VI v1.12.0, Real South Florida v1.11.0, Real iPhone v1.2.0, Real Apps VI v1.7.0.**
 - **Built for VISE v1.0.0 (4,096 text slots, 2 GiB texture pool, native iPhone UI):**

@@ -9,9 +9,19 @@
 - **1,727 real names**, 2,734 textures, 2,012 road sign models, 706 buildings and signs and 36 cars with real badges.
 - **Modular by design** — toggle or delete any individual module, category, or signage subfolder anytime.
 
-## New in v3.0.0
+## New in v3.0.1
 
-![New in v3.0.0](docs/whats_new.jpg)
+![New in v3.0.1](docs/whats_new.jpg)
+
+- **Real Miami Signs v2.2.1, Real Brands VI v1.12.1, Real South Florida v1.11.1, Real iPhone v1.2.1, Real Apps VI v1.7.1.**
+- **Installer Component Toggles & Saved Preferences:** expand **Customize parts** in `Install.bat` to uncheck any component (like **Car badges** or **Trucks**) or toggle **Skip vehicle make/model names** for compatibility with other car packs — remembered automatically across future updates via `real-florida-prefs.json` and `scripts/lib/user_real_*.luau`.
+- **6 Semi-Trailer & Miami Bus Liveries:** **Gatorade** (`Raptorade`), **Coca-Cola** (`eCola`), **7-Eleven** (`24/7`), **White Claw Hard Seltzer** (`Sitzpinkler`), and **Big Bus Tours Miami** (`Bulldog Bus Tours`).
+- **4 Miami Beach 3D Landmarks:** **Loews Miami Beach**, **1 Hotel South Beach**, **Pubbelly Sushi**, and **The Carillon Miami Beach**.
+- **Live-Testing Fixes:** edge-to-edge 2.0 mm bezel **iPhone 18 Pro** screen stretched cleanly behind the Dynamic Island, **Cash App** downtown tower daytime green/white fix, **RAM 1500/3500** overlapping grille removal, **Dodge Charger** trunk Ramhead crest lift, and synced script version headers across all 3 Luau scripts.
+
+**Lite version:** `Real-Florida-Overhaul-Lite-v3.0.1.zip` is the same pack under 500 MB. `docs/LITE.md` lists what goes in first.
+
+## New in v3.0.0
 
 - **Real Miami Signs v2.2.0, Real Brands VI v1.12.0, Real South Florida v1.11.0, Real iPhone v1.2.0, Real Apps VI v1.7.0.**
 - **Built for VISE v1.0.0:** installer automatically sets `text_label_max_overrides = 4096` and `text_label_store_kib = 2048`, unlocking all 400+ store clothing labels, 2 GiB parallel `.dgtex` pool loading, and `vise.mod.json` manifests for standalone packs.

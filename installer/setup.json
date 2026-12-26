@@ -1,7 +1,7 @@
 {
  "id": "Real Florida Overhaul",
  "title": "Real Florida Overhaul",
- "version": "3.0.0",
+ "version": "3.0.1",
  "whole": true,
  "done": "Done. Start the game to see everything.",
  "parts": [
@@ -32,7 +32,7 @@
     "mods/stream/addon"
    ],
    "count": 205,
-   "bytes": 47163071
+   "bytes": 47163608
   },
   {
    "id": "roads",
@@ -75,8 +75,8 @@
     "mods/textures/real-miami/arena"
    ],
    "files": [],
-   "count": 1546,
-   "bytes": 1588019520
+   "count": 1550,
+   "bytes": 1589038000
   },
   {
    "id": "far",
@@ -144,8 +144,8 @@
     "mods/textures/real-miami/plates"
    ],
    "files": [],
-   "count": 223,
-   "bytes": 74964480
+   "count": 229,
+   "bytes": 85158400
   },
   {
    "id": "cars",
@@ -161,7 +161,7 @@
    ],
    "files": [],
    "count": 467,
-   "bytes": 843190304
+   "bytes": 843386912
   },
   {
    "id": "clothes",
@@ -197,7 +197,7 @@
     "scripts/real_brands_vi.luau"
    ],
    "count": 2,
-   "bytes": 122943
+   "bytes": 123472
   },
   {
    "id": "iphone",
@@ -211,8 +211,8 @@
     "mods/stream/real-iphone"
    ],
    "files": [],
-   "count": 17,
-   "bytes": 3391821
+   "count": 15,
+   "bytes": 3359824
   },
   {
    "id": "phone",
@@ -230,7 +230,7 @@
     "scripts/real_apps_vi.luau"
    ],
    "count": 108,
-   "bytes": 11607800
+   "bytes": 11608325
   }
  ],
  "roots": [

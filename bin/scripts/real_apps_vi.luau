@@ -1,5 +1,5 @@
 --!strict
--- Real Apps VI v1.6.2
+-- Real Apps VI v1.7.1
 -- Rebrands 100% of GTA VI's in-game smartphone — 79 verified app labels via VISE's 1,024-slot
 -- VISE::_SET_TEXT_LABEL store (with automatic overflow to vise.gameui.text_override and
 -- auto 10-language localization via LOCALIZATION::GET_CURRENT_LANGUAGE),
@@ -7,13 +7,27 @@
 -- 4 in-app brand assets & 8 Miami phone wallpapers — 0 picture_bind slots used!).
 -- License: MIT
 
-local VERSION = "1.7.0"
+local VERSION = "1.7.1"
 local TAG = "[RealAppsVI] "
 
 local ok_cfg, Config = pcall(require, "real_apps_vi_config")
 if not ok_cfg or type(Config) ~= "table" then
     vise.log(TAG .. "ERROR: could not load scripts/lib/real_apps_vi_config.luau: " .. tostring(Config))
     return
+end
+
+local ok_user, UserCfg = pcall(require, "user_real_apps_vi")
+if ok_user and type(UserCfg) == "table" then
+    for k, v in pairs(UserCfg) do
+        if k == "enabled" and type(v) == "table" and type((Config :: any).enabled) == "table" then
+            for ek, ev in pairs(v) do
+                (Config :: any).enabled[ek] = ev
+            end
+        elseif k ~= "categories" then
+            (Config :: any)[k] = v
+        end
+    end
+    vise.log(TAG .. "Loaded user overrides from scripts/lib/user_real_apps_vi.luau")
 end
 
 local ok_i18n, I18n = pcall(require, "real_apps_vi_i18n")

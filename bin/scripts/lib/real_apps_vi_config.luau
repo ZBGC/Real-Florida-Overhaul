@@ -1,4 +1,4 @@
--- Real Apps VI v1.5.0 - Complete Phone Home Screen Rebrand Configuration
+-- Real Apps VI v1.7.1 - Complete Phone Home Screen Rebrand Configuration
 -- Toggle any app on/off below. Save while running to hot-reload.
 -- All 48 visual overrides (36 icons + 4 in-app brand assets + 8 Miami wallpapers) load
 -- natively via .dgtex in mods\textures\real-apps\ (0 picture_bind slots, 0 out_of_memory!).

@@ -1,4 +1,4 @@
--- Real Brands VI v1.11.1 - vehicle makes, real car names and firearm names
+-- Real Brands VI v1.12.1 - vehicle makes, real car names and firearm names
 -- Every name is shown through VISE's own text functions, so no game file and no memory is patched.
 --
 -- Two stores are used (sizes are VISE's own limits, shared by every mod you run):
