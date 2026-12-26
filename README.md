@@ -9,9 +9,20 @@
 - **1,727 real names**, 2,734 textures, 2,012 road sign models, 706 buildings and signs and 36 cars with real badges.
 - **Modular by design** — toggle or delete any individual module, category, or signage subfolder anytime.
 
-## New in v2.9.7
+## New in v3.0.0
 
-![New in v2.9.7](docs/whats_new.jpg)
+![New in v3.0.0](docs/whats_new.jpg)
+
+- **Real Miami Signs v2.2.0, Real Brands VI v1.12.0, Real South Florida v1.11.0, Real iPhone v1.2.0, Real Apps VI v1.7.0.**
+- **Built for VISE v1.0.0:** installer automatically sets `text_label_max_overrides = 4096` and `text_label_store_kib = 2048`, unlocking all 400+ store clothing labels, 2 GiB parallel `.dgtex` pool loading, and `vise.mod.json` manifests for standalone packs.
+- **Native iPhone 18 Pro Home Screen UI:** replaces GTA VI's circular app selection ring with a native iOS **rounded-square focus frame**, hides the circular drop shadow, moves notification badges to the top-right corner, and tightens the iOS home-screen grid around the Dynamic Island (`0xeee9f6b752ffb582.zmt` & `0xf1a2138fa194fa06.zmt`).
+- **7 Downtown Miami, Brickell & Miami Beach 3D Landmarks:** **Miami-Dade Courthouse**, **Miami Tower**, **Deloitte**, **Miami Parking Authority**, **Nobu Miami**, **Flanigan's**, and **Fontainebleau**.
+- **PortMiami Maersk Ships & MIA Airport / Cargo:** 4 PortMiami container ship hulls rebuilt in 3D as **MAERSK** (with 7-pointed white star), plus 5 MIA airport security & cargo interiors (**U.S. TSA Homeland Security**, **MIA Security / TSA PreCheck**, **DHL Cargo**, **UPS Air Cargo**).
+- **Homestead-Miami Speedway & Gun Shops:** 6 Speedway entrance & sponsor billboards (**NASCAR**, **Homestead-Miami Speedway**, **GEICO**, **Monster Energy**, **Gatorade**, **Coca-Cola**, **Goodyear**, **Rolex**) and 5 gun-shop interior brand sheets (**Bass Pro Shops**, **Smith & Wesson**, **Glock**, **Sig Sauer**, **Colt**, **Beretta**, **Remington**, **Springfield Armory**, **Winchester**, **H&K**, **Shoot Straight**).
+
+**Lite version:** `Real-Florida-Overhaul-Lite-v3.0.0.zip` is the same pack under 500 MB. `docs/LITE.md` lists what goes in first. The signs from far away are in the full pack, and only the arena is in Lite.
+
+## New in v2.9.7
 
 - **Real Miami Signs v2.1.2, Real Brands VI v1.11.2, Real South Florida v1.10.6, Real iPhone v1.1.2, Real Apps VI v1.6.3.**
 - **Real Miami gyms (3D signs, interiors & names):** swapped exterior and lobby 3D signage to the official **Equinox** logo, rebranded 10 interior gym posters, flyers, and wall murals to **Equinox**, **Crunch Fitness**, **Planet Fitness**, **LA Fitness**, and **YouFit**, and added real gym place, membership, and athletic apparel names across South Florida.

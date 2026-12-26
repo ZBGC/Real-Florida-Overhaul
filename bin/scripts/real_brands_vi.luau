@@ -1,11 +1,11 @@
 --!strict
--- Real Brands VI v1.11.1
+-- Real Brands VI v1.12.0
 -- Real vehicle makes and models, full vehicle names on the map, and real firearm names, shown through
 -- VISE's text functions, plus native .dgtex car badges, a Chevrolet gauge cluster, ammo boxes, Miami
 -- sports jerseys and real streetwear and luxury clothing textures.
 -- License: MIT
 
-local VERSION = "1.11.1"
+local VERSION = "1.12.0"
 local TAG = "[RealBrandsVI] "
 
 local ok_cfg, Config = pcall(require, "real_brands_vi_config")
@@ -20,7 +20,7 @@ local initialized = false
 
 -- Clothes: the first names (shops, brands and the sports gear) use the two stores above. The rest use the game item
 -- text store, which has room of its own, so the shared stores are never filled up by shirts and shoes.
-local CLOTHES_IN_STORES = 65
+local CLOTHES_IN_STORES = 400
 -- Since VISE 0.9.9 each item text also takes a place in the shared gameui store (512 for all mods) when one is free.
 -- They go in a little later than everything else, so the map names of other mods find their places first.
 local ITEM_TEXT_WAIT_S = 5.0

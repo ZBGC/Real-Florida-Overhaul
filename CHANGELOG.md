@@ -1,5 +1,25 @@
 # Changelog
 
+## [3.0.0] - 2026-12-26
+- **Real Miami Signs v2.2.0, Real Brands VI v1.12.0, Real South Florida v1.11.0, Real iPhone v1.2.0, Real Apps VI v1.7.0.**
+- **Built for VISE v1.0.0 (4,096 text slots, 2 GiB texture pool, native iPhone UI):**
+  - Updated `Install.bat` / `engine.ps1` to configure `text_label_max_overrides = 4096` and `text_label_store_kib = 2048` in `vise.ini`, unlocking all 400+ Real Brands VI store clothing labels with room to spare for other mods.
+  - Added schema-valid `vise.mod.json` manifests to all 4 standalone packages under the VISE v1.0.0 package cap (`Real-iPhone`, `Real-Apps-VI`, `Real-South-Florida`, `Real-Brands-VI`).
+- **Native iPhone 18 Pro Home Screen UI Overhaul (VISE v1.0.0 `0x<hex>.zmt`):**
+  - Replaced GTA VI's circular app-selection ring with a native iOS **rounded-square (`UIRectangle`) focus frame** (`0xeee9f6b752ffb582.zmt`), removed the circular drop shadow, and moved notification badges cleanly to the top-right corner of each app icon.
+  - Tightened the iPhone home-screen layout (`0xf1a2138fa194fa06.zmt`) with the status bar tucked beside the Dynamic Island and tighter 4-column iOS icon spacing.
+- **7 Downtown Miami, Brickell & Miami Beach 3D Building Landmarks:**
+  - **Downtown Miami:** `MIAMI-DADE COURTHOUSE` (preserving the round courthouse crest), `MIAMI TOWER`, `Deloitte.` (with green dot), `MIAMI PARKING AUTHORITY`, and glowing green `FLANIGAN'S`.
+  - **Brickell & Miami Beach:** glowing `NOBU MIAMI` restaurant facade and `FONTAINEBLEAU` resort branding.
+- **PortMiami Maersk 3D Cargo Ships & MIA Airport / Air Cargo:**
+  - Rebuilt 4 PortMiami container ship hull signs (`po_02c` / `po_02d`) into 19-meter 3D **MAERSK** branding complete with the 7-pointed white star on Maersk blue.
+  - Rebranded 5 Miami International Airport security & air-cargo interiors to **U.S. TSA Homeland Security** seal, **MIA Airport Security (TSA PreCheck / CLEAR)** banner, **DHL** cargo depot safety/door signage, and **UPS Air Cargo**.
+- **Homestead-Miami Speedway & South Florida Gun Shops:**
+  - Rebranded 6 Homestead-Miami Speedway entrance signs and sponsor billboards with official **NASCAR**, **Homestead-Miami Speedway**, **GEICO**, **Monster Energy**, **Gatorade**, **Coca-Cola**, **Goodyear**, and **Rolex** graphics.
+  - Rebranded 5 gun-shop interior banner sheets with official **Bass Pro Shops** logos plus **Smith & Wesson**, **Glock**, **Sig Sauer**, **Colt**, **Beretta**, **Remington**, **Springfield Armory**, **Winchester**, **Heckler & Koch (H&K)**, and **Shoot Straight Florida**.
+
+**Lite version:** `Real-Florida-Overhaul-Lite-v3.0.0.zip` is the same pack under 500 MB. `docs/LITE.md` lists what goes in first. The signs from far away are in the full pack, and only the arena is in Lite.
+
 ## [2.9.7] - 2026-12-25
 - **Real Miami Signs v2.1.2, Real Brands VI v1.11.2, Real South Florida v1.10.6, Real iPhone v1.1.2, Real Apps VI v1.6.3.**
 - **Real Miami gyms (3D signs, interiors & names):**

@@ -7,7 +7,7 @@
 -- 4 in-app brand assets & 8 Miami phone wallpapers — 0 picture_bind slots used!).
 -- License: MIT
 
-local VERSION = "1.6.2"
+local VERSION = "1.7.0"
 local TAG = "[RealAppsVI] "
 
 local ok_cfg, Config = pcall(require, "real_apps_vi_config")
