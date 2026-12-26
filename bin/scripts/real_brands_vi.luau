@@ -1,11 +1,11 @@
 --!strict
--- Real Brands VI v1.12.1
+-- Real Brands VI v1.13.0
 -- Real vehicle makes and models, full vehicle names on the map, and real firearm names, shown through
 -- VISE's text functions, plus native .dgtex car badges, a Chevrolet gauge cluster, ammo boxes, Miami
 -- sports jerseys and real streetwear and luxury clothing textures.
 -- License: MIT
 
-local VERSION = "1.12.1"
+local VERSION = "1.13.0"
 local TAG = "[RealBrandsVI] "
 
 local ok_cfg, Config = pcall(require, "real_brands_vi_config")

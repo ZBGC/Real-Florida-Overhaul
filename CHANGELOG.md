@@ -1,5 +1,20 @@
 # Changelog
 
+## [3.1.0] - 2026-12-26
+- **Real Miami Signs v2.3.0, Real Brands VI v1.13.0, Real South Florida v1.11.2, Real iPhone v1.2.2, Real Apps VI v1.7.2.**
+- **Global Far-Distance LOD & SLOD2 Visibility Upgrade (80m to 350m+):**
+  - Rebuilt and verified **48 distant city-block bundles** (**22 SLOD1** + **26 SLOD2**, `farverify ok=48/48`) in `mods/stream/real-miami-far/`, bringing the distant skyline library to **289 `.zdd` bundles**.
+  - Added **28 new baked `far-signs` textures** (`mods/textures/real-miami/far-signs/`) so modded brands stay sharp from highway approach all the way down the block: **Cash App** daytime green `$` (fixing distant purple `buckme`), **7-Eleven** (Key Largo & across Leonida), **Holiday Inn**, **Exxon** at 250m+, **Marriott**, **Amazon**, **DHL**, **Kaseya Center**, **Nike**, **Nobu Miami**, **Hyatt**, **Fontainebleau**, **Loews Miami Beach**, **1 Hotel South Beach**, **The Carillon Miami Beach**, **Staples**, **TD Bank**, **WeWork**, **Wells Fargo**, **U.S. Sugar**, **Verizon**, **Mobil**, **FPL**, and more.
+- **Custom Nike Sneakers Overhaul (Zero Leftover Eris Chevrons):**
+  - Encoded **28 new sneaker textures** covering the Customs RGB tint masks, custom relief maps, custom diffuses, and the 1024px **Air Jordan 1 High Customs PlayStation** store display pedestal (`057` Nike Dunk Low Customs, `050` Air Jordan 1 High Customs, `033` High Top Strap Customs, `031`/`062` variants, and brand-new `059` Nike low runner).
+  - Migrated male sneaker model remaps (`mr1_050_mid`, `mr1_062_low`, `mr1_059_low` base/`+hi`/`+lo`) to **9 VISE v1.0.0 numeric `0x<hash64>.zdd`** files and automatically clean up the 2 legacy named `.zdd` files on upgrade.
+- **Bayside Marketplace & Mall Storefront Polish (3D + Textures):**
+  - Replaced the 3D `SWALLOW` bird & letters on `dn_05b_block_02_shell.zdr` with 3D **HOLLISTER** + seagull, replaced 3D `LEONIDA POLO CLUB` with 3D **RALPH LAUREN**, and removed the `LEONIDA POLO CLUB` blade-sign letters.
+  - Replaced 9 Bayside & Sawgrass Mall storefront textures: **adidas** (`heat` black blade sign, glass door & `I'M IN.` poster), **Foot Locker** circular referee-stripe blade sign + clean normal map + mall poster (`BALLER WORLD`), **Polo Ralph Lauren** clean polo player silhouettes on glass doors & 4-panel wall art, and **Hollister** clean window decal, neutral normal map & glowing lightmap (removing ghosted `SANTOS` letters).
+- **Official Georgia (`Peach State`) License Plate:** replaced the remaining green-and-white `GLORIANA` classic plate (`19cac8f0d85f6312`) with an authentic **Georgia — Peach State** plate (8 real U.S. state plates total).
+
+**Lite version:** `Real-Florida-Overhaul-Lite-v3.1.0.zip` is the same pack under 500 MB. `docs/LITE.md` lists what goes in first.
+
 ## [3.0.1] - 2026-12-26
 - **Real Miami Signs v2.2.1, Real Brands VI v1.12.1, Real South Florida v1.11.1, Real iPhone v1.2.1, Real Apps VI v1.7.1.**
 - **Installer Component Toggles & Persistent Preferences (Fixes #6):**

@@ -9,9 +9,19 @@
 - **1,727 real names**, 2,734 textures, 2,012 road sign models, 706 buildings and signs and 36 cars with real badges.
 - **Modular by design** — toggle or delete any individual module, category, or signage subfolder anytime.
 
-## New in v3.0.1
+## New in v3.1.0
 
-![New in v3.0.1](docs/whats_new.jpg)
+![New in v3.1.0](docs/whats_new.jpg)
+
+- **Real Miami Signs v2.3.0, Real Brands VI v1.13.0, Real South Florida v1.11.2, Real iPhone v1.2.2, Real Apps VI v1.7.2.**
+- **Global Far-Distance LOD & SLOD2 Upgrade:** rebuilt **48 distant city-block bundles** (22 SLOD1 + 26 SLOD2, 289 `.zdd`s total) + **28 new baked `far-signs` textures** so Cash App (daytime green `$`), 7-Eleven, Holiday Inn, Exxon, Marriott, Amazon, DHL, Kaseya Center, Nike, Nobu Miami, Fontainebleau, Loews, 1 Hotel, and more stay crisp from 80m out to 350m+.
+- **Custom Nike Sneakers Overhaul:** **28 new sneaker textures** (Customs RGB tint masks, reliefs, diffuses, and the 1024px **Air Jordan 1 High Customs PlayStation** store pedestal) + **9 VISE v1.0.0 numeric `0x.zdd` male sneaker remaps** — eliminating leftover Eris chevrons on worn & display Dunk Lows, Air Jordan 1 Highs, High Top Straps, and `059` runners.
+- **Bayside Marketplace 3D & Storefront Polish:** 3D **HOLLISTER** + seagull and 3D **RALPH LAUREN** signage on `dn_05b_block_02_shell.zdr`, plus 9 storefront textures (**adidas** blade/door/poster, **Foot Locker** round blade sign & poster, **Polo Ralph Lauren** clean glass door & wall silhouettes, **Hollister** clean glass decal, neutral normal & lightmap).
+- **Official Georgia (`Peach State`) License Plate:** replaced the remaining green-and-white `GLORIANA` plate (`19cac8f0d85f6312`) across traffic (8 real U.S. state plates).
+
+**Lite version:** `Real-Florida-Overhaul-Lite-v3.1.0.zip` is the same pack under 500 MB. `docs/LITE.md` lists what goes in first.
+
+## New in v3.0.1
 
 - **Real Miami Signs v2.2.1, Real Brands VI v1.12.1, Real South Florida v1.11.1, Real iPhone v1.2.1, Real Apps VI v1.7.1.**
 - **Installer Component Toggles & Saved Preferences:** expand **Customize parts** in `Install.bat` to uncheck any component (like **Car badges** or **Trucks**) or toggle **Skip vehicle make/model names** for compatibility with other car packs — remembered automatically across future updates via `real-florida-prefs.json` and `scripts/lib/user_real_*.luau`.
