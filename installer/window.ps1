@@ -21,6 +21,22 @@ $Xaml = @'
     <Style TargetType="CheckBox">
       <Setter Property="Foreground" Value="#E6E6EA"/><Setter Property="FontSize" Value="13"/><Setter Property="Margin" Value="0,3,10,3"/><Setter Property="Cursor" Value="Hand"/><Setter Property="VerticalContentAlignment" Value="Center"/>
     </Style>
+    <Style TargetType="ComboBoxItem">
+      <Setter Property="Foreground" Value="#E6E6EA"/><Setter Property="Padding" Value="10,6"/><Setter Property="Cursor" Value="Hand"/><Setter Property="FocusVisualStyle" Value="{x:Null}"/>
+      <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="ComboBoxItem"><Border x:Name="B" Background="Transparent" Padding="{TemplateBinding Padding}"><ContentPresenter/></Border>
+        <ControlTemplate.Triggers><Trigger Property="IsHighlighted" Value="True"><Setter TargetName="B" Property="Background" Value="#2E2E32"/></Trigger></ControlTemplate.Triggers></ControlTemplate></Setter.Value></Setter>
+    </Style>
+    <Style TargetType="ComboBox">
+      <Setter Property="Foreground" Value="#F2F2F3"/><Setter Property="Cursor" Value="Hand"/><Setter Property="FocusVisualStyle" Value="{StaticResource Focus}"/>
+      <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="ComboBox"><Grid>
+        <ToggleButton Focusable="False" ClickMode="Press" IsChecked="{Binding IsDropDownOpen, Mode=TwoWay, RelativeSource={RelativeSource TemplatedParent}}">
+          <ToggleButton.Template><ControlTemplate TargetType="ToggleButton"><Border x:Name="B" Background="#1C1C1F" BorderBrush="#3A3A40" BorderThickness="1" CornerRadius="6"><TextBlock Text="&#xE70D;" FontFamily="Segoe MDL2 Assets" FontSize="9" Foreground="#A6A6AD" HorizontalAlignment="Right" VerticalAlignment="Center" Margin="0,0,11,0"/></Border>
+            <ControlTemplate.Triggers><Trigger Property="IsMouseOver" Value="True"><Setter TargetName="B" Property="Background" Value="#2E2E32"/></Trigger></ControlTemplate.Triggers></ControlTemplate></ToggleButton.Template>
+        </ToggleButton>
+        <ContentPresenter IsHitTestVisible="False" Content="{TemplateBinding SelectionBoxItem}" ContentTemplate="{TemplateBinding SelectionBoxItemTemplate}" Margin="11,0,30,0" VerticalAlignment="Center"/>
+        <Popup x:Name="PART_Popup" AllowsTransparency="True" Placement="Bottom" Focusable="False" IsOpen="{TemplateBinding IsDropDownOpen}"><Border Background="#141418" BorderBrush="#3A3A40" BorderThickness="1" CornerRadius="6" Margin="0,4,0,0" Padding="0,4" MinWidth="{TemplateBinding ActualWidth}"><ScrollViewer MaxHeight="240"><StackPanel IsItemsHost="True"/></ScrollViewer></Border></Popup>
+      </Grid></ControlTemplate></Setter.Value></Setter>
+    </Style>
     <!-- Tag "Main" is the button you most likely want: white. The others are dark. -->
     <Style TargetType="Button">
       <Setter Property="Foreground" Value="#F2F2F3"/><Setter Property="FontSize" Value="15"/><Setter Property="FontWeight" Value="SemiBold"/><Setter Property="Height" Value="46"/><Setter Property="Cursor" Value="Hand"/><Setter Property="FocusVisualStyle" Value="{StaticResource Focus}"/>
@@ -43,7 +59,7 @@ $Xaml = @'
       <StackPanel>
       <StackPanel Orientation="Horizontal" Margin="0,0,0,12">
         <TextBlock x:Name="LangLabel" Text="Language:" VerticalAlignment="Center" Margin="0,0,10,0" Foreground="#A6A6AD" FontSize="13"/>
-        <ComboBox x:Name="LangSelect" Width="270" Height="30" FontSize="13" Background="#F2F2F3" Foreground="#111111" BorderBrush="#4A4A50" VerticalContentAlignment="Center" Padding="8,3"/>
+        <ComboBox x:Name="LangSelect" Width="270" Height="30" FontSize="13"/>
         <TextBlock x:Name="LangNote" VerticalAlignment="Center" Margin="12,0,0,0" Foreground="#8C8C94" FontSize="12" TextWrapping="Wrap"/>
       </StackPanel>
       <Grid MinHeight="58">
@@ -102,6 +118,7 @@ function New-SetupWindow([string]$root, $setup) {
         }
         if ($hasNames) { $u.VehOptWrap.Visibility = 'Visible' }
     }
+    if (-not $hasNames) { $u.LangNote.Visibility = 'Collapsed' }      # no car names in this mod
     [System.Windows.Automation.AutomationProperties]::SetName($u.Banner, $setup.title)
     return $u
 }
@@ -130,7 +147,7 @@ function Update-PartBoxesText($u) {
 
 function Set-WindowStatic($u) {
     $u.LangLabel.Text = if ($u.Lang -eq 'zh') { '语言 / Language' } else { 'Language' }
-    $u.LangNote.Text = Convert-LangText 'Also sets car-name language (Config.language)' $u.Lang
+    $u.LangNote.Text = Convert-LangText 'Also changes the car names' $u.Lang
     $u.PartsHint.Text = Convert-LangText 'Uncheck anything you want to leave out (remembered on future updates):' $u.Lang
     $u.SkipVehNames.Content = Convert-LangText 'Skip vehicle make/model names (keep gun & clothing names — for use with another car pack)' $u.Lang
     $u.Install.Content = Convert-LangText 'Install' $u.Lang

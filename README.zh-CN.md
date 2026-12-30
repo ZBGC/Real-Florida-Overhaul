@@ -24,7 +24,7 @@ Real Florida Overhaul 是把五个模块打包在一起的 GTA VI 单机真实�
 
 1. **游戏版本**：GTA VI **build 1.0.2.1**，仅限离线剧情模式使用。
 2. **VISE 版本**：**必须 VISE 1.2.1 或更新版本**。低于 1.2.1 会出现远景楼体变黑、路牌和车标发白；VISE 1.0.0 以下最多只能加载 1,024 MB 贴图。目录里应有 `vise_core.dll`、`plugins\vise-luau.asi`、`plugins\vise-textures.asi`、`plugins\vise-vfs.asi`。支持 **VODKA、Tequila、larp（LarpMoreBetter）或 VIctory** 启动器，**不支持 ViceHook**。
-3. **不要用 Native 模式进游戏**：如果你的启动器既能跑 Classic 又能跑 Native，请在启动器里选 **Classic（经典）** 模式。目前在 Native 模式下 VISE 还加载不了新路牌模型和车标（文字名可以生效）。
+3. **Native 模式需要 VISE 1.2.2 或更新版本**：如果你的启动器既能跑 Classic 又能跑 Native，更旧的 VISE 在 Native 模式下加载不了新路牌模型和车标（文字名可以生效）。请先升级 VISE，或在启动器里选 **Classic（经典）** 模式。
 4. **先删掉旧的冲突 .asi**：如果启动器目录里存在 `mods\RealPlaces_BySFXenzo.asi` 或 `mods\RealBrands_BySFXenzo.asi`，先手动删掉再装，它们和本包功能重叠并会导致游戏崩溃。
 5. **解压位置和盘符**：
    - 必须先把 zip **完整解压到一个普通文件夹**，不能直接双击压缩包里的 `Install.bat`（找不到 `installer\setup.json`）。
@@ -35,7 +35,7 @@ Real Florida Overhaul 是把五个模块打包在一起的 GTA VI 单机真实�
 
 ## 3. 安装、更新与卸载
 
-1. 在 [Releases 发布页](https://github.com/ZBGC/Real-Florida-Overhaul/releases) 下载最新 zip 并**完整解压**到普通文件夹：推荐完整版（如 `Real-Florida-Overhaul-v3.2.3.zip`）；硬盘或显存/贴图预算紧张也可以选名字带 `-Lite` 的轻量版（如 `Real-Florida-Overhaul-Lite-v3.2.3.zip`），它保留哪些内容、舍弃顺序见 [docs/LITE.md](https://github.com/ZBGC/Real-Florida-Overhaul/blob/main/docs/LITE.md)。
+1. 在 [Releases 发布页](https://github.com/ZBGC/Real-Florida-Overhaul/releases) 下载最新 zip 并**完整解压**到普通文件夹：推荐完整版（如 `Real-Florida-Overhaul-v3.2.4.zip`）；硬盘或显存/贴图预算紧张也可以选名字带 `-Lite` 的轻量版（如 `Real-Florida-Overhaul-Lite-v3.2.4.zip`），它保留哪些内容、舍弃顺序见 [docs/LITE.md](https://github.com/ZBGC/Real-Florida-Overhaul/blob/main/docs/LITE.md)。
 2. 双击 **`Install.bat`**，会弹出图形安装窗口（WPF 窗口，无需管理员权限即可安装到你有写权限的目录；权限不足时右键以管理员身份运行）。
    - 如果窗口因系统环境原因打不开，安装器会自动退回黑色命令行窗口继续。
    - 安装器会尝试自动寻找装了 `vise_core.dll` 的启动器目录；找不到时让你手动选。选目录时选到包含 `vise_core.dll` 的那一层（如果 `vise_core.dll` 在 `bin` 子目录里，选 `bin` 或上层目录都能识别）。
@@ -142,7 +142,7 @@ Real Florida Overhaul 是把五个模块打包在一起的 GTA VI 单机真实�
 | `All your mods together have … MB of pictures, exceeding VISE's … MB texture pool limit. Update to VISE 1.0.0+ or uncheck parts in Customize.` | 所有模组贴图总量超过 VISE 贴图池上限（1,024 或 2,048 MB）。先升级 VISE 到最新版；仍超限就点 `Customize parts` 取消勾选 `far`（1,396 MB）或 `stores`（1,523 MB）等大体积贴图组。 |
 | `The old mod mods\….asi is still there and can crash the game. Remove it.`（例如文件名为 `RealPlaces_BySFXenzo.asi` 或 `RealBrands_BySFXenzo.asi`） | 旧版 SFXenzo 的 `.asi` 还在 `mods` 目录里，有崩溃风险。去启动器目录 `mods\` 下手动删掉提示的那个 `.asi` 文件。 |
 | `This version of LARP starts from its main folder and does not look into bin, so the game cannot see VISE or this mod there. …` | 新版 LARP 从主目录启动、不读取 `bin` 里的模组，而你的 LARP 把 VISE 装进了 `bin`。按提示里的目录路径把 VISE 装到上一层主目录，再重跑 `Install.bat`。 |
-| `Your launcher can also run the game as Native. VISE cannot load new signs and car badges there yet. Start the Classic version to see everything.` | 提醒 Native 模式限制：进游戏时用启动器的 **Classic** 模式启动。 |
+| `Your launcher can also run the game as Native. New signs and car badges only load there with VISE 1.2.2 or newer. Update VISE, or start the Classic version.` | 提醒 Native 模式限制：把 VISE 升级到 1.2.2 或更新版本，或用启动器的 **Classic** 模式启动。 |
 | `Your launcher is on drive G:. GTA VI keeps that drive letter for itself, so car badges, signs and shoes cannot load from there. Move the launcher folder to another drive, for example C: or D:.` | 装在 `G:` 盘了。把启动器目录整体挪到 `C:` 或 `D:` 盘重新装。 |
 | `The game folder was not found. If the pictures do not show, run this again and choose it.` | 没找到游戏本体目录（`data\ttdb` 所在处），导致贴图目录联接没建上。重开安装器按提示选一下含 `data\ttdb` 的 GTA VI 目录。 |
 | `Your part choices were saved and will be remembered automatically on future updates.` | 正常提示：你的勾选已记忆，下次更新不用重选。 |

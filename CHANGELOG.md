@@ -1,5 +1,19 @@
 # Changelog
 
+## [3.2.4] - 2026-12-30
+- **Real Miami Signs v2.3.5, Real Brands VI v1.16.1, Real iPhone v1.3.4, Real Apps VI v1.8.4, Real South Florida v1.11.7.**
+- **Car badges no longer flicker:** on the Porsche Macan and a few other cars the letters could flash quickly. Every changed car part now has exactly the size the game expects.
+- **Real badges on four more cars:** Range Rover, Range Rover Sport, Porsche 718 Cayman (Vanessa's car) and Chrysler 300C. The Mercedes G-Class now has the star at the back too, and the Ram trucks are cleaner.
+- **Old names no longer come back from a distance:** nine cars still had the game's letters on their far copy, for example VAPID on Jason's Ranchero.
+- **7-Eleven:** three more stores show the full sign. The corner store that only showed "2 7" is one of them.
+- **Beach gym:** the MIAMI BEACH sign was printed twice on top of each other. It is there once now.
+- **Air Jordan 1 in custom colors:** the old raised mark now takes the color of the side panel, so only the swoosh stands out.
+- **Installer in Chinese:** the installer window has a language menu now (English and Simplified Chinese). Made by [Coalmeow](https://github.com/Coalmeow), thank you! There is also a full [guide in Chinese](README.zh-CN.md).
+- **Lite version:** Jason's Ranchero now has the real FORD letters there as well. To make room, the refinery at Lake Okeechobee keeps the game's own signs in Lite.
+- **Please update VISE to 1.2.2.** It fixes the loading of new models in Tequila Native, so signs and car badges should show up there too.
+
+**Lite version:** `Real-Florida-Overhaul-Lite-v3.2.4.zip` is the same pack under 500 MB. `docs/LITE.md` lists what goes in first.
+
 ## [3.2.3] - 2026-12-29
 - **Real Miami Signs v2.3.4, Real Brands VI v1.16.0, Real iPhone v1.3.3, Real Apps VI v1.8.3, Real South Florida v1.11.6.**
 - **Please update VISE to 1.2.1 or newer.** It fixes far buildings that turn black, and it should also help with signs and car badges that stay white. The installer tells you when your version is older.

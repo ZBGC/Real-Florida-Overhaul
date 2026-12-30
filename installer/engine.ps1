@@ -112,7 +112,7 @@ function Convert-LangText([string]$text, [string]$lang = 'en') {
             'Skip vehicle make/model names (keep gun & clothing names — for use with another car pack)' = '跳过车辆品牌/车型名（保留枪和服装名；用于搭配其他车包，开启后不再替换真实车名）'
             'Press Enter to close' = '按回车键关闭窗口'
             'NOTE: ' = '注意：'
-            'Also sets car-name language (Config.language)' = '同时设置车名语言（Config.language）'
+            'Also changes the car names' = '同时设置车名语言（Config.language）'
             'VISE was not found on this PC.' = '未在这台电脑上找到 VISE。'
             'Choose the folder of your launcher (VODKA, Tequila, LarpMoreBetter or larp) that has vise_core.dll. If there is no vise_core.dll, install VISE 1.0.0 or newer first.' = '请选择带有 vise_core.dll 的启动器文件夹（VODKA、Tequila、LarpMoreBetter 或 larp）。如果还没有 vise_core.dll，请先安装 VISE 1.0.0 或更新版本。'
             'Choose the folder of your launcher (VODKA, Tequila, LarpMoreBetter or larp) that has vise_core.dll. If VISE is not installed yet, install it first.' = '请选择带有 vise_core.dll 的启动器文件夹（VODKA、Tequila、LarpMoreBetter 或 larp）。如果还没装 VISE，请先安装 VISE。'
@@ -135,7 +135,7 @@ function Convert-LangText([string]$text, [string]$lang = 'en') {
             'VISE is missing plugins\vise-luau.asi, so the real names will not show. Update VISE.' = 'VISE 缺少 plugins\vise-luau.asi，真实名称将无法显示。请更新 VISE。'
             'The old mod mods\RealPlaces_BySFXenzo.asi is still there and can crash the game. Remove it.' = '旧模组 mods\RealPlaces_BySFXenzo.asi 仍在目录里，可能导致游戏崩溃，请删除它。'
             'The old mod mods\RealBrands_BySFXenzo.asi is still there and can crash the game. Remove it.' = '旧模组 mods\RealBrands_BySFXenzo.asi 仍在目录里，可能导致游戏崩溃，请删除它。'
-            'Your launcher can also run the game as Native. VISE cannot load new signs and car badges there yet. Start the Classic version to see everything.' = '你的启动器支持以 Native 模式运行游戏。目前在 Native 模式下 VISE 还无法加载新路牌和车标，请使用 Classic（经典）模式启动以看到全部效果。'
+            'Your launcher can also run the game as Native. New signs and car badges only load there with VISE 1.2.2 or newer. Update VISE, or start the Classic version.' = '你的启动器支持以 Native 模式运行游戏。在 Native 模式下，新路牌和车标需要 VISE 1.2.2 或更新版本才能加载。请升级 VISE，或使用 Classic（经典）模式启动。'
             'Your launcher is on drive G:. GTA VI keeps that drive letter for itself, so car badges, signs and shoes cannot load from there. Move the launcher folder to another drive, for example C: or D:.' = '你的启动器位于 G: 盘。GTA VI 会占用 G 盘盘符，导致车标、路牌和鞋子无法从该盘加载。请把启动器文件夹移到其他盘（例如 C: 或 D:）。'
             'The game folder was not found. If the pictures do not show, run this again and choose it.' = '未找到游戏目录。如果贴图没有显示，请重新运行安装程序并手动选择游戏目录。'
             'Your part choices were saved and will be remembered automatically on future updates.' = '你的组件勾选选择已保存，以后更新时会自动记住。'
@@ -547,10 +547,10 @@ function Invoke-Install($S) {
         foreach ($n in @(@('vise-vfs.asi', 'the new signs, buildings and car badges'), @('vise-textures.asi', 'the new pictures'), @('vise-luau.asi', 'the real names'))) {
             if ($needs -contains $n[0] -and -not (Test-Path -LiteralPath (Join-Path $target "plugins\$($n[0])"))) { [void]$S.Notes.Add("VISE is missing plugins\$($n[0]), so $($n[1]) will not show. Update VISE.") }
         }
-        $texCap = 1024MB
+        $texCap = 1024MB; $viseV = $null
         try {
             $v = [version](([System.IO.File]::ReadAllText((Join-Path $target 'vise-bundle.json')) | ConvertFrom-Json).version)
-            if ($v -ge [version]'1.0.0') { $texCap = 2048MB }
+            $viseV = $v; if ($v -ge [version]'1.0.0') { $texCap = 2048MB }
             if ($v -lt [version]'1.2.1') { [void]$S.Notes.Add("Your VISE is $v. Versions before 1.2.1 can leave far buildings black and signs and car badges white. Update VISE.") }
         } catch {}
         if ($S.ToRead -gt $texCap) { [void]$S.Notes.Add(('All your mods together have {0:N0} MB of pictures, exceeding VISE''s {1:N0} MB texture pool limit. Update to VISE 1.0.0+ or uncheck parts in Customize.' -f ($S.ToRead / 1MB), ($texCap / 1MB))) }
@@ -560,9 +560,9 @@ function Invoke-Install($S) {
         if ((Split-Path -Leaf $target) -eq 'bin' -and $up -and -not (Test-Path -LiteralPath (Join-Path $target 'larp.exe')) -and (Test-Path -LiteralPath (Join-Path $up 'larp.exe'))) {
             [void]$S.Notes.Add("This version of LARP starts from its main folder and does not look into bin, so the game cannot see VISE or this mod there. Install VISE into $up and then run Install.bat again.")
         }
-        # The Native versions start from their own folder, and VISE (up to 1.2.1) cannot replace models of the game there yet
-        if ((Split-Path -Leaf $target) -eq 'native' -or (Test-Path -LiteralPath (Join-Path $target 'native\tequila.exe')) -or (Test-Path -LiteralPath (Join-Path $target 'native\darner.exe'))) {
-            [void]$S.Notes.Add('Your launcher can also run the game as Native. VISE cannot load new signs and car badges there yet. Start the Classic version to see everything.')
+        # The Native versions: VISE can replace models of the game there since 1.2.2
+        if ((-not $viseV -or $viseV -lt [version]'1.2.2') -and ((Split-Path -Leaf $target) -eq 'native' -or (Test-Path -LiteralPath (Join-Path $target 'native\tequila.exe')) -or (Test-Path -LiteralPath (Join-Path $target 'native\darner.exe')))) {
+            [void]$S.Notes.Add('Your launcher can also run the game as Native. New signs and car badges only load there with VISE 1.2.2 or newer. Update VISE, or start the Classic version.')
         }
         # The game keeps drive G: for itself: VISE cannot read models from there, only pictures
         if ($target -match '^[Gg]:') { [void]$S.Notes.Add('Your launcher is on drive G:. GTA VI keeps that drive letter for itself, so car badges, signs and shoes cannot load from there. Move the launcher folder to another drive, for example C: or D:.') }

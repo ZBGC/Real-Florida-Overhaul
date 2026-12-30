@@ -11,6 +11,19 @@
 
 **Simplified Chinese guide (简体中文指南):** [README.zh-CN.md](README.zh-CN.md) (installation, window button reference, parts selection and troubleshooting).
 
+## New in v3.2.4
+
+- **Real Miami Signs v2.3.5, Real Brands VI v1.16.1, Real iPhone v1.3.4, Real Apps VI v1.8.4, Real South Florida v1.11.7.**
+- **Car badges no longer flicker:** on the Porsche Macan and a few other cars the letters could flash quickly. Every changed car part now has exactly the size the game expects.
+- **Real badges on four more cars:** Range Rover, Range Rover Sport, Porsche 718 Cayman (Vanessa's car) and Chrysler 300C. The Mercedes G-Class now has the star at the back too, and the Ram trucks are cleaner.
+- **Old names no longer come back from a distance:** nine cars still had the game's letters on their far copy, for example VAPID on Jason's Ranchero.
+- **7-Eleven:** three more stores show the full sign. The corner store that only showed "2 7" is one of them.
+- **Beach gym:** the MIAMI BEACH sign was printed twice on top of each other. It is there once now.
+- **Air Jordan 1 in custom colors:** the old raised mark now takes the color of the side panel, so only the swoosh stands out.
+- **Installer in Chinese:** the installer window has a language menu now (English and Simplified Chinese). Made by [Coalmeow](https://github.com/Coalmeow), thank you! There is also a full [guide in Chinese](README.zh-CN.md).
+- **Lite version:** Jason's Ranchero now has the real FORD letters there as well. To make room, the refinery at Lake Okeechobee keeps the game's own signs in Lite.
+- **Please update VISE to 1.2.2.** It fixes the loading of new models in Tequila Native, so signs and car badges should show up there too.
+
 ## New in v3.2.3
 
 - **Real Miami Signs v2.3.4, Real Brands VI v1.16.0, Real iPhone v1.3.3, Real Apps VI v1.8.3, Real South Florida v1.11.6.**
@@ -293,7 +306,7 @@ The full list is in the [changelog](CHANGELOG.md).
 - **All 18 Stock GTA VI Phone Apps Rebranded:** **Uber** *(RydeMe)* · **Cash App** *(BuckMe)* · **WhatsApp** *(WhatUp)* · **Instagram** *(Snapmatic)* · **ChatGPT** *(WAiNK)* · **The Weather Channel** *(Weather)* · **Miami Herald** *(News)* · **Google Maps** *(Map)* · **Photos** *(Gallery)* · **Pro Camera** *(Camera)* · **Apple Fitness** *(Fitness)* · **Tinder** *(Dating)* · **Coinbase** *(DacityCoin)* · **Zillow** *(Real Estate)* · **AAA Roadside** *(Scooter Bros)* · **iOS Reminders** · **Phone** *(Contacts)* · **Settings**
 - **NEW In-App Branding & Miami Wallpapers:** Replaces **Cash App** tiled background & HUD `$`, **Coinbase** blue splash screen, **AAA Roadside** avatar, and all **8** stock phone wallpapers with **Miami Vice Sunset** & **Brickell Neon Skyline** wallpapers!
 
-### 4. Real Brands VI (`v1.16.0`): 1,123 car, gun and clothing names, 1,203 textures and 61 cars with new badges
+### 4. Real Brands VI (`v1.16.1`): 1,123 car, gun and clothing names, 1,203 textures and 61 cars with new badges
 ![Real 3D Car Badges Preview](docs/badges_preview.png)
 ![Miami Sports Jerseys & Real Ammo Boxes Preview](docs/jerseys_ammo_preview.png)
 - **82 Real 3D Car Badges + Chevrolet Tachometer Gauge Cluster (`mods\textures\real-brands\badges\` — 83 `.dgtex`):** Physical emblem overrides across **18 brands** (**Ford, Dodge/Ram, Chevrolet/Corvette, Cadillac, Lamborghini, Porsche, Mitsubishi, Buick, Ferrari, Honda, BMW/M, Toyota, Land Rover, Audi R8, Jaguar, Kawasaki, Ducati, Hummer**) PLUS the **Chevrolet** gauge cluster replacing `DECLASSE`.
