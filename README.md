@@ -9,6 +9,8 @@
 - **1,727 real names**, 2,880 textures, 2,012 road sign models, 735 buildings and signs and 61 cars with real badges.
 - **Modular by design** — toggle or delete any individual module, category, or signage subfolder anytime.
 
+**Simplified Chinese guide (简体中文指南):** [README.zh-CN.md](README.zh-CN.md) (installation, window button reference, parts selection and troubleshooting).
+
 ## New in v3.2.3
 
 - **Real Miami Signs v2.3.4, Real Brands VI v1.16.0, Real iPhone v1.3.3, Real Apps VI v1.8.3, Real South Florida v1.11.6.**
@@ -315,6 +317,8 @@ The five Miami stations are still in the pack, but they can crash the game while
 ---
 
 ## One-Click Installation
+([Simplified Chinese installation guide](README.zh-CN.md))
+
 1. Close the game.
 2. Extract the zip into a folder and double-click **`Install.bat`**.
 3. Press **Install** (or **Update** if an older version is there), then start the game.
