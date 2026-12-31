@@ -1,5 +1,16 @@
 # Changelog
 
+## [3.2.5] - 2026-12-31
+- **Real Miami Signs v2.3.6 and Real Brands VI v1.16.2.** The other mods are unchanged.
+- **Real names from very far away:** the game has a third, even simpler version of each block for long distances, and it still showed the old names. 7-Eleven (the tall sign in Key Largo is one of them), Taco Bell, Raising Cane's, Popeyes, Checkers, Pollo Tropical, Domino's, Staples, Starbucks, Amazon, FPL, Nathan's and six Exxon stations now show the real ones there too. Some other places still keep the game's sign at that distance.
+- **Exxon stations:** from a distance the roofs were yellow and some had a Shell logo. They are white and red now, the same as up close.
+- **Citibank and Starbucks:** two Citibank signs no longer read "cit nk", and a Starbucks sign that was almost black is readable again.
+- **Car badges:** the stars on the Mercedes S-Class (Schafter S) sit where they belong, front and back, and no longer sink into the body. The Lincoln and Chevrolet badges are placed better as well.
+- **Lite version:** it gets the Citibank and Starbucks fixes. The far-away signs and these car badges are only in the full version.
+- **VISE:** please use 1.2.2 or newer.
+
+**Lite version:** `Real-Florida-Overhaul-Lite-v3.2.5.zip` is the same pack under 500 MB. `docs/LITE.md` lists what goes in first.
+
 ## [3.2.4] - 2026-12-30
 - **Real Miami Signs v2.3.5, Real Brands VI v1.16.1, Real iPhone v1.3.4, Real Apps VI v1.8.4, Real South Florida v1.11.7.**
 - **Car badges no longer flicker:** on the Porsche Macan and a few other cars the letters could flash quickly. Every changed car part now has exactly the size the game expects.

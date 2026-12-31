@@ -1,7 +1,7 @@
 {
  "id": "Real Florida Overhaul",
  "title": "Real Florida Overhaul",
- "version": "3.2.4",
+ "version": "3.2.5",
  "whole": true,
  "done": "Done. Start the game to see everything.",
  "parts": [
@@ -75,8 +75,8 @@
     "mods/textures/real-miami/arena"
    ],
    "files": [],
-   "count": 1590,
-   "bytes": 1601019136
+   "count": 1615,
+   "bytes": 1611812200
   },
   {
    "id": "far",
@@ -88,8 +88,8 @@
     "mods/stream/real-miami-far"
    ],
    "files": [],
-   "count": 289,
-   "bytes": 1464162704
+   "count": 292,
+   "bytes": 1476174240
   },
   {
    "id": "billboards",
@@ -161,7 +161,7 @@
    ],
    "files": [],
    "count": 497,
-   "bytes": 962218080
+   "bytes": 962283616
   },
   {
    "id": "clothes",
