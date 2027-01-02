@@ -1,7 +1,7 @@
 {
  "id": "Real Florida Overhaul",
  "title": "Real Florida Overhaul",
- "version": "3.2.5",
+ "version": "3.2.6",
  "whole": true,
  "done": "Done. Start the game to see everything.",
  "parts": [
@@ -75,8 +75,8 @@
     "mods/textures/real-miami/arena"
    ],
    "files": [],
-   "count": 1615,
-   "bytes": 1611812200
+   "count": 1673,
+   "bytes": 1619694520
   },
   {
    "id": "far",
@@ -88,8 +88,8 @@
     "mods/stream/real-miami-far"
    ],
    "files": [],
-   "count": 292,
-   "bytes": 1476174240
+   "count": 293,
+   "bytes": 1480405392
   },
   {
    "id": "billboards",
@@ -101,8 +101,8 @@
     "mods/textures/real-miami/billboards"
    ],
    "files": [],
-   "count": 116,
-   "bytes": 103110656
+   "count": 146,
+   "bytes": 107959296
   },
   {
    "id": "transit",
@@ -130,8 +130,8 @@
     "mods/textures/real-miami/police-cars"
    ],
    "files": [],
-   "count": 223,
-   "bytes": 91364864
+   "count": 233,
+   "bytes": 96371200
   },
   {
    "id": "trucks",
@@ -144,8 +144,8 @@
     "mods/textures/real-miami/plates"
    ],
    "files": [],
-   "count": 230,
-   "bytes": 85249024
+   "count": 232,
+   "bytes": 86134784
   },
   {
    "id": "cars",
@@ -181,8 +181,8 @@
     "mods/textures/real-brands/ammo"
    ],
    "files": [],
-   "count": 923,
-   "bytes": 477224425
+   "count": 933,
+   "bytes": 480629225
   },
   {
    "id": "names",

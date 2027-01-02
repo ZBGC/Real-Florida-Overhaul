@@ -11,6 +11,18 @@
 
 **Simplified Chinese guide (简体中文指南):** [README.zh-CN.md](README.zh-CN.md) (installation, window button reference, parts selection and troubleshooting).
 
+## New in v3.2.6
+
+- **Real Miami Signs v2.3.7 and Real Brands VI v1.16.3.** The other mods are unchanged.
+- **Gas stations:** the Mobil letters in Homestead no longer light up as ARROW at night. The price signs at Shell and Gulf now say Shell and Gulf, up close and from a distance.
+- **Signs from a distance:** the Ford dealers and many other signs switched back to the game's name as soon as you stepped back, because a smaller copy of the picture was still the old one. About 90 of those copies are replaced. Taco Bell on the interstate shows its real logo from afar too.
+- **Shops:** the 7-Eleven in Edgewater is a 7-Eleven on the canopy and the street sign as well, the Levi's store no longer glares at night, and the Citibank in Coconut Grove lost the broken ring around its logo.
+- **FPL:** the building in Homestead that still had the game's power company logo says FPL now, and a second one looks cleaner.
+- **Billboards:** 20 of them, like Ferrari, Pollo Tropical and American Airlines, did not fit their frame and were cut off. They fit now.
+- **Ranchero:** the FORD letters on the tailgate were far too large and shiny. They are as small as the game's own letters now.
+- **Lite version:** it gets most of this. The FPL buildings, the signs you only see from very far away and a few extra copies (LIV, E11EVEN, Dr Pepper and Fanta) are only in the full version.
+- **VISE:** please use 1.2.2 or newer. 1.3.0 works as well, and it is the one you need for CNF 2.0.
+
 ## New in v3.2.5
 
 - **Real Miami Signs v2.3.6 and Real Brands VI v1.16.2.** The other mods are unchanged.
